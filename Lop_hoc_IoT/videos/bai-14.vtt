@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.880
+Relay giải mã và chuyển tiếp kiểm tra gói ở chặng đầu. Khi giải mã đúng, nó tạo bản tin mới cho chặng sau.
+
+00:00:06.880 --> 00:00:10.720
+Nếu kiểm tra lỗi thất bại, giao thức có thể bỏ gói hoặc yêu cầu gửi lại.
+
+00:00:10.720 --> 00:00:16.600
+Relay khuếch đại và chuyển tiếp làm việc trên dạng sóng. Nó khuếch đại cả tín hiệu lẫn tạp âm nhận được.
+
+00:00:16.600 --> 00:00:21.080
+Dù chặng sau rất tốt, relay cũng không tự tạo lại thông tin đã mất ở chặng đầu.
+
+00:00:21.080 --> 00:00:25.840
+Khi chọn giải mã và chuyển tiếp, hãy kiểm tra cách xử lý gói lỗi và độ trễ của nút.
+
+00:00:25.840 --> 00:00:30.760
+Khi chọn khuếch đại, hãy tính chất lượng đầu cuối với cả tạp âm của relay lẫn tạp âm tại đích.

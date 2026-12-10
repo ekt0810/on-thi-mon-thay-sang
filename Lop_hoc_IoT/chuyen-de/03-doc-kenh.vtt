@@ -1,0 +1,259 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.880
+Một nhóm muốn dùng Wi-Fi vừa truyền dữ liệu vừa theo dõi chuyển động bàn tay.
+
+00:00:03.880 --> 00:00:07.800
+Trước khi nhận ra cử chỉ, hãy hỏi đường truyền mang được bao nhiêu thông tin.
+
+00:00:07.800 --> 00:00:13.600
+Dung lượng Shannon là tốc độ giới hạn để truyền tin tin cậy với mã đủ dài dưới những giả định của mô hình.
+
+00:00:13.600 --> 00:00:19.920
+Trên kênh AWGN, dung lượng bằng băng thông nhân logarit cơ số hai của một cộng SNR.
+
+00:00:19.920 --> 00:00:24.280
+Băng thông tính bằng hertz, SNR ở đây là tỷ số tuyến tính.
+
+00:00:24.280 --> 00:00:28.960
+SNR bằng một nghĩa là tín hiệu và tạp âm có cùng công suất.
+
+00:00:28.960 --> 00:00:30.760
+Xét một kênh rộng 1 MHz.
+
+00:00:30.760 --> 00:00:36.040
+Trong nửa thời gian, SNR bằng một, dung lượng là 1 Mbit/s.
+
+00:00:36.040 --> 00:00:40.960
+Nửa còn lại SNR bằng bảy, dung lượng là 3 Mbit/s.
+
+00:00:40.960 --> 00:00:47.160
+Khi mã trải qua nhiều trạng thái với công suất phát cố định, lấy trung bình hai dung lượng được 2 Mbit/s.
+
+00:00:47.160 --> 00:00:51.200
+Một gói ngắn yêu cầu 2 Mbit/s và nằm trọn trong một trạng thái.
+
+00:00:51.200 --> 00:00:54.760
+Xác suất dung lượng tức thời thấp hơn tốc độ yêu cầu là bao nhiêu?
+
+00:00:54.760 --> 00:01:01.760
+Tự giải trước khi nghe lời giải.
+
+00:01:01.760 --> 00:01:06.240
+Nửa số trạng thái chỉ có 1 Mbit/s nên outage bằng 50%.
+
+00:01:06.240 --> 00:01:09.360
+Trung bình dài hạn không bảo đảm từng gói có ngay tốc độ ấy.
+
+00:01:09.360 --> 00:01:17.960
+Nếu lấy SNR trung bình bằng bốn rồi mới đưa vào công thức, kết quả khoảng 2,32 Mbit/s mô tả một kênh cố định khác.
+
+00:01:17.960 --> 00:01:21.280
+Khi viết bài, phân biệt giới hạn lý thuyết với thông lượng ứng dụng.
+
+00:01:21.280 --> 00:01:26.120
+Đường truyền thật còn dành thời gian cho pilot, tiêu đề, tranh chấp kênh và gửi lại gói.
+
+00:01:26.120 --> 00:01:29.440
+Hãy nhìn mũi tên ngang như một ký hiệu tham chiếu hai phía đã biết.
+
+00:01:29.440 --> 00:01:33.560
+Sau khi truyền, mũi tên thu ngắn còn một nửa và xoay thêm 60 độ.
+
+00:01:33.560 --> 00:01:38.560
+Hai thay đổi này là một ví dụ về thông tin trạng thái kênh, viết tắt là CSI.
+
+00:01:38.560 --> 00:01:41.320
+Ở một sóng mang con, hệ số kênh là số phức.
+
+00:01:41.320 --> 00:01:45.880
+Độ lớn nói kênh làm tín hiệu mạnh hay yếu tới đâu, góc nói kênh xoay pha bao nhiêu.
+
+00:01:45.880 --> 00:01:50.040
+Máy thu so pilot nhận với pilot đã biết để ước lượng hệ số ấy.
+
+00:01:50.040 --> 00:01:55.480
+Nếu máy thu biết hệ số hiện tại, nó có thể xoay ngược 60 độ rồi nhân biên độ lên hai để cân bằng.
+
+00:01:55.480 --> 00:01:56.880
+Tạp âm cũng bị nhân lên.
+
+00:01:56.880 --> 00:02:00.200
+Cân bằng giúp tách ký hiệu nhưng không thể sửa mọi quyết định sai.
+
+00:02:00.200 --> 00:02:05.160
+Nếu cả hai phía chưa biết trạng thái tức thời, hệ thống có thể chọn cấu hình theo thống kê dài hạn.
+
+00:02:05.160 --> 00:02:07.800
+Khi chỉ bộ thu biết, nó cải thiện tách tín hiệu.
+
+00:02:07.800 --> 00:02:12.400
+Khi máy phát cũng biết, nó còn có thể chọn công suất, tốc độ hoặc hướng phát theo kênh.
+
+00:02:12.400 --> 00:02:17.600
+Ví dụ kênh thay đổi trong khoảng 4 ms nhưng phản hồi về máy phát mất 16 ms.
+
+00:02:17.600 --> 00:02:22.160
+Bộ thu có pilot mới, còn máy phát có thể đang điều chỉnh cho một trạng thái đã qua.
+
+00:02:22.160 --> 00:02:24.560
+Luôn hỏi ai biết kênh và biết vào lúc nào.
+
+00:02:24.560 --> 00:02:26.840
+Hình dung hai kênh song song có cùng băng thông.
+
+00:02:26.840 --> 00:02:31.360
+Đáy mỗi bể là tạp âm quy đổi chia cho độ lợi công suất, lần lượt bằng hai và sáu.
+
+00:02:31.360 --> 00:02:33.160
+Tổng nước là sáu đơn vị công suất.
+
+00:02:33.160 --> 00:02:35.800
+Mục tiêu trước tiên là tối đa hóa tổng tốc độ.
+
+00:02:35.800 --> 00:02:39.360
+Rót bốn đơn vị đầu vào bể thấp đưa mặt nước vừa chạm đáy bể cao.
+
+00:02:39.360 --> 00:02:41.680
+Còn hai đơn vị, chia đều mỗi bể thêm một.
+
+00:02:41.680 --> 00:02:45.000
+Mặt nước cuối ở mức bảy: kênh một nhận năm, kênh hai nhận một.
+
+00:02:45.000 --> 00:02:46.320
+Tổng đúng bằng sáu.
+
+00:02:46.320 --> 00:02:48.480
+Vì sao không dành cả sáu cho kênh tốt?
+
+00:02:48.480 --> 00:02:52.880
+Khi kênh một đã nhận nhiều công suất, tốc độ tăng thêm từ mỗi đơn vị kế tiếp nhỏ dần.
+
+00:02:52.880 --> 00:02:58.400
+Khi hai mặt nước ngang nhau, dời một lượng rất nhỏ giữa hai kênh đang dùng không còn cải thiện tổng tốc độ.
+
+00:02:58.400 --> 00:03:00.760
+Giữ nguyên hai đáy và sáu đơn vị công suất.
+
+00:03:00.760 --> 00:03:06.480
+Nếu đề đổi thành giữ SNR trên hai kênh bằng nhau, em còn cấp năm và một không?
+
+00:03:06.480 --> 00:03:13.480
+Tự giải trước khi nghe lời giải.
+
+00:03:13.480 --> 00:03:19.520
+Để giữ SNR bằng nhau, kênh hai cần công suất gấp ba kênh một vì đáy của nó cao gấp ba.
+
+00:03:19.520 --> 00:03:23.160
+Chia sáu theo tỷ lệ một với ba được 1,5 và 4,5.
+
+00:03:23.160 --> 00:03:26.560
+Cả hai SNR đều bằng 0,75.
+
+00:03:26.560 --> 00:03:28.480
+Đây là mục tiêu của đảo kênh.
+
+00:03:28.480 --> 00:03:31.320
+Trên Rayleigh, độ lợi công suất có thể sát không.
+
+00:03:31.320 --> 00:03:38.760
+Muốn giữ SNR dương mọi lúc phải cấp công suất tỷ lệ với nghịch đảo độ lợi; kỳ vọng lý thuyết của công suất cần có thể vô hạn.
+
+00:03:38.760 --> 00:03:41.080
+Ta đặt ngưỡng để hoãn hoặc bỏ lần phát xấu.
+
+00:03:41.080 --> 00:03:48.520
+Với ràng buộc công suất trung bình, lợi ích tốc độ của water-filling so với phát đều thường rõ hơn ở SNR thấp.
+
+00:03:48.520 --> 00:03:51.800
+Khi bàn tay lướt qua, một số đường phản xạ đổi chiều dài.
+
+00:03:51.800 --> 00:03:56.800
+Ở sóng mang này, các tia có thể cộng mạnh hơn; ở sóng mang khác, chúng lại triệt tiêu hơn.
+
+00:03:56.800 --> 00:03:59.960
+Bộ thu theo dõi dấu vết đó qua nhiều gói Wi-Fi.
+
+00:03:59.960 --> 00:04:01.840
+Hãy nhìn ba cột công suất chuẩn hóa.
+
+00:04:01.840 --> 00:04:06.640
+Khi quét theo hướng thứ nhất, các giá trị là 1,8 rồi 0,7 và 0,5.
+
+00:04:06.640 --> 00:04:09.320
+Đổi hướng quét, cột thứ nhất và thứ ba hoán đổi.
+
+00:04:09.320 --> 00:04:11.680
+Tổng trong cả hai trường hợp vẫn bằng ba.
+
+00:04:11.680 --> 00:04:15.800
+Nếu chỉ lưu tổng, em mất thông tin về cột nào tăng, cột nào giảm.
+
+00:04:15.800 --> 00:04:20.280
+RSSI trên thiết bị thường là chỉ báo cường độ tổng hợp, cách tính tùy máy.
+
+00:04:20.280 --> 00:04:24.560
+CSI lưu thông tin phức theo sóng mang và có thể theo từng cặp ăng-ten.
+
+00:04:24.560 --> 00:04:29.080
+Theo thời gian ta có một bảng: mỗi hàng là một gói, mỗi cột là một sóng mang.
+
+00:04:29.080 --> 00:04:31.400
+Một quỹ đạo tay tạo ra chuỗi biến thiên.
+
+00:04:31.400 --> 00:04:36.080
+Hệ thống hiệu chỉnh, lọc, trích đặc trưng rồi dùng bộ phân lớp để quyết định cử chỉ.
+
+00:04:36.080 --> 00:04:38.520
+Ba cột minh họa thông tin bị mất khi cộng gộp.
+
+00:04:38.520 --> 00:04:43.520
+Muốn kết luận hệ thống nhận được hướng thật, phải thử nhiều lần, nhiều người và có cả mẫu đứng yên.
+
+00:04:43.520 --> 00:04:45.720
+Giả sử nhóm ghi liên tục trong ba phòng.
+
+00:04:45.720 --> 00:04:48.400
+Mỗi cửa sổ một giây được dịch đi một phần mười giây.
+
+00:04:48.400 --> 00:04:51.080
+Hai cửa sổ liền kề dùng chung chín phần mười dữ liệu.
+
+00:04:51.080 --> 00:04:55.680
+Xáo từng cửa sổ rồi chia ngẫu nhiên có thể đưa gần như cùng một đoạn sóng vào hai tập.
+
+00:04:55.680 --> 00:04:59.800
+Nếu ứng dụng cần sang phòng mới, hãy giữ toàn bộ phòng C cho kiểm tra cuối.
+
+00:04:59.800 --> 00:05:03.760
+Ở phòng A và B, tách theo phiên hoặc người để huấn luyện và chọn tham số.
+
+00:05:03.760 --> 00:05:07.640
+Chuẩn hóa bằng thống kê học trên phần huấn luyện, rồi áp dụng cho phần còn lại.
+
+00:05:07.640 --> 00:05:13.560
+Ngoài bàn tay còn có quạt, người đi ngang, ăng-ten bị xoay, nhịp gói không đều và sai pha phần cứng.
+
+00:05:13.560 --> 00:05:15.520
+Đổi phòng làm đổi đường phản xạ nền.
+
+00:05:15.520 --> 00:05:20.720
+Có thể đo nền, hiệu chỉnh, lấy dữ liệu đa dạng và kiểm tra trên bối cảnh đúng mục tiêu.
+
+00:05:20.720 --> 00:05:23.480
+Khi chấm kết quả, đếm cả báo nhầm lúc đứng yên.
+
+00:05:23.480 --> 00:05:28.400
+Ví dụ có 20 cử chỉ thật, hệ thống phát hiện đúng 18 và báo nhầm thêm 6 lần.
+
+00:05:28.400 --> 00:05:31.720
+Recall là 18 chia 20, bằng 90%.
+
+00:05:31.720 --> 00:05:35.720
+Precision là 18 chia 24, bằng 75%.
+
+00:05:35.720 --> 00:05:43.800
+Một câu trả lời tự luận trọn ý nối ba bước: nguyên nhân ngoài cử chỉ, cách thiết kế phép thử để tách nguyên nhân ấy, và chỉ số đo phản ánh lỗi gì.
+
+00:05:43.800 --> 00:05:47.240
+Đó là cách đánh giá một mô hình khi mang sang căn phòng mới.

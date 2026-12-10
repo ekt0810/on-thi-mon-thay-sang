@@ -1,0 +1,181 @@
+{
+  "slug": "04-tu-cam-bien-den-quyet-dinh",
+  "name": "Từ cảm biến đến một quyết định tại chỗ",
+  "range": "22–31",
+  "parts": [
+    {
+      "n": 22,
+      "title": "Chọn mạng từ nhu cầu của bản tin",
+      "graph": "steps",
+      "labels": [
+        "Đồng hồ chạy pin|24 byte mỗi 10 phút|0,32 bit/s tải ứng dụng",
+        "Camera có điện|Luồng liên tục|Cần thông lượng cao",
+        "Lệnh cấu hình|Từ máy chủ về nút|Phải biết hạn nhận"
+      ],
+      "math": "LoRa là điều chế · LoRaWAN tổ chức thiết bị, gateway và máy chủ",
+      "lines": [
+        "Một khuôn viên muốn lắp đồng hồ nước, camera lối vào và cảm biến rung. Nếu mua cùng một loại radio cho cả ba vì nhà sản xuất ghi tầm xa, ta đã bỏ qua câu hỏi quan trọng nhất: bản tin có bao nhiêu dữ liệu và phải tới khi nào?",
+        "Đồng hồ gửi 24 byte mỗi 10 phút, tức 192 bit trong 600 giây. Tải trung bình chỉ 0,32 bit mỗi giây trước tiêu đề và phát lại. Nếu cần phủ xa và chạy pin, LoRaWAN là một ứng viên. LoRa mô tả điều chế bằng chirp; LoRaWAN bổ sung truy nhập, bảo mật, gateway và máy chủ mạng.",
+        "Camera gửi hình liên tục, cần tốc độ cao và thường có nguồn điện. Wi-Fi hợp lý nếu đã có điểm truy cập gần và đủ băng thông. Khi cần di động hoặc phủ rộng hơn hạ tầng tại chỗ, có thể xét mạng di động băng rộng cùng chi phí dịch vụ và nguồn nuôi.",
+        "Hãy hỏi thêm về chiều xuống. Một đồng hồ chỉ thức khi gửi có thể đáp ứng báo số nhưng khó nhận lệnh tức thì. So công nghệ theo vùng phủ thật, thông lượng, lịch hoạt động và nguồn năng lượng của chính ứng dụng."
+      ]
+    },
+    {
+      "n": 23,
+      "title": "Tăng SF thay đổi thời gian ra sao?",
+      "graph": "bars",
+      "labels": [
+        "SF7|1.024|1,024 ms",
+        "SF9|4.096|4,096 ms",
+        "SF12|32.768|32,768 ms"
+      ],
+      "math": "T_ký hiệu = 2^SF / B · cùng băng thông 125 kHz",
+      "lines": [
+        "Hai nút đều gửi một phép đo, nhưng nút ở rìa vùng phủ hay thất bại. Em được phép đổi hệ số trải phổ của LoRa, gọi là SF. Với cùng băng thông, thời gian một ký hiệu tỷ lệ với hai lũy thừa SF.",
+        "Ở 125 kHz, ký hiệu SF7 dài khoảng 1,024 ms. Đến SF9, nó dài gấp bốn. Ở SF12, một ký hiệu dài 32,768 ms. Đó là thời lượng một ký hiệu; thời lượng cả gói còn phụ thuộc tải tin, phần mở đầu và mã sửa lỗi.",
+        "SF cao thường cho phép giải mã ở SNR thấp hơn và tăng dự trữ đường truyền. Đổi lại là tốc độ thấp, chiếm kênh lâu và thường tốn năng lượng hơn trên một lượt phát khi công suất giữ nguyên.",
+        "Khi chọn ngoài hiện trường, hãy phân biệt chi phí cho một lượt phát với chi phí cho một gói tới đích. Nếu cấu hình nhanh phải phát đi phát lại, thứ tự tiết kiệm năng lượng có thể đảo. Ghi cả số lần gửi, tỷ lệ giao, thời gian phát và thời gian chờ xác nhận."
+      ]
+    },
+    {
+      "n": 24,
+      "title": "Tâm cụm trên bản đồ có lắp được gateway không?",
+      "graph": "sites",
+      "labels": [
+        "Tâm tính toán|Cụm nút dày",
+        "Điểm lắp khả thi|Có điện và đường trục",
+        "Điểm nghiệm thu|Nút ưu tiên sau vật cản"
+      ],
+      "math": "Tối ưu có ràng buộc · PDR đếm theo gói duy nhất",
+      "lines": [
+        "Trên sơ đồ là các nút cần thu và vài điểm có thể đặt gateway. K-means có thể gom các nút thành cụm rồi tìm tâm gần chúng theo khoảng cách. Một tâm nằm giữa hồ hoặc trong tòa nhà không cho lắp thì chưa phải phương án triển khai.",
+        "Ta ánh xạ gợi ý đó sang các điểm có điện, đường trục và quyền lắp. Trong một cách dùng PSO, mỗi hạt là cả bộ vị trí gateway. Hạt điều chỉnh theo phương án tốt nhất đã tìm của chính nó và của bầy, còn hàm mục tiêu phản ánh độ phủ, chi phí và ràng buộc.",
+        "Một phương án thu tỷ lệ gói trung bình cao vẫn có thể bỏ sót nút ưu tiên. Hãy kiểm tra theo từng vùng, đo ở giờ tải cao và dùng gói duy nhất. Một gói tới hai gateway chỉ đóng góp một lần vào số gói ứng dụng nhận được.",
+        "Khi trả lời câu hỏi về nhóm trên lớp, em có thể giải thích vai trò thuật toán theo nguyên lý này. Còn hàm mục tiêu, số gateway và mức cải thiện thật cần lấy từ báo cáo nhóm. Bản đồ ở đây là ví dụ học phương pháp."
+      ]
+    },
+    {
+      "n": 25,
+      "title": "Vì sao dòng phát cao nhất vẫn chưa chắc tốn pin nhất?",
+      "graph": "bars",
+      "labels": [
+        "Phát · 100 mA × 0,2 s|20|20 mA·s",
+        "Nghe · 20 mA × 4 s|80|80 mA·s",
+        "Ngủ · 0,05 mA × 55,8 s|2.79|2,79 mA·s"
+      ],
+      "math": "Một chu kỳ 60 s → I trung bình = 102,79 / 60 ≈ 1,71 mA",
+      "lines": [
+        "Một kỹ sư đề nghị giảm dòng phát vì 100 mA là con số lớn nhất trên bảng. Trước khi chọn phần cần tối ưu, ta phải nhân dòng của từng trạng thái với thời gian giữ trạng thái đó.",
+        "Trong một phút, phát 0,2 giây ở 100 mA dùng 20 miliampe giây. Nghe chờ bốn giây ở 20 mA dùng 80 miliampe giây. Còn 55,8 giây ngủ ở 0,05 mA dùng khoảng 2,79 miliampe giây.",
+        "?Nếu được chọn giữa giảm một nửa thời gian phát hoặc thay một giây nghe chờ bằng ngủ, cách nào tiết kiệm điện lượng hơn trong ví dụ?",
+        "Giảm một nửa phần phát tiết kiệm gần 10 miliampe giây. Thay một giây nghe bằng ngủ tiết kiệm khoảng 19,95 miliampe giây. Ở chu kỳ này, rút ngắn nghe chờ tạo hiệu quả lớn hơn.",
+        "Dòng trung bình cả chu kỳ khoảng 1,71 mA. Khi đo bo mạch thật, thêm cả thời gian thức dậy, đồng bộ, thu, cảm biến và tổn hao nguồn. Nếu ngày mai tải tin gửi dày hơn, hãy đo lại vì phần phát có thể trở thành phần chính."
+      ]
+    },
+    {
+      "n": 26,
+      "title": "Giữ mốc nào sau một lần gửi bị mất?",
+      "graph": "delta",
+      "labels": [
+        "Mốc đã xác nhận|20,0 °C",
+        "Ngưỡng thay đổi|0,4 °C",
+        "Các mẫu|20,2 → 20,5 → 20,6 °C"
+      ],
+      "math": "So với mốc đã xác nhận · heartbeat có kỳ hạn riêng",
+      "lines": [
+        "Đặt mốc nhiệt độ đã xác nhận là 20 độ và ngưỡng thay đổi bằng 0,4 độ. Mẫu mới 20,2 chưa cần gửi. Mẫu 20,5 vượt ngưỡng, nên nút gửi bản tin. Send-on-Delta giảm các lần truyền ít thông tin khi môi trường ổn định.",
+        "Nếu ứng dụng yêu cầu xác nhận mà nút chưa nhận được, nó vẫn giữ mốc 20 độ. Mẫu kế tiếp 20,6 vẫn lệch đủ lớn để thử lại theo chính sách của hệ thống. Dùng số thứ tự giúp máy chủ bỏ bản trùng nếu lần đầu đã tới mà xác nhận đi ngược bị mất.",
+        "Trong thời gian nhiệt độ đứng yên, heartbeat gửi thưa để máy chủ phân biệt nút sống với nút mất liên lạc. Hai cơ chế có hai lý do phát khác nhau: biến đổi số đo và xác nhận tình trạng hoạt động.",
+        "ESP-NOW cho thiết bị phù hợp trao đổi trực tiếp mà không cần thực hiện quy trình kết nối Wi-Fi thông thường cho từng bản tin. Hai phía phải nghe đúng kênh vào đúng lúc. Deep Sleep tiết kiệm dòng chờ giữa các lần thức, nhưng khoảng ngủ quá dài có thể bỏ lỡ sự kiện ngắn.",
+        "Khi viết về giải pháp của nhóm, hãy nối từng kỹ thuật với một nguồn lãng phí hoặc một mục tiêu tin cậy. Các con số ngưỡng trên hình chỉ phục vụ tình huống minh họa."
+      ]
+    },
+    {
+      "n": 27,
+      "title": "Một lệnh đi xuống phải đợi thiết bị thức",
+      "graph": "timeline",
+      "labels": [
+        "0 phút|Nút vừa nghe xong",
+        "1 phút|Lệnh đến máy chủ",
+        "12 phút|Cơ hội nghe kế tiếp"
+      ],
+      "math": "Lịch nghe mỗi 12 phút · chờ trung bình 6 phút nếu lệnh đến đều",
+      "lines": [
+        "Giả sử đồng hồ chỉ nghe mỗi 12 phút. Một phút sau khi nó ngủ, máy chủ nhận lệnh đổi cấu hình. Rất có thể lệnh phải đợi thêm 11 phút. Nếu thời điểm lệnh đến phân bố đều, chờ trung bình sáu phút nhưng xấu nhất gần 12 phút.",
+        "Trong LoRaWAN Class A, hai cửa sổ nhận mở sau một lần truyền lên. BLE có thể theo các sự kiện kết nối đã định. Wi-Fi có cơ chế nghe beacon hoặc lịch thức thỏa thuận khi thiết bị và hạ tầng hỗ trợ.",
+        "NB-IoT và LTE-M có các cơ chế như PSM và eDRX. Ở chế độ ngủ sâu PSM, mạng khó gọi nút cho tới khi nó thức; giãn chu kỳ tìm gọi bằng eDRX đổi độ trễ lấy thời gian ngủ.",
+        "Nếu bài yêu cầu nhận lệnh trong năm phút thì chờ trung bình sáu phút đã là dấu hiệu không phù hợp; để bảo đảm phải xem cả trường hợp xấu nhất và phần trễ còn lại. Đồng hồ đọc thưa có thể chấp nhận, còn người đang chờ cuộc gọi hoặc điều khiển tương tác sẽ nhận thấy độ trễ ngay."
+      ]
+    },
+    {
+      "n": 28,
+      "title": "Bản tin từ trạm sạc đi qua những đâu?",
+      "graph": "steps",
+      "labels": [
+        "Tại trạm|Cảm biến → bộ điều khiển|Kiểm tra hợp lệ, ghi giờ đo",
+        "Mạng Wi-Fi|Trạm khách → AP|Xác thực và mã hóa liên kết",
+        "Máy chủ|Lịch sử → màn hình|Hiện tuổi dữ liệu, báo mất kết nối"
+      ],
+      "math": "Bảo vệ điện tại chỗ hoạt động độc lập với đường truyền",
+      "lines": [
+        "Theo dấu một mẫu nhiệt độ từ trạm sạc. Cảm biến đo tại chỗ, bộ điều khiển kiểm tra giá trị và ghi thời điểm lấy mẫu. Một nhánh xử lý tại trạm, nhánh truyền thông gửi trạng thái về máy chủ để lưu và hiển thị.",
+        "Ở chế độ hạ tầng, nút là trạm khách nối qua điểm truy cập vào mạng nội bộ. Máy chủ có thể ở ngay mạng đó hoặc ở xa. Dấu thời gian đi cùng số đo giúp màn hình phân biệt số mới với bản tin được gửi bù sau khi mạng hoạt động lại.",
+        "WPA2 hoặc WPA3 được cấu hình phù hợp giúp xác thực và mã hóa chặng Wi-Fi. Dịch vụ trên máy chủ còn cần xác thực thiết bị, phân quyền cho thao tác và bảo vệ dữ liệu trên đường tới ứng dụng.",
+        "Giả sử màn hình còn hiện một nhiệt độ bình thường nhưng lần lấy mẫu đã cách đây 12 phút. Kết luận đúng là trạng thái hiện giờ chưa rõ. Báo mất liên lạc và bảo vệ điện tại chỗ có nhiệm vụ khác nhau, cả hai đều cần hoạt động đúng thiết kế."
+      ]
+    },
+    {
+      "n": 29,
+      "title": "Khi nào một lần vượt ngưỡng thành một sự kiện?",
+      "graph": "hysteresis",
+      "labels": [
+        "Tắt → bật|Chỉ số ≥ 80",
+        "Bật → tắt|Chỉ số ≤ 70",
+        "Khoảng giữa|Giữ trạng thái trước"
+      ],
+      "math": "Chỉ số minh họa vô thứ nguyên · không phải ngưỡng bảo vệ thiết bị",
+      "lines": [
+        "Xem một chỉ số thử nghiệm, ban đầu cảnh báo tắt. Nó đi qua 76, 82, 79, 74 rồi 68. Nếu chỉ dùng một ngưỡng, một tín hiệu rung quanh ngưỡng có thể khiến hệ thống bật và tắt liên tục.",
+        "Ở đây ta bật khi đạt 80 và chỉ xóa khi xuống tới 70. Mẫu 82 tạo sự kiện bật. Mẫu 79 rồi 74 vẫn giữ bật. Đến 68 mới tạo sự kiện xóa. Khi nêu đáp án, hãy ghi cả trạng thái ban đầu vì cùng một giá trị ở giữa có thể cho hai kết quả khác nhau.",
+        "Gửi khi trạng thái đổi làm giảm bản tin lặp. Bộ điều khiển vẫn phải lấy mẫu đủ nhanh để phát hiện sự kiện, đồng thời phát hiện tín hiệu cảm biến bất hợp lệ. Không có bản tin mới cũng có thể do mất mạng.",
+        "Ở trạm thật, sự cố Wi-Fi, điểm truy cập mất điện hoặc máy chủ trễ không được làm vô hiệu chức năng bảo vệ tại trạm. Bảo vệ điện và nhiệt, cơ cấu ngắt, phát hiện lỗi và kiểm định thuộc thiết kế chuyên dụng theo thiết bị và điều kiện áp dụng. Ví dụ hai ngưỡng ở đây dùng để hiểu cách ghi nhớ trạng thái."
+      ]
+    },
+    {
+      "n": 30,
+      "title": "Tính từ lúc sự kiện xảy ra tới lúc nút ra quyết định",
+      "graph": "steps",
+      "labels": [
+        "Lấy mẫu|Cửa sổ 800 ms|Cần đủ dữ liệu mới",
+        "Tính trên nút|60 ms + 40 ms|Tiền xử lý và suy luận",
+        "Cảnh báo|Tổng 900 ms|Chưa tính chờ đánh thức"
+      ],
+      "math": "TinyML tại nút · trễ toàn chuỗi phụ thuộc cả việc bắt đầu lấy mẫu",
+      "lines": [
+        "Một cảm biến rung chạy mô hình phân loại ngay trên vi điều khiển. Máy mạnh dùng để huấn luyện, còn nút làm suy luận và chỉ gửi một kết quả tóm tắt. Khi Wi-Fi mất, thiết bị vẫn có thể đưa cảnh báo cục bộ nếu đã được thiết kế cho việc đó.",
+        "?Cửa sổ lấy mẫu dài 800 ms, tiền xử lý 60 ms, suy luận 40 ms. Khi ba khâu nối tiếp và bắt đầu lấy mẫu ngay, cảnh báo sớm nhất sau bao lâu?",
+        "Tổng bằng 900 ms. Nếu chỉ nêu 40 ms, ta bỏ quên phần lớn thời gian người dùng thực sự phải chờ. Nếu nút ngủ khi rung xuất hiện, phải cộng thời gian chờ thức, hoặc xem liệu sự kiện đã trôi qua hay chưa.",
+        "TinyML hữu ích cho cảm biến rung, từ đánh thức hay phân loại động tác. Nó giảm dữ liệu phải truyền, giữ dữ liệu thô nhạy cảm tại chỗ và có thể rút ngắn đường đi tới cảnh báo. Đổi lại, cảm biến, bộ xử lý và bộ đệm vẫn dùng điện và bộ nhớ.",
+        "Muốn chứng minh lợi ích về pin, đo cả chu kỳ đo, tiền xử lý, suy luận và truyền. Muốn chứng minh chất lượng, đếm số sự kiện bị bỏ sót và số báo giả trên dữ liệu độc lập."
+      ]
+    },
+    {
+      "n": 31,
+      "title": "Tệp mô hình vừa flash nhưng chương trình vẫn hết RAM",
+      "graph": "memory",
+      "labels": [
+        "Trọng số float32|480 kB",
+        "Trọng số int8|120 kB",
+        "RAM cần / có|88 / 80 kB"
+      ],
+      "math": "120.000 trọng số · thiếu ít nhất 8 kB RAM lúc chạy",
+      "lines": [
+        "Mô hình cuối có 120.000 trọng số. Mỗi trọng số float32 dùng bốn byte, nên riêng phần trọng số là 480 kilobyte theo hệ thập phân. Chuyển sang int8 còn 120 kilobyte. Đây là ví dụ của lượng tử hóa.",
+        "Nhưng lúc thực thi, các tensor trung gian và bộ đệm cần 88 kilobyte RAM trong khi phần có sẵn là 80. Vừa kích thước tệp lưu chỉ giải quyết một phần ràng buộc. Ta còn thiếu ít nhất tám kilobyte bộ nhớ chạy theo số liệu này.",
+        "Cắt tỉa có thể bỏ trọng số hoặc bỏ cả kênh ít quan trọng. Muốn phép tính nhanh hơn thật, phần cứng và nhân tính toán phải tận dụng được cấu trúc sau khi cắt. Chưng cất dùng mô hình lớn hướng dẫn một mô hình nhỏ hơn trong lúc huấn luyện.",
+        "Khi triển khai có thể dùng LiteRT for Microcontrollers để chạy suy luận, cùng các nhân CMSIS-NN tối ưu cho Arm Cortex-M khi phù hợp. Hãy phân biệt công cụ chạy mô hình với kỹ thuật làm nó nhỏ đi.",
+        "Trả lời câu cuối bằng một quyết định có số đo: sau khi nén, so flash, RAM cực đại, thời gian đầu cuối, điện năng và độ chính xác trên bo mạch mục tiêu. Đó cũng là điểm gặp nhau của cả khóa học: một quyết định kỹ thuật chỉ hữu ích khi đáp ứng đúng yêu cầu của ứng dụng."
+      ]
+    }
+  ]
+}

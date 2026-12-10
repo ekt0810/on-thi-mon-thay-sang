@@ -1,0 +1,367 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.960
+Một cảm biến đặt cuối vườn vẫn gửi được dữ liệu sáng nay.
+
+00:00:02.960 --> 00:00:06.440
+Chủ vườn hỏi liệu đóng cánh cửa kim loại có làm mất liên lạc hay không.
+
+00:00:06.440 --> 00:00:10.560
+Muốn trả lời, ta cần biết gói tin còn chịu thêm được bao nhiêu suy hao.
+
+00:00:10.560 --> 00:00:11.840
+Hãy lần theo một gói.
+
+00:00:11.840 --> 00:00:14.240
+Máy phát cho 14 dBm tại cổng.
+
+00:00:14.240 --> 00:00:18.600
+Cáp phát mất 1 dB, ăng-ten phát có độ lợi 2 dBi về phía máy thu.
+
+00:00:18.600 --> 00:00:22.000
+Công suất bức xạ tương đương theo hướng ấy là 15 dBm.
+
+00:00:22.000 --> 00:00:24.160
+Đường truyền làm mất 113 dB.
+
+00:00:24.160 --> 00:00:28.120
+Ở đầu kia, ăng-ten thu cộng 2 dB và cáp thu mất 1 dB.
+
+00:00:28.120 --> 00:00:30.960
+Tại đầu vào bộ thu còn −97 dBm.
+
+00:00:30.960 --> 00:00:33.800
+Mỗi số trong phép tính thuộc đúng một vị trí vật lý.
+
+00:00:33.800 --> 00:00:40.080
+Nếu độ nhạy là −106 dBm và thiết kế yêu cầu dự trữ 12 dB, tuyến còn thiếu bao nhiêu?
+
+00:00:40.080 --> 00:00:47.080
+Tự giải trước khi nghe lời giải.
+
+00:00:47.080 --> 00:00:50.120
+Lấy −97 trừ −106 được 9 dB.
+
+00:00:50.120 --> 00:00:52.360
+Tuyến thiếu 3 dB so với mục tiêu.
+
+00:00:52.360 --> 00:00:55.640
+Dự trữ dương giải thích vì sao sáng nay vẫn có gói đến.
+
+00:00:55.640 --> 00:00:59.040
+Để quyết định vị trí lắp, ta còn cần đo tại lúc bất lợi.
+
+00:00:59.040 --> 00:01:03.560
+Nếu đề cho sẵn EIRP, hãy bắt đầu ngay sau ăng-ten phát.
+
+00:01:03.560 --> 00:01:07.840
+Cộng ăng-ten phát thêm lần nữa sẽ tạo ra một khoản dự trữ chỉ tồn tại trên giấy.
+
+00:01:07.840 --> 00:01:12.640
+Trước khi cộng một con số vào ngân sách đường truyền, hãy hỏi nó là mức hay là tỷ số.
+
+00:01:12.640 --> 00:01:14.680
+dBm có mốc 1 miliwatt.
+
+00:01:14.680 --> 00:01:17.840
+Vì vậy chiếc máy phát tắt hẳn không tương ứng với 0 dBm.
+
+00:01:17.840 --> 00:01:20.880
+Ở 0 dBm, nó vẫn phát 1 miliwatt.
+
+00:01:20.880 --> 00:01:22.640
+Nhìn chiều dài ba thanh trên hình.
+
+00:01:22.640 --> 00:01:25.480
+Từ 0 lên 3 dBm, công suất gần gấp đôi.
+
+00:01:25.480 --> 00:01:28.160
+Từ 0 lên 10 dBm, công suất gấp mười.
+
+00:01:28.160 --> 00:01:31.240
+Chênh lệch giữa hai mức dBm được ghi bằng dB.
+
+00:01:31.240 --> 00:01:36.160
+Một ăng-ten 2 dBi cũng dùng thang logarit, nhưng chuẩn so sánh là ăng-ten đẳng hướng.
+
+00:01:36.160 --> 00:01:38.280
+Nó tập trung bức xạ theo một số hướng.
+
+00:01:38.280 --> 00:01:41.000
+Nhìn từ hướng khác, độ lợi có thể nhỏ hơn.
+
+00:01:41.000 --> 00:01:44.360
+Giả sử hai nguồn độc lập cùng đưa 0 dBm tới máy thu.
+
+00:01:44.360 --> 00:01:46.000
+Mỗi nguồn là 1 miliwatt.
+
+00:01:46.000 --> 00:01:50.360
+Cộng trên thang tuyến tính được 2 miliwatt rồi đổi ngược, tổng gần 3 dBm.
+
+00:01:50.360 --> 00:01:53.200
+Khi viết bài, chỉ ra lý do dùng logarit.
+
+00:01:53.200 --> 00:01:55.480
+Kênh nhân công suất với nhiều hệ số rất nhỏ.
+
+00:01:55.480 --> 00:02:01.400
+Lấy logarit biến các phép nhân thành phép cộng và đưa cả dải công suất lớn về vài con số dễ kiểm tra.
+
+00:02:01.400 --> 00:02:03.920
+Độ nhạy của máy thu được xác định bằng một thí nghiệm.
+
+00:02:03.920 --> 00:02:06.680
+Chọn cấu hình điều chế, tốc độ và tiêu chí lỗi.
+
+00:02:06.680 --> 00:02:10.280
+Hạ dần mức tín hiệu vào cho tới khi thiết bị vừa đạt tiêu chí ấy.
+
+00:02:10.280 --> 00:02:13.240
+Mức công suất đó là độ nhạy của cấu hình đang xét.
+
+00:02:13.240 --> 00:02:16.520
+Giả sử hai bộ thu có cùng nhiệt độ và hệ số tạp âm.
+
+00:02:16.520 --> 00:02:21.280
+Bộ thứ nhất nghe trong 125 kHz, bộ thứ hai nghe trong 1 MHz.
+
+00:02:21.280 --> 00:02:26.600
+Bộ thứ hai gom tạp âm trên dải rộng gấp tám lần, nên nền tạp âm cao hơn khoảng 9 dB.
+
+00:02:26.600 --> 00:02:31.760
+Để đi từ nền tạp âm đến độ nhạy, còn phải cộng tỷ số tín hiệu trên tạp âm cần để giải mã.
+
+00:02:31.760 --> 00:02:37.800
+LoRa ở cấu hình thích hợp dùng ký hiệu trải phổ dài, có thể tách tín hiệu ở SNR thấp.
+
+00:02:37.800 --> 00:02:40.520
+Điều này giúp tăng mức suy hao đường truyền cho phép.
+
+00:02:40.520 --> 00:02:43.160
+Tại sao không dùng cấu hình đó cho camera?
+
+00:02:43.160 --> 00:02:46.800
+Mỗi ký hiệu chiếm nhiều thời gian, nên số bit hữu ích mỗi giây thấp.
+
+00:02:46.800 --> 00:02:48.360
+Camera cần luồng liên tục.
+
+00:02:48.360 --> 00:02:51.040
+Đồng hồ nước chỉ cần gửi vài byte rồi ngủ.
+
+00:02:51.040 --> 00:02:55.880
+Khi so LoRa và Wi-Fi, hãy ghi rõ băng thông, cấu hình và mức lỗi yêu cầu.
+
+00:02:55.880 --> 00:03:00.080
+Chỉ so hai con số công suất phát sẽ bỏ sót nửa bài toán ở phía thu.
+
+00:03:00.080 --> 00:03:03.120
+Ra khỏi phòng thí nghiệm, ta phải chọn mô hình đường truyền.
+
+00:03:03.120 --> 00:03:09.160
+Với hai ăng-ten nhìn nhau, ở trường xa và ít phản xạ đáng kể, công thức không gian tự do là mốc xuất phát.
+
+00:03:09.160 --> 00:03:12.360
+Khi đó gấp đôi khoảng cách làm mất thêm khoảng 6 dB.
+
+00:03:12.360 --> 00:03:16.840
+Nếu mặt đất tạo một đường phản xạ mạnh, bộ thu thấy cả tia trực tiếp lẫn tia phản xạ.
+
+00:03:16.840 --> 00:03:20.120
+Hai tín hiệu có thể tăng cường hoặc triệt tiêu tùy chênh lệch đường đi.
+
+00:03:20.120 --> 00:03:24.440
+Mô hình hai tia giúp giải thích các chỗ lõm mà một đường suy hao trơn bỏ qua.
+
+00:03:24.440 --> 00:03:29.600
+Ở khu có nhiều công trình, ta có thể đo nhiều điểm rồi khớp mô hình log-distance.
+
+00:03:29.600 --> 00:03:33.640
+Hệ số n cho biết suy hao trung vị tăng nhanh đến đâu khi khoảng cách tăng.
+
+00:03:33.640 --> 00:03:37.320
+Nếu n bằng 3, gấp đôi khoảng cách mất thêm khoảng 9 dB.
+
+00:03:37.320 --> 00:03:39.360
+Hãy lấy vài vị trí ở cùng khoảng cách.
+
+00:03:39.360 --> 00:03:41.960
+Một nút sau bức tường dày có thể yếu hơn trung vị.
+
+00:03:41.960 --> 00:03:44.160
+Phần lệch do vật cản lớn gọi là che khuất.
+
+00:03:44.160 --> 00:03:48.920
+Nó gợi ý việc đo nhiều vị trí ở mỗi khoảng cách, thay vì chỉ đi dọc một đường thẳng.
+
+00:03:48.920 --> 00:03:52.200
+Xét một tuyến 500 mét ở 868 MHz.
+
+00:03:52.200 --> 00:03:54.960
+Đứng tại đầu này em nhìn thấy ăng-ten ở đầu kia.
+
+00:03:54.960 --> 00:03:59.400
+Dù vậy, một tán cây hoặc mái xe bên dưới đường nhìn vẫn có thể làm giảm mức thu.
+
+00:03:59.400 --> 00:04:02.080
+Năng lượng truyền không bị giới hạn trên một đường mảnh.
+
+00:04:02.080 --> 00:04:04.280
+Hình bầu dục minh họa vùng Fresnel thứ nhất.
+
+00:04:04.280 --> 00:04:07.680
+Ở trung điểm của tuyến này, bán kính xấp xỉ 6,6 mét.
+
+00:04:07.680 --> 00:04:12.840
+Đây là bán kính của vùng cần xem xét ở điểm giữa, không phải độ cao mặc định phải lắp ăng-ten.
+
+00:04:12.840 --> 00:04:19.480
+Khi khảo sát hãy ghi độ cao, hướng và phân cực của ăng-ten, tổn hao cáp, vật cản, nhiễu và cả chiều phản hồi.
+
+00:04:19.480 --> 00:04:22.360
+Hai đầu có thể có công suất phát và độ nhạy khác nhau.
+
+00:04:22.360 --> 00:04:25.600
+Một gói đi lên được chưa chắc kéo theo xác nhận đi xuống được.
+
+00:04:25.600 --> 00:04:30.560
+Để thử ngoài hiện trường, đánh số các gói phát, ghi thời điểm và đếm số gói duy nhất đến đích.
+
+00:04:30.560 --> 00:04:33.720
+Đo ở các vị trí sử dụng thật và cả lúc có vật cản.
+
+00:04:33.720 --> 00:04:37.920
+Những gói không đến thường không có số đo RSSI trong nhật ký thu.
+
+00:04:37.920 --> 00:04:41.120
+Vì thế, khoảng cách tính được là giả thuyết cho đợt khảo sát.
+
+00:04:41.120 --> 00:04:47.200
+Tầm sử dụng cần gắn với một tiêu chí, chẳng hạn tỷ lệ giao gói đạt yêu cầu ở từng điểm trong những điều kiện đã đo.
+
+00:04:47.200 --> 00:04:51.600
+Giữ nguyên công suất phát và hình dung hai bản sao của cùng một sóng có biên độ bằng nhau.
+
+00:04:51.600 --> 00:04:54.440
+Khi hai đỉnh sóng tới cùng lúc, biên độ cộng thành hai.
+
+00:04:54.440 --> 00:04:59.000
+Công suất tỷ lệ với bình phương biên độ, nên lớn gấp bốn công suất của mỗi tia riêng.
+
+00:04:59.000 --> 00:05:02.280
+Bây giờ tăng chênh lệch đường đi giữa hai tia thêm nửa bước sóng.
+
+00:05:02.280 --> 00:05:03.480
+Một đỉnh gặp một đáy.
+
+00:05:03.480 --> 00:05:07.760
+Quan sát đường tổng bên dưới: dù mỗi tia vẫn mạnh, đường tổng tiến về không.
+
+00:05:07.760 --> 00:05:12.360
+Ở 868 MHz, nửa bước sóng xấp xỉ 17,3 cm.
+
+00:05:12.360 --> 00:05:14.400
+Đây là thay đổi của chênh lệch đường đi.
+
+00:05:14.400 --> 00:05:18.000
+Quãng đường phải dời chính cảm biến còn tùy hướng và hình học hai tia.
+
+00:05:18.000 --> 00:05:23.440
+Khi có rất nhiều thành phần nhỏ với pha phân tán, hai thành phần vuông pha của tín hiệu tổng thường gần Gaussian.
+
+00:05:23.440 --> 00:05:28.640
+Nếu chúng độc lập, cùng phương sai và trung bình bằng không, độ lớn của tổng có phân bố Rayleigh.
+
+00:05:28.640 --> 00:05:32.360
+Nếu có thêm thành phần ổn định trội, điểm trung tâm của đám véc-tơ dịch đi.
+
+00:05:32.360 --> 00:05:34.560
+Khi ấy mô hình Rice phù hợp hơn.
+
+00:05:34.560 --> 00:05:38.760
+Trong bài tự luận, nêu điều kiện thống kê sau khi giải thích cơ chế cộng pha.
+
+00:05:38.760 --> 00:05:43.360
+Đặt hai cảm biến ở hai phòng và chuẩn hóa để cả hai có cùng công suất trung bình bằng một.
+
+00:05:43.360 --> 00:05:46.400
+Có phòng mức thu khá đều, có phòng thỉnh thoảng tụt rất sâu.
+
+00:05:46.400 --> 00:05:49.560
+Chỉ biết giá trị trung bình thì ta chưa phân biệt được chúng.
+
+00:05:49.560 --> 00:05:54.040
+Mô hình Nakagami dùng tham số m để mô tả mức dao động của biên độ.
+
+00:05:54.040 --> 00:05:58.800
+Đối với công suất, ta có thể ước lượng m bằng bình phương của trung bình chia cho phương sai.
+
+00:05:58.800 --> 00:06:01.760
+Cần lấy mẫu trong vùng có điều kiện trung bình đủ ổn định.
+
+00:06:01.760 --> 00:06:05.560
+Ví dụ trên hình so tỷ lệ công suất xuống dưới một phần tư mức trung bình.
+
+00:06:05.560 --> 00:06:09.280
+Với m bằng một, tỷ lệ theo mô hình khoảng 22%.
+
+00:06:09.280 --> 00:06:12.080
+Với m bằng bốn, chỉ còn gần 2%.
+
+00:06:12.080 --> 00:06:15.280
+Giá trị trung bình vẫn được giữ nguyên trong cả hai phép so.
+
+00:06:15.280 --> 00:06:18.000
+Trường hợp m bằng một chính là biên độ Rayleigh.
+
+00:06:18.000 --> 00:06:22.480
+Khi m tăng rất lớn với công suất trung bình cố định, biên độ tiến gần một hằng số.
+
+00:06:22.480 --> 00:06:29.960
+Nếu trộn mẫu ở sát máy phát với mẫu từ rất xa, phương sai còn phản ánh suy hao do khoảng cách và ước lượng m sẽ khó diễn giải.
+
+00:06:29.960 --> 00:06:32.680
+Monte Carlo cho ta một phòng thí nghiệm bằng số.
+
+00:06:32.680 --> 00:06:38.880
+Mỗi lượt sinh trạng thái kênh và tạp âm theo mô hình, truyền ký hiệu, chạy bộ thu rồi so kết quả với bit đã gửi.
+
+00:06:38.880 --> 00:06:42.760
+Lặp nhiều lượt, ta có thể ước lượng tỷ lệ lỗi hoặc xác suất mất liên lạc.
+
+00:06:42.760 --> 00:06:47.800
+Một sinh viên chạy 1.000 phép thử độc lập, thấy 0 lỗi và ghi BER bằng 0 trong báo cáo.
+
+00:06:47.800 --> 00:06:50.920
+Nếu là người chấm, em sẽ yêu cầu bổ sung điều gì?
+
+00:06:50.920 --> 00:06:57.920
+Tự giải trước khi nghe lời giải.
+
+00:06:57.920 --> 00:07:00.120
+Tỷ lệ quan sát đúng là 0 trên 1.000.
+
+00:07:00.120 --> 00:07:02.240
+Nhưng xác suất lỗi thật vẫn có thể dương.
+
+00:07:02.240 --> 00:07:10.560
+Khi không ghi nhận lỗi và giả thiết các phép thử Bernoulli độc lập phù hợp, cận trên một phía ở mức tin cậy 95% xấp xỉ ba chia cho số lần thử.
+
+00:07:10.560 --> 00:07:13.440
+Với 1.000 lần thử, cận gần 0,3%.
+
+00:07:13.440 --> 00:07:19.000
+Muốn thu hẹp xuống khoảng 0,03% trong cùng tình huống không thấy lỗi, cần cỡ 10.000 lần thử độc lập.
+
+00:07:19.000 --> 00:07:24.040
+Khi ước lượng một tỷ lệ khác không, sai số chuẩn thường giảm theo căn bậc hai của số mẫu.
+
+00:07:24.040 --> 00:07:28.800
+Nếu 1.000 bit đều đi qua cùng một lần fading tốt, ta chỉ quan sát một trạng thái kênh.
+
+00:07:28.800 --> 00:07:31.360
+Hãy ghi riêng số bit và số khối kênh độc lập.
+
+00:07:31.360 --> 00:07:35.400
+Đó là điều kiện khiến một kết quả mô phỏng có thể dùng để quyết định thiết kế.

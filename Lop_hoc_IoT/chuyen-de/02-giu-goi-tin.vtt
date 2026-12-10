@@ -1,0 +1,352 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.040
+Một cảm biến ở kho lưu trữ gửi đi bit một nhưng máy thu lại ghi bit không.
+
+00:00:04.040 --> 00:00:05.880
+Hãy đặt mình vào vị trí bộ thu.
+
+00:00:05.880 --> 00:00:09.360
+Nó chỉ thấy một mẫu tín hiệu đã đi qua kênh và bị cộng tạp âm.
+
+00:00:09.360 --> 00:00:11.760
+Nó phải ra quyết định ngay từ mẫu đó.
+
+00:00:11.760 --> 00:00:16.200
+Với BPSK, ta quy ước bit một thành ký hiệu cộng một, bit không thành trừ một.
+
+00:00:16.200 --> 00:00:18.880
+Hai ký hiệu có pha cách nhau 180 độ.
+
+00:00:18.880 --> 00:00:23.080
+Sau đồng bộ pha, trong ví dụ này bộ thu dùng dấu của mẫu để quyết định.
+
+00:00:23.080 --> 00:00:25.560
+Giữ nguyên mẫu tạp âm bằng −0,30.
+
+00:00:25.560 --> 00:00:31.040
+Trên kênh có độ lợi biên độ bằng một, ký hiệu cộng một cho mẫu thu 0,70, ở bên phải ngưỡng.
+
+00:00:31.040 --> 00:00:36.520
+Chỉ đổi độ lợi kênh xuống 0,2, mẫu thu trở thành −0,10, nằm bên trái ngưỡng.
+
+00:00:36.520 --> 00:00:38.560
+Tạp âm trong hai lần hoàn toàn giống nhau.
+
+00:00:38.560 --> 00:00:41.840
+Sự thay đổi quyết định đến từ việc tín hiệu bị kênh làm nhỏ đi.
+
+00:00:41.840 --> 00:00:46.920
+Nếu chia mẫu thu cho hệ số kênh để cân bằng, ta cũng chia cả tạp âm cho một số nhỏ.
+
+00:00:46.920 --> 00:00:49.800
+BER là số bit sai chia số bit đối chiếu.
+
+00:00:49.800 --> 00:00:55.920
+Khi so AWGN với Rayleigh, nhớ giữ cùng năng lượng trung bình trên mỗi bit, cùng điều chế và giả định thu.
+
+00:00:55.920 --> 00:01:00.560
+Những lúc kênh Rayleigh sụt sâu làm BER trung bình cao hơn dù bộ thu biết kênh.
+
+00:01:00.560 --> 00:01:04.480
+Trên đồ thị, mỗi bậc xuống ở trục đứng là xác suất lỗi nhỏ đi mười lần.
+
+00:01:04.480 --> 00:01:08.720
+Để so hai mô hình, cố định một giá trị trên trục ngang rồi đọc hai giao điểm.
+
+00:01:08.720 --> 00:01:13.240
+Hai đường này được tính cho BPSK đồng bộ, một nhánh, không mã hóa.
+
+00:01:13.240 --> 00:01:17.040
+Tại 10 dB, đường AWGN cho khoảng bốn lỗi trên một triệu bit.
+
+00:01:17.040 --> 00:01:19.880
+Đường Rayleigh cho khoảng hai mươi ba lỗi trên một nghìn bit.
+
+00:01:19.880 --> 00:01:21.320
+Đây là trung bình lý thuyết.
+
+00:01:21.320 --> 00:01:24.400
+Một lần đo trong kho có thể thuận lợi hoặc bất lợi hơn.
+
+00:01:24.400 --> 00:01:27.440
+Tại sao chỉ tăng công suất lại tốn kém trên kênh fading?
+
+00:01:27.440 --> 00:01:29.520
+Trung bình cao hơn giúp phần lớn lần thu.
+
+00:01:29.520 --> 00:01:33.280
+Nhưng một phần nhỏ số lần vẫn rơi vào chỗ tín hiệu bị triệt tiêu rất mạnh.
+
+00:01:33.280 --> 00:01:36.080
+Những lần xấu đóng góp đáng kể vào tổng số lỗi.
+
+00:01:36.080 --> 00:01:43.120
+Ở miền SNR cao, đường Rayleigh một nhánh giảm xấp xỉ tỷ lệ nghịch với SNR tuyến tính.
+
+00:01:43.120 --> 00:01:47.600
+Muốn giảm lỗi thêm khoảng mười lần, thường phải tăng công suất cỡ mười lần trong miền này.
+
+00:01:47.600 --> 00:01:52.600
+Vì vậy khi thiết kế, ta tìm thêm một quan sát có cơ hội tốt vào đúng lúc quan sát thứ nhất xấu.
+
+00:01:52.600 --> 00:01:55.160
+Đó là bước chuyển từ tăng công suất sang phân tập.
+
+00:01:55.160 --> 00:01:59.440
+Giả sử cảm biến thích nghi theo một kênh gần như giữ nguyên trong vài chục mili giây.
+
+00:01:59.440 --> 00:02:01.560
+Nó gửi lại sau 3 ms.
+
+00:02:01.560 --> 00:02:06.000
+Nếu lần đầu rơi vào chỗ sụt sâu, lần thứ hai có thể vẫn ở ngay chỗ ấy.
+
+00:02:06.000 --> 00:02:10.160
+Hai lần gửi mới chỉ tạo hai bản, chưa chắc đã tạo hai cơ hội độc lập.
+
+00:02:10.160 --> 00:02:16.200
+Chờ tới 90 ms có thể giúp kênh thay đổi nhiều hơn, nhưng bản tin này phải về trước 20 ms.
+
+00:02:16.200 --> 00:02:18.320
+Phân tập thời gian gặp giới hạn của ứng dụng.
+
+00:02:18.320 --> 00:02:20.640
+Hãy tìm chiều khác để lấy thông tin.
+
+00:02:20.640 --> 00:02:25.320
+Với hai ăng-ten đặt ở các vị trí có fading ít tương quan, ta thu phân tập không gian.
+
+00:02:25.320 --> 00:02:31.040
+Truyền các phần thông tin liên hệ qua những dải tần cách nhau đủ xa so với băng thông tương quan là phân tập tần số.
+
+00:02:31.040 --> 00:02:33.240
+Cũng có thể khai thác phân cực khác nhau.
+
+00:02:33.240 --> 00:02:38.240
+Điều kiện chung là các nhánh ít cùng rơi vào trạng thái xấu và bộ thu có cách khai thác các bản.
+
+00:02:38.240 --> 00:02:41.080
+Độ xa về thời gian hay vị trí chỉ là gợi ý.
+
+00:02:41.080 --> 00:02:45.640
+Cách kiểm tra trực tiếp là đồng bộ hai nhật ký và đếm xem chúng cùng hỏng bao nhiêu lần.
+
+00:02:45.640 --> 00:02:50.480
+Ta cấp cho ba bộ thu cùng hai nhánh có SNR tuyến tính là bốn và một.
+
+00:02:50.480 --> 00:02:55.720
+Giả sử tạp âm mỗi nhánh có phương sai bằng một, độc lập giữa hai nhánh, và bộ thu đã biết pha.
+
+00:02:55.720 --> 00:02:58.240
+Em hãy nghĩ xem mỗi bộ dùng thông tin nào.
+
+00:02:58.240 --> 00:03:00.880
+SC đo chất lượng rồi chỉ giữ nhánh mạnh hơn.
+
+00:03:00.880 --> 00:03:01.920
+Kết quả bằng bốn.
+
+00:03:01.920 --> 00:03:05.240
+Nó dễ triển khai vì sau khâu chọn, chỉ một nhánh đi tiếp.
+
+00:03:05.240 --> 00:03:10.960
+Nếu đề cho SNR theo dB, hãy đổi sang tuyến tính trước khi dùng phép cộng công suất.
+
+00:03:10.960 --> 00:03:13.600
+EGC bù pha rồi cộng cùng trọng số.
+
+00:03:13.600 --> 00:03:17.440
+Biên độ tín hiệu là hai và một, cộng thành ba rồi bình phương được chín.
+
+00:03:17.440 --> 00:03:19.760
+Hai tạp âm độc lập cộng phương sai thành hai.
+
+00:03:19.760 --> 00:03:22.560
+Kết quả là chín chia hai, bằng 4,5.
+
+00:03:22.560 --> 00:03:26.200
+MRC còn điều chỉnh độ lớn trọng số theo kênh và tạp âm.
+
+00:03:26.200 --> 00:03:32.600
+Với các giả định trên, SNR ra là tổng hai SNR nhánh, bằng năm.
+
+00:03:32.600 --> 00:03:36.040
+Đổi lại, bộ thu phải ước lượng chất lượng từng nhánh tốt hơn.
+
+00:03:36.040 --> 00:03:38.960
+Khi trả lời phần so sánh, hãy nêu cả điều kiện.
+
+00:03:38.960 --> 00:03:47.000
+Nếu một nhánh yếu tới mức gần như chỉ có tạp âm, việc thêm nó với trọng số bằng nhánh mạnh có thể làm EGC thua cả SC trong lần thu đó.
+
+00:03:47.000 --> 00:03:49.840
+Xem một trăm khoảng đo đồng bộ dưới dạng một trăm ô.
+
+00:03:49.840 --> 00:03:56.520
+Ta tô màu theo việc nhánh nào dưới ngưỡng SNR: chỉ A, chỉ B, cả hai, hoặc không nhánh nào.
+
+00:03:56.520 --> 00:04:00.200
+Chỉ khi cả hai dưới ngưỡng thì SC cũng không có nhánh dùng được.
+
+00:04:00.200 --> 00:04:05.160
+A ở dưới ngưỡng 10 lần, B ở dưới ngưỡng 20 lần, trong đó có 6 lần trùng nhau.
+
+00:04:05.160 --> 00:04:08.160
+Vậy outage của SC theo số đo là bao nhiêu?
+
+00:04:08.160 --> 00:04:15.160
+Tự giải trước khi nghe lời giải.
+
+00:04:15.160 --> 00:04:16.480
+Xem sáu ô tô đậm.
+
+00:04:16.480 --> 00:04:19.280
+Phần giao bằng 6 trên 100, tức 6%.
+
+00:04:19.280 --> 00:04:23.360
+Nếu giả định hai sự kiện độc lập, tích hai xác suất biên chỉ ra 2%.
+
+00:04:23.360 --> 00:04:26.800
+Nhật ký đã cho phần giao thực, nên ưu tiên dùng thông tin đó.
+
+00:04:26.800 --> 00:04:29.240
+Một mức công suất duy nhất chưa cho biết bậc phân tập.
+
+00:04:29.240 --> 00:04:35.120
+Ta tăng SNR trung bình qua nhiều mức rồi xem xác suất outage giảm nhanh tới đâu ở miền cao.
+
+00:04:35.120 --> 00:04:41.960
+Nếu tăng SNR tuyến tính mười lần mà xác suất gần giảm một trăm lần, độ dốc gợi bậc hai trong miền đang xét.
+
+00:04:41.960 --> 00:04:47.760
+L nhánh Rayleigh độc lập với SNR trung bình cùng tăng có thể cho SC bậc L.
+
+00:04:47.760 --> 00:04:51.880
+Tại phòng thật, hai nhánh cùng bị một kệ kim loại che có thể mất phần lớn lợi ích.
+
+00:04:51.880 --> 00:04:55.160
+Nêu rõ giả định khi đi từ số đo sang mô hình.
+
+00:04:55.160 --> 00:04:58.400
+Bây giờ đưa cảm biến xuống tầng hầm, máy thu ở tầng trên.
+
+00:04:58.400 --> 00:05:00.680
+Ta đặt một nút chuyển tiếp ở chiếu nghỉ có điện.
+
+00:05:00.680 --> 00:05:04.360
+Hai đầu đều nghe được nút giữa dù đường trực tiếp bị tường bê tông chắn.
+
+00:05:04.360 --> 00:05:06.760
+Với DF, nút giữa thu và giải mã.
+
+00:05:06.760 --> 00:05:10.080
+Nếu kiểm tra gói đạt, nó tạo lại ký hiệu sạch để phát tiếp.
+
+00:05:10.080 --> 00:05:15.960
+Nếu giải sai hoặc kiểm tra lỗi thất bại, cách xử lý phụ thuộc giao thức, chẳng hạn bỏ gói hoặc yêu cầu gửi lại.
+
+00:05:15.960 --> 00:05:18.800
+Với AF, nút giữa khuếch đại dạng sóng rồi chuyển tiếp.
+
+00:05:18.800 --> 00:05:24.480
+Nó xử lý đơn giản hơn ở khâu giải mã, nhưng mọi tạp âm đã trộn với tín hiệu ở chặng đầu cũng đi tiếp.
+
+00:05:24.480 --> 00:05:26.840
+Đích còn nhận thêm tạp âm của chính nó.
+
+00:05:26.840 --> 00:05:31.160
+Cách làm bài là lần theo số phận của cùng một gói hoặc cùng một mẫu tín hiệu ở từng chặng.
+
+00:05:31.160 --> 00:05:33.800
+Chặng sau tốt giúp chuyển những gì relay hiện có.
+
+00:05:33.800 --> 00:05:36.920
+Nó không tự tái tạo phần thông tin đã mất ở chặng đầu.
+
+00:05:36.920 --> 00:05:39.520
+Ta dùng DF và giả sử hai chặng độc lập.
+
+00:05:39.520 --> 00:05:42.920
+Chặng đầu thành công 80%, chặng hai 90%.
+
+00:05:42.920 --> 00:05:50.440
+Một gói muốn tới đích qua relay phải vượt qua cả hai, nên xác suất thành công là 0,8 nhân 0,9, bằng 72%.
+
+00:05:50.440 --> 00:05:53.040
+Tuyến qua relay hỏng 28%.
+
+00:05:53.040 --> 00:05:56.960
+Việc rút ngắn khoảng cách hoặc tránh bức tường có thể làm mỗi chặng tốt hơn đáng kể.
+
+00:05:56.960 --> 00:05:59.360
+Nhưng hai chặng nối tiếp vẫn là một hành trình.
+
+00:05:59.360 --> 00:06:04.840
+Trong mô hình từng chặng Rayleigh đơn nhánh tiêu chuẩn, chặng yếu còn chi phối nên bậc phân tập thường vẫn bằng một.
+
+00:06:04.840 --> 00:06:10.360
+Bây giờ đích có thêm một bản trực tiếp, hỏng với xác suất 25%, độc lập với cả tuyến relay.
+
+00:06:10.360 --> 00:06:12.680
+Xác suất mất hết các bản bằng bao nhiêu?
+
+00:06:12.680 --> 00:06:19.680
+Tự giải trước khi nghe lời giải.
+
+00:06:19.680 --> 00:06:23.200
+Lấy 28% nhân 25% được 7%.
+
+00:06:23.200 --> 00:06:25.120
+Hình tam giác giúp kiểm tra phép tính.
+
+00:06:25.120 --> 00:06:27.640
+Dọc theo tuyến nối tiếp, nhân xác suất đi qua.
+
+00:06:27.640 --> 00:06:31.440
+Giữa hai cơ hội song song, xét sự kiện cả hai đều thất bại.
+
+00:06:31.440 --> 00:06:37.400
+Chốt phần hạn chế: relay bán song công thường dùng thêm khe phát, có trễ xử lý, cần nguồn điện và bảo trì.
+
+00:06:37.400 --> 00:06:40.880
+Đặt relay tồi có thể thay một đường yếu bằng hai đường đều yếu.
+
+00:06:40.880 --> 00:06:45.280
+Trong một lượt đo minh họa, cảm biến tầng hầm giao được 78% gói trực tiếp.
+
+00:06:45.280 --> 00:06:49.000
+Một router ở cầu thang tạo hai chặng đạt 98% mỗi chặng.
+
+00:06:49.000 --> 00:06:55.720
+Nếu tạm giả sử độc lập, tỷ lệ giao đầu cuối khoảng 96,04%, cao hơn mục tiêu 95%.
+
+00:06:55.720 --> 00:06:56.920
+Xét thêm độ trễ.
+
+00:06:56.920 --> 00:07:02.600
+Hai lần truyền mất 12 và 15 ms, xử lý và chờ ở router mất 8 ms.
+
+00:07:02.600 --> 00:07:05.200
+Tổng ba khoảng nối tiếp bằng 35 ms.
+
+00:07:05.200 --> 00:07:09.880
+So với hạn 40 ms, chỉ còn 5 ms dự trữ thời gian.
+
+00:07:09.880 --> 00:07:15.240
+Vì hàng đợi có thể dài khi đông thiết bị, cần đo tỷ lệ gói vừa đúng vừa kịp hạn ở giờ tải cao.
+
+00:07:15.240 --> 00:07:18.800
+Nếu hai chặng dùng cùng kênh, chúng còn phải chia sẻ thời gian phát.
+
+00:07:18.800 --> 00:07:22.720
+Một con số PDR trung bình chưa trả lời câu hỏi đúng hạn.
+
+00:07:22.720 --> 00:07:25.760
+Trong mạng Thread có router chuyển gói cho thiết bị cuối.
+
+00:07:25.760 --> 00:07:29.680
+Trong Wi-Fi mesh, điểm truy cập có thể chuyển lưu lượng theo đường trục không dây.
+
+00:07:29.680 --> 00:07:39.160
+Những ví dụ này cho thấy khi nào relay hợp lý: có vị trí trang bị nguồn và nghe tốt cả hai phía, trong khi tăng công suất ở cảm biến tốn pin hoặc không giải quyết được vật cản.

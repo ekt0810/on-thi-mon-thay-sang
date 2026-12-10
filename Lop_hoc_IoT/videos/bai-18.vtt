@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.600
+Trên một sóng mang con, tín hiệu pilot cho thấy kênh làm biên độ giảm một nửa và xoay pha 90°.
+
+00:00:05.600 --> 00:00:11.520
+Máy thu có thể xoay ngược lại và cân bằng biên độ. Tuy nhiên nhân biên độ lên 2 cũng nhân cả tạp âm.
+
+00:00:11.520 --> 00:00:15.240
+Trong khi đó máy phát chưa có phản hồi nên chưa biết sóng mang nào đang yếu.
+
+00:00:15.240 --> 00:00:21.320
+Nó vẫn có thể chọn cấu hình theo thống kê dài hạn. Muốn điều chỉnh nhanh theo kênh, thông tin phải về kịp thời.
+
+00:00:21.320 --> 00:00:26.000
+Giả sử kênh chỉ còn tương quan trong 5 ms nhưng phản hồi mất 20 ms.
+
+00:00:26.000 --> 00:00:33.200
+Máy thu có pilot mới, còn máy phát có thể đang thích nghi theo một trạng thái đã qua. Hãy xét cả người biết kênh lẫn thời điểm họ biết.

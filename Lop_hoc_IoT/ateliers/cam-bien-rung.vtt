@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.920
+Một nút cảm biến rung phải cảnh báo cục bộ trong 2 s.
+
+00:00:02.920 --> 00:00:10.720
+Nó có 64 kB bộ nhớ chạy, 200 kB bộ nhớ chứa mô hình, và phải bắt được ít nhất 97 trong 100 sự kiện.
+
+00:00:10.720 --> 00:00:13.720
+Trước khi xếp hạng mô hình, hãy gạch chân từ “đồng thời”.
+
+00:00:13.720 --> 00:00:17.080
+Chỉ cần trượt một yêu cầu bắt buộc, phương án đó chưa dùng được.
+
+00:00:17.080 --> 00:00:21.000
+Bộ nhớ để lưu trọng số và bộ nhớ để tính toán cần so riêng.
+
+00:00:21.000 --> 00:00:23.880
+Mô hình mất 120 ms để suy luận.
+
+00:00:23.880 --> 00:00:29.520
+Nếu chỉ nhìn con số đó, ta sẽ bỏ quên 1 s lấy mẫu và 80 ms tiền xử lý.
+
+00:00:29.520 --> 00:00:34.760
+Giả sử ba khâu nối tiếp và bắt đầu lấy mẫu kịp, thời gian tới quyết định là 1,2 s.
+
+00:00:34.760 --> 00:00:38.840
+Mất mạng chỉ làm chậm báo từ xa nếu cảm biến tự đưa ra cảnh báo tại chỗ.
+
+00:00:38.840 --> 00:00:41.080
+Hãy ghi giả định này cạnh kết quả.
+
+00:00:41.080 --> 00:00:48.080
+Mô hình A bắt đúng 98 sự kiện, nhưng cần 82 kB bộ nhớ chạy và 270 kB bộ nhớ lưu.
+
+00:00:48.080 --> 00:00:50.800
+Mô hình B nhẹ hơn nhưng chỉ bắt 95 sự kiện.
+
+00:00:50.800 --> 00:00:52.520
+Em sẽ chọn mô hình nào?
+
+00:00:52.520 --> 00:00:54.440
+A vượt cả hai giới hạn bộ nhớ.
+
+00:00:54.440 --> 00:00:57.200
+B vừa bộ nhớ nhưng bỏ sót nhiều hơn giới hạn.
+
+00:00:57.200 --> 00:01:00.440
+Kết luận có ích nhất là cả hai phương án hiện tại đều cần sửa.
+
+00:01:00.440 --> 00:01:03.160
+Hãy nói rõ mỗi phương án trượt tiêu chí nào.
+
+00:01:03.160 --> 00:01:05.400
+Giả sử nút chỉ thức đo mỗi 10 s.
+
+00:01:05.400 --> 00:01:11.040
+Nếu rung xuất hiện ngay sau lần đo rồi kéo dài, nút có thể chờ gần 10 s mới bắt đầu cửa sổ tiếp theo.
+
+00:01:11.040 --> 00:01:14.120
+Nếu rung kết thúc sớm, nút còn có thể bỏ lỡ toàn bộ.
+
+00:01:14.120 --> 00:01:17.120
+Thời gian suy luận nhanh không giải được lỗi ở lịch lấy mẫu.
+
+00:01:17.120 --> 00:01:20.680
+Một hướng thử là ngắt đánh thức từ cảm biến, hoặc bộ đệm thu liên tục.
+
+00:01:20.680 --> 00:01:24.520
+Sau thay đổi, đo lại cả dòng trung bình lẫn độ trễ đầu cuối.
+
+00:01:24.520 --> 00:01:30.440
+Để cải thiện B, em có thể huấn luyện lại có xét lượng tử hóa rồi kiểm tra trên dữ liệu chưa từng dùng để tinh chỉnh.
+
+00:01:30.440 --> 00:01:33.520
+Để cải thiện A, phải giảm cả phần lưu lẫn phần chạy.
+
+00:01:33.520 --> 00:01:36.200
+Khi trình bày, dùng một câu kết luận có điều kiện.
+
+00:01:36.200 --> 00:01:38.600
+Với mô hình hiện tại chưa có phương án đạt đủ.
+
+00:01:38.600 --> 00:01:44.200
+Phép thử tiếp theo phải cho ta số đo trên vi điều khiển thật, thay vì chỉ kích thước tệp trên máy tính.

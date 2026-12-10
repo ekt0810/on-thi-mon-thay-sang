@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.360
+Xét bộ cảnh báo thử nghiệm với chỉ số vô thứ nguyên. Ban đầu đang tắt. Mẫu 79 chưa làm gì, 81 bật cảnh báo.
+
+00:00:07.360 --> 00:00:13.640
+Khi chỉ số xuống 78 rồi 72, cảnh báo vẫn bật. Đến 69, nó mới được xóa.
+
+00:00:13.640 --> 00:00:19.720
+Ngưỡng bật là 80 và ngưỡng xóa là 70. Ở giữa hai ngưỡng, bộ điều khiển nhớ trạng thái trước đó.
+
+00:00:19.720 --> 00:00:23.400
+Điều này hạn chế việc bật tắt liên tục khi số đo dao động quanh ngưỡng.
+
+00:00:23.400 --> 00:00:29.360
+Nếu cảm biến mất tín hiệu, hãy báo lỗi hoặc trạng thái chưa biết. Các số trong ví dụ chỉ minh họa nguyên lý.
+
+00:00:29.360 --> 00:00:36.200
+Trên trạm sạc thật, ngưỡng bảo vệ và cơ cấu ngắt thuộc thiết kế chuyên dụng. Xóa cảnh báo trên màn hình không phải là lệnh đóng điện.

@@ -1,0 +1,1180 @@
+[
+  {
+    "n": 1,
+    "brief": "Hãy lần theo công suất từ máy phát đến máy thu. Dự trữ là phần mức thu còn cao hơn độ nhạy ở đúng cấu hình đang dùng.",
+    "oral": "Một gói đã tới đích. Bạn cần biết thêm gì trước khi kết luận tuyến đủ tốt?",
+    "criteria": [
+      "Đọc đúng điểm tham chiếu tại cổng phát hoặc sau ăng-ten (EIRP).",
+      "Tính công suất thu rồi trừ độ nhạy để được dự trữ theo dB.",
+      "So với dự trữ yêu cầu và đo tỷ lệ giao gói trong điều kiện bất lợi."
+    ],
+    "variants": [
+      {
+        "id": "01a",
+        "prompt": "EIRP 13 dBm, suy hao đường truyền 115 dB, ăng-ten thu 2 dBi, cáp thu mất 1 dB. Độ nhạy −112 dBm. Dự trữ bằng bao nhiêu?",
+        "options": [
+          "11 dB",
+          "9 dB",
+          "13 dB"
+        ],
+        "why": "Mức thu = 13 − 115 + 2 − 1 = −101 dBm. Dự trữ = −101 − (−112) = 11 dB. EIRP đã bao gồm ăng-ten phía phát."
+      },
+      {
+        "id": "01b",
+        "prompt": "Tuyến có dự trữ 7 dB. Ứng dụng yêu cầu dự trữ thiết kế 10 dB. Nút vừa giao thành công một gói. Kết luận nào phù hợp?",
+        "options": [
+          "Gói đã tới, còn thiếu 3 dB so với mục tiêu thiết kế.",
+          "Gói đã tới nên tuyến có dự trữ ít nhất 10 dB.",
+          "Dự trữ dưới 10 dB nên không thể có gói nào tới."
+        ],
+        "why": "Ngưỡng giải mã cho một lần thu và dự trữ để chịu thêm suy hao là hai tiêu chí. Dự trữ 7 dB vẫn dương nhưng thấp hơn mục tiêu 3 dB."
+      }
+    ],
+    "originalEnglish": "What is a link budget? What are its components, and what condition must hold for a link to work? What is the link margin used for?",
+    "examCriteria": [
+      "Lần từ công suất phát qua cáp, ăng-ten, đường truyền đến mức thu. Nhận biết EIRP để tránh tính độ lợi phát hai lần.",
+      "Mức thu phải đáp ứng độ nhạy ở cấu hình và tiêu chí lỗi đã chọn. So thêm dự trữ yêu cầu.",
+      "Giải thích dự trữ bằng một tình huống như cửa kim loại đóng làm giảm mức thu."
+    ]
+  },
+  {
+    "n": 2,
+    "brief": "dBm trả lời “mạnh bao nhiêu”; dB trả lời “gấp mấy lần”; dBi cho biết ăng-ten tập trung bức xạ theo một hướng đến mức nào.",
+    "oral": "Nếu một đồng hồ báo −80 dBm rồi −77 dBm, bạn đọc thay đổi ấy như thế nào?",
+    "criteria": [
+      "Cả hai số là mức công suất với mốc 1 mW.",
+      "Hiệu hai mức là +3 dB, tương ứng công suất xấp xỉ gấp đôi.",
+      "Để cộng hai nguồn độc lập, đổi ra công suất tuyến tính trước."
+    ],
+    "variants": [
+      {
+        "id": "02a",
+        "prompt": "Một bộ phát có công suất 0 dBm. Cáp mất 2 dB, ăng-ten phát có độ lợi 5 dBi theo hướng xét. EIRP theo hướng đó là bao nhiêu?",
+        "options": [
+          "3 dBm",
+          "7 dBm",
+          "−3 dBm"
+        ],
+        "why": "0 dBm tương ứng 1 mW. Sau cáp còn −2 dBm, ăng-ten thêm 5 dB theo hướng xét, nên EIRP là 3 dBm."
+      },
+      {
+        "id": "02b",
+        "prompt": "Hai tín hiệu không tương quan, mỗi nguồn có công suất −60 dBm tại cùng đầu đo. Tổng công suất trung bình xấp xỉ bao nhiêu?",
+        "options": [
+          "−57 dBm",
+          "−120 dBm",
+          "−60 dBm"
+        ],
+        "why": "Mỗi nguồn tương ứng một đơn vị công suất bằng nhau. Gấp đôi công suất là cộng 10 log₁₀(2) ≈ 3,01 dB vào −60 dBm."
+      }
+    ],
+    "originalEnglish": "Distinguish between dB, dBm and dBi. Why do radio engineers use the dB scale instead of watts?",
+    "examCriteria": [
+      "dB diễn tả tỷ số, dBm là công suất với mốc 1 mW, dBi là độ lợi so với ăng-ten đẳng hướng.",
+      "Hiệu giữa −90 và −100 dBm bằng 10 dB. Biết phân biệt mức tuyệt đối với chênh lệch.",
+      "Thang log biến nhân và chia các hệ số thành cộng và trừ, giúp xử lý dải công suất rất rộng."
+    ]
+  },
+  {
+    "n": 3,
+    "brief": "Độ nhạy gắn với băng thông, mức nhiễu và tỷ lệ lỗi yêu cầu. Nhờ kênh hẹp và ký hiệu dài, LoRa thường giải mã được tín hiệu yếu với chi phí là thời gian phát.",
+    "oral": "Vì sao hai bộ thu ghi cùng công suất phát trên hộp vẫn có tầm dùng khác nhau?",
+    "criteria": [
+      "Giải thích nền tạp âm tăng theo băng thông thu.",
+      "Nêu ngưỡng SNR cần cho sơ đồ điều chế và mã hóa.",
+      "Liên hệ ngưỡng công suất thấp hơn với dự trữ, tốc độ và thời gian chiếm kênh."
+    ],
+    "variants": [
+      {
+        "id": "03a",
+        "prompt": "Nền tạp âm quy về đầu vào là −108 dBm. Chế độ thu cần SNR ít nhất −6 dB. Độ nhạy ước tính là bao nhiêu?",
+        "options": [
+          "−114 dBm",
+          "−102 dBm",
+          "−108 dBm"
+        ],
+        "why": "Mức tín hiệu tối thiểu bằng nền tạp âm cộng SNR yêu cầu: −108 + (−6) = −114 dBm. Ngưỡng SNR âm có thể xuất hiện ở chế độ trải phổ."
+      },
+      {
+        "id": "03b",
+        "prompt": "Tại cùng mức thu −121 dBm, cấu hình A có độ nhạy −124 dBm và B có độ nhạy −117 dBm. Với cùng tiêu chí lỗi và môi trường đo, chọn câu đúng.",
+        "options": [
+          "A còn 3 dB dự trữ; B dưới ngưỡng 4 dB.",
+          "B còn 4 dB dự trữ; A dưới ngưỡng 3 dB.",
+          "Cả hai có cùng dự trữ vì công suất thu giống nhau."
+        ],
+        "why": "So từng cấu hình với ngưỡng riêng. A có −121 − (−124) = +3 dB. B có −121 − (−117) = −4 dB."
+      }
+    ],
+    "originalEnglish": "What is receiver sensitivity? Why can LoRa reach much farther than Wi-Fi even though their transmit powers are not very different? What is the trade-off?",
+    "examCriteria": [
+      "Độ nhạy là mức tín hiệu nhỏ nhất đạt tiêu chí lỗi của bộ thu ở cấu hình cho trước.",
+      "Liên hệ băng thông hẹp với ít tạp âm và khả năng giải mã ở SNR thấp của LoRa với dự trữ đường truyền.",
+      "Đổi lại là tốc độ hữu ích thấp và thời gian chiếm kênh dài. So tầm phủ trong cùng điều kiện."
+    ]
+  },
+  {
+    "n": 4,
+    "brief": "Mô hình là lời giải thích cho một kiểu môi trường. Friis lấy đường thoáng làm chuẩn, hai tia cộng thêm phản xạ mặt đất, còn log-distance khớp xu hướng từ dữ liệu đo.",
+    "oral": "Bạn sẽ chọn mô hình nào cho một cánh đồng phẳng có phản xạ rõ, rồi cho một dãy phố có nhiều điểm đo?",
+    "criteria": [
+      "Hai tia cần cộng tín hiệu có pha của đường trực tiếp và phản xạ.",
+      "Log-distance dùng khoảng cách chuẩn và số mũ n để mô tả xu hướng trung bình.",
+      "Shadowing là biến thiên che khuất quanh xu hướng ở cùng khoảng cách."
+    ],
+    "variants": [
+      {
+        "id": "04a",
+        "prompt": "Từ 50 m đến 500 m, suy hao trung vị tăng 35 dB. Trong mô hình log-distance, n bằng bao nhiêu?",
+        "options": [
+          "3,5",
+          "0,35",
+          "7"
+        ],
+        "why": "Khoảng cách tăng mười lần nên log₁₀(500/50) = 1. Độ tăng suy hao bằng 10n dB, do đó n = 3,5."
+      },
+      {
+        "id": "04b",
+        "prompt": "Tại vùng đất bằng, chỉ cần đổi chiều cao ăng-ten một chút, tín hiệu thu lần lượt tạo đỉnh rồi đáy. Cơ chế nào giải thích trực tiếp nhất?",
+        "options": [
+          "Pha tương đối của tia trực tiếp và tia phản xạ thay đổi.",
+          "Công suất tạp âm nhiệt tự tăng giảm theo độ cao.",
+          "Số mũ suy hao n buộc phải thay đổi dấu liên tục."
+        ],
+        "why": "Khi chiều dài hai đường đổi, hai thành phần có thể cộng cùng pha hoặc triệt tiêu. Mô hình hai tia biểu diễn được đặc điểm này."
+      }
+    ],
+    "originalEnglish": "Describe three path-loss models: free-space (Friis/FSPL), two-ray, and log-distance. In which situation is each model appropriate? What do the path-loss exponent n and shadowing represent?",
+    "examCriteria": [
+      "FSPL cho đường truyền thoáng ở trường xa. Hai tia xét tia trực tiếp và phản xạ mặt đất đáng kể.",
+      "Log-distance mô tả suy hao trung vị theo khoảng cách. Hệ số n quy định độ dốc theo log khoảng cách.",
+      "Shadowing là sai lệch do che khuất ở các vị trí quanh trung vị. Lấy số đo tại nhiều điểm để khớp mô hình."
+    ]
+  },
+  {
+    "n": 5,
+    "brief": "Tầm xa tính trên giấy là điểm khởi đầu. Phải xét vị trí ăng-ten, chướng ngại, nhiễu, cáp, độ nhạy, quy định tại nơi lắp và gói thực sự đến đích.",
+    "oral": "Vì sao RSSI đẹp trong nhật ký vẫn có thể đi kèm PDR xấu?",
+    "criteria": [
+      "RSSI thường được ghi ở gói đã nhận; các lần mất có thể không có mẫu RSSI.",
+      "Dùng số thứ tự duy nhất để có mẫu số chính xác.",
+      "So các lượt đo có và vắng vật cản trong cùng cấu hình."
+    ],
+    "variants": [
+      {
+        "id": "05a",
+        "prompt": "Một nút ở 868 MHz phát 250 gói riêng biệt, 18 gói không tới máy chủ. PDR trong lượt này là bao nhiêu?",
+        "options": [
+          "92,8%",
+          "7,2%",
+          "98,2%"
+        ],
+        "why": "Nhận 250 − 18 = 232 gói. PDR = 232/250 = 92,8%. 7,2% là tỷ lệ mất."
+      },
+      {
+        "id": "05b",
+        "prompt": "Cửa sắt đóng thì mất gói nhiều hơn. Phép thử nào giúp kiểm tra giả thuyết cửa gây suy hao?",
+        "options": [
+          "Lặp các lượt mở/đóng cửa, giữ vị trí và tham số phát như nhau.",
+          "Đóng cửa đồng thời tăng SF và đổi vị trí ăng-ten.",
+          "Chỉ so RSSI lớn nhất ở hai ngày có lưu lượng khác nhau."
+        ],
+        "why": "Thay một yếu tố, ghi cả gói gửi và mất, rồi lặp lại để giảm khả năng một biến động ngẫu nhiên bị nhầm thành tác động của cửa."
+      }
+    ],
+    "originalEnglish": "When using a link budget to design a practical IoT link at 868 MHz, which factors must be considered besides transmit power, antenna gains and path loss? Why should the calculated range not be used as the real operating range?",
+    "examCriteria": [
+      "Xét vật cản, vùng Fresnel, độ cao, phân cực, cáp/đầu nối, can nhiễu và dự trữ fading.",
+      "Kiểm tra độ nhạy theo cấu hình và cả chiều phản hồi nếu có. Đối chiếu giới hạn băng tần, công suất tại nơi lắp.",
+      "Giải thích vì sao tầm tính là ước lượng và đề xuất đo PDR gói duy nhất ở vị trí, thời điểm bất lợi."
+    ]
+  },
+  {
+    "n": 6,
+    "brief": "Máy thu cộng các bản sao dưới dạng sóng có pha. Hai tia đều mạnh vẫn có thể cho tổng yếu nếu chúng ngược pha.",
+    "oral": "Làm sao đi vài centimét mà không đổi đáng kể khoảng cách tới máy phát vẫn có thể mất tín hiệu?",
+    "criteria": [
+      "Hình học nhiều đường làm pha tương đối thay đổi.",
+      "Khi ngược pha, hai biên độ gần bằng nhau triệt tiêu khá mạnh.",
+      "Nhiều thành phần nhỏ, không tia trội, gợi mô hình Rayleigh; có thành phần trội gợi Rician."
+    ],
+    "variants": [
+      {
+        "id": "06a",
+        "prompt": "Tia trực tiếp có biên độ 1, tia phản xạ có biên độ 0,5. Khi hai tia ngược pha, công suất còn bao nhiêu so với riêng tia trực tiếp?",
+        "options": [
+          "25%",
+          "50%",
+          "75%"
+        ],
+        "why": "Biên độ tổng bằng |1 − 0,5| = 0,5. Tỷ số công suất là bình phương biên độ, tức 0,25."
+      },
+      {
+        "id": "06b",
+        "prompt": "Thành phần trực tiếp rất ổn định và mạnh hơn hẳn nền tán xạ ngẫu nhiên. Mô hình biên độ nào phù hợp với mô tả này?",
+        "options": [
+          "Rician với thành phần trội.",
+          "Rayleigh với kỳ vọng phức bằng 0.",
+          "Chỉ AWGN vì có đường nhìn thẳng."
+        ],
+        "why": "Rician thêm một thành phần có tính xác định vào phần tán xạ phức. Đường nhìn không làm các đường phản xạ hoặc tạp âm biến mất."
+      }
+    ],
+    "originalEnglish": "What is multipath fading and what causes it? Why does the signal envelope follow a Rayleigh distribution when there is no dominant line-of-sight path? Which model is used when a strong line-of-sight path exists?",
+    "examCriteria": [
+      "Các bản sao phản xạ, tán xạ tới máy thu khác pha nên có thể tăng cường hoặc triệt tiêu.",
+      "Nhiều thành phần nhỏ không có tia trội cho hai thành phần vuông pha gần Gaussian độc lập cùng phương sai, trung bình 0. Độ lớn có phân bố Rayleigh.",
+      "Có thành phần ổn định trội cùng nền tán xạ thì xét Rice/Rician. Hai tia riêng lẻ chỉ minh họa cơ chế cộng pha."
+    ]
+  },
+  {
+    "n": 7,
+    "brief": "Trong Nakagami, công suất trung bình và độ dao động là hai thông tin khác nhau. Khi giữ công suất trung bình, m càng lớn thì công suất tức thời càng ít phân tán.",
+    "oral": "Hai nơi có cùng công suất trung bình nhưng phương sai khác nhau. Làm sao dùng m để so chúng?",
+    "criteria": [
+      "Tính m bằng bình phương trung bình công suất chia phương sai công suất.",
+      "Nhìn m để so dao động tương đối, không dùng m để thay cho công suất thu.",
+      "m = 1 ứng với biên độ Rayleigh; m tiến rất lớn mô tả biên độ gần cố định."
+    ],
+    "variants": [
+      {
+        "id": "07a",
+        "prompt": "Công suất tức thời X có trung bình 2 đơn vị, phương sai 1 đơn vị bình phương. Theo mô hình Nakagami, m bằng bao nhiêu?",
+        "options": [
+          "4",
+          "2",
+          "0,5"
+        ],
+        "why": "m = E[X]²/Var(X) = 2²/1 = 4. X là công suất, không phải biên độ sóng."
+      },
+      {
+        "id": "07b",
+        "prompt": "Hai kênh có cùng Ω, lần lượt m = 0,7 và m = 3. Kênh nào có phương sai công suất lớn hơn?",
+        "options": [
+          "Kênh m = 0,7.",
+          "Kênh m = 3.",
+          "Hai kênh bằng nhau vì cùng Ω."
+        ],
+        "why": "Phương sai công suất bằng Ω²/m. Với cùng Ω, mẫu số nhỏ hơn cho phương sai lớn hơn."
+      }
+    ],
+    "originalEnglish": "What is the Nakagami-m model? What does the parameter m tell us? How are Rayleigh fading and a non-fading channel related to Nakagami-m?",
+    "examCriteria": [
+      "Nakagami-m mô tả phân bố biên độ. Phân biệt Ω là công suất trung bình với m là mức dao động.",
+      "Giữ Ω cố định, m nhỏ làm fading nặng hơn. Với m = 1 thu được biên độ Rayleigh.",
+      "Khi m tăng rất lớn, biên độ tiến gần hằng số. Nêu điều kiện công suất trung bình giữ nguyên."
+    ]
+  },
+  {
+    "n": 8,
+    "brief": "Monte Carlo biến một xác suất khó tính thành tỷ lệ sự kiện trong nhiều phép thử. Sự kiện càng hiếm càng cần nhiều quan sát độc lập.",
+    "oral": "Vì sao 100.000 bit ở cùng một lần fading tốt chưa chắc cho ta một kết luận đáng tin về các lần sụt sâu?",
+    "criteria": [
+      "Phân biệt tổng số bit với số trạng thái kênh độc lập.",
+      "Nêu số lỗi cùng với số phép thử và khoảng tin cậy.",
+      "Với các phép thử độc lập, muốn giảm đôi sai số chuẩn thường cần gấp bốn cỡ mẫu."
+    ],
+    "variants": [
+      {
+        "id": "08a",
+        "prompt": "Giữ nguyên xác suất thật và tăng mẫu độc lập từ 2.500 lên 40.000. Sai số chuẩn của tỷ lệ ước lượng thay đổi thế nào?",
+        "options": [
+          "Giảm còn khoảng một phần tư.",
+          "Giảm còn khoảng một phần mười sáu.",
+          "Tăng khoảng bốn lần."
+        ],
+        "why": "Cỡ mẫu tăng 16 lần. Sai số chuẩn tỷ lệ nghịch với căn bậc hai của N nên giảm 4 lần."
+      },
+      {
+        "id": "08b",
+        "prompt": "0 lỗi trong 30.000 phép thử độc lập. Dùng quy tắc gần đúng 3/N, cận trên một phía 95% là bao nhiêu?",
+        "options": [
+          "Khoảng 10⁻⁴.",
+          "Bằng 0.",
+          "Khoảng 10⁻⁶."
+        ],
+        "why": "3/30.000 = 0,0001. Dữ liệu chưa loại được mọi xác suất lỗi dương; việc không thấy lỗi không chứng minh kênh hoàn hảo."
+      }
+    ],
+    "originalEnglish": "What is Monte Carlo simulation used for in fading research? How does the number of simulation samples affect the reliability of the results?",
+    "examCriteria": [
+      "Mô phỏng Monte Carlo sinh nhiều lần truyền với kênh và tạp âm ngẫu nhiên để ước lượng BER hoặc outage.",
+      "Số mẫu độc lập tăng giúp giảm sai số ngẫu nhiên, sai số chuẩn thường giảm theo 1/√N.",
+      "Nêu vấn đề sự kiện hiếm và mẫu tương quan. Không thấy lỗi trong một lượt vẫn cần cận tin cậy."
+    ]
+  },
+  {
+    "n": 9,
+    "brief": "BPSK biểu diễn bit bằng hai pha đối nhau. Ngay cả khi máy thu biết pha, một lần fading làm tín hiệu yếu đi cũng khiến tạp âm dễ đẩy quyết định qua mốc 0.",
+    "oral": "Hai máy thu gặp cùng một mẫu tạp âm. Vì sao chỉ máy thu trên nhánh yếu lại có thể quyết định sai?",
+    "criteria": [
+      "Viết giá trị quan sát là tín hiệu sau kênh cộng tạp âm.",
+      "Bù pha để xét dấu; suy giảm biên độ làm khoảng cách đến ranh giới nhỏ đi.",
+      "Phân biệt BER trên đầu bit và PER trên đầu gói."
+    ],
+    "variants": [
+      {
+        "id": "09a",
+        "prompt": "Bit 1 ánh xạ thành +1. Sau bù pha, biên độ kênh là 0,3 và tạp âm là −0,4. Với ranh giới 0, kết quả là gì?",
+        "options": [
+          "Giá trị −0,1, quyết định sai bit 1.",
+          "Giá trị +0,1, quyết định đúng bit 1.",
+          "Giá trị +0,7, quyết định đúng bit 1."
+        ],
+        "why": "Giá trị quyết định là 0,3 × 1 − 0,4 = −0,1. Dấu âm tương ứng ký hiệu −1, nên khác bit đã phát."
+      },
+      {
+        "id": "09b",
+        "prompt": "Mười gói, mỗi gói 100 bit. Có 2 lỗi bit và chúng cùng nằm trong một gói. BER và PER là bao nhiêu nếu hỏng một bit làm hỏng gói?",
+        "options": [
+          "BER 0,2% và PER 10%.",
+          "BER 2% và PER 20%.",
+          "BER 0,2% và PER 20%."
+        ],
+        "why": "Có 2/1.000 bit sai và 1/10 gói hỏng. Hai lỗi trong cùng một gói chỉ làm mất một gói."
+      }
+    ],
+    "originalEnglish": "What is BER? How does BPSK work? How do the AWGN channel and the Rayleigh fading channel differ in terms of the received signal and the BER at the same Eb/N0?",
+    "examCriteria": [
+      "BER là số bit sai chia số bit đối chiếu. BPSK dùng hai pha cách 180° để biểu diễn hai bit.",
+      "AWGN cộng tạp âm lên tín hiệu. Rayleigh còn nhân tín hiệu với hệ số kênh ngẫu nhiên.",
+      "Ở cùng Eᵦ/N₀ trung bình với BPSK đồng bộ một nhánh, Rayleigh thường có BER cao hơn do những lần sụt sâu."
+    ]
+  },
+  {
+    "n": 10,
+    "brief": "Trên AWGN, tăng năng lượng tách hai điểm tín hiệu xa nhau so với nhiễu. Trên Rayleigh, vẫn có những lúc kênh sụt sâu dù SNR trung bình cao.",
+    "oral": "Khi đọc đồ thị BER, làm sao biết thêm công suất chỉ dịch điểm làm việc hay thay đổi được độ dốc?",
+    "criteria": [
+      "So các đường ở cùng Eb/N₀ trung bình và nêu giả thiết của phép so.",
+      "Giải thích lỗi do trạng thái SNR tức thời thấp.",
+      "Ở miền cao, bậc phân tập quyết định số lũy thừa của SNR trong quy luật tiệm cận."
+    ],
+    "variants": [
+      {
+        "id": "10a",
+        "prompt": "SNR trung bình là 15 dB. Một lần fading làm độ lợi công suất giảm 20 dB so với trung bình. SNR tức thời xấp xỉ bao nhiêu?",
+        "options": [
+          "−5 dB",
+          "35 dB",
+          "0,75 dB"
+        ],
+        "why": "Trên thang dB, cộng độ lợi công suất tức thời vào SNR trung bình: 15 − 20 = −5 dB."
+      },
+      {
+        "id": "10b",
+        "prompt": "Ở SNR cao, đường lỗi gần tỷ lệ với 1/ρ². Nếu tăng SNR tuyến tính từ 50 lên 100, xác suất lỗi xấp xỉ thay đổi thế nào?",
+        "options": [
+          "Còn một phần tư.",
+          "Còn một nửa.",
+          "Giảm 50 lần."
+        ],
+        "why": "ρ tăng gấp đôi, nên ρ² tăng gấp bốn. Kết luận dùng cho miền tiệm cận được nêu trong đề."
+      }
+    ],
+    "originalEnglish": "On a BER-versus-Eb/N0 plot, the AWGN curve falls very quickly while the Rayleigh curve falls slowly. Explain the cause and state the consequence for system design.",
+    "examCriteria": [
+      "Trên AWGN không có fading ngẫu nhiên, tăng Eᵦ/N₀ làm BER của BPSK giảm rất nhanh.",
+      "Rayleigh có các thời điểm SNR tức thời rất thấp ngay cả khi SNR trung bình cao, nên BER trung bình giảm chậm.",
+      "Hệ quả thiết kế có thể dùng phân tập, mã hóa/xen kẽ hoặc dự trữ. Nêu một điều kiện để biện pháp đã chọn có ích."
+    ]
+  },
+  {
+    "n": 11,
+    "brief": "Phân tập hữu ích khi các bản quan sát cùng thông tin có khả năng hỏng khác nhau. Cần xét tương quan, hạn trễ và tài nguyên dùng để tạo bản sao.",
+    "oral": "Nếu không thể chờ lâu để lặp lại theo thời gian, bạn còn cách tạo phân tập nào?",
+    "criteria": [
+      "Có thể tách theo không gian, tần số hoặc phân cực nếu hệ thống hỗ trợ.",
+      "Dùng thời gian hoặc băng thông tương quan để dự đoán hai quan sát còn giống nhau mức nào.",
+      "Đo tỷ lệ cùng mất và kiểm tra chi phí tài nguyên."
+    ],
+    "variants": [
+      {
+        "id": "11a",
+        "prompt": "Kênh có thời gian tương quan 80 ms. Ứng dụng cho phép 10 ms. Cách nào đáng thử để tạo hai quan sát ít tương quan trong hạn trễ?",
+        "options": [
+          "Hai nhánh thu không gian đã đo thấy tương quan thấp.",
+          "Chờ 160 ms rồi lặp trên đúng tần số đó.",
+          "Gửi lại sau 1 ms và giả sử hai nhánh độc lập."
+        ],
+        "why": "Hai nhánh thu đồng thời không làm tăng trễ chờ 160 ms. Lặp trong 1 ms thường chưa vượt thang tương quan 80 ms."
+      },
+      {
+        "id": "11b",
+        "prompt": "Hai nhánh đều mất 10% gói. Gần như mọi lần mất trên A cũng mất trên B. Bộ chọn nhánh có thể gặp outage gần mức nào nhất?",
+        "options": [
+          "10%.",
+          "1%.",
+          "20%."
+        ],
+        "why": "SC chỉ mất khi cả hai nhánh mất. Nếu hai tập sự kiện gần trùng nhau, phần giao gần 10%. Mức 1% đòi giả thiết độc lập."
+      }
+    ],
+    "originalEnglish": "What is diversity? Name the main types of diversity. Why does diversity combat fading, and what condition must hold for it to be effective?",
+    "examCriteria": [
+      "Phân tập khai thác nhiều quan sát của cùng thông tin với đặc tính suy giảm khác nhau.",
+      "Cho ví dụ phân tập không gian, thời gian và tần số. Có thể thêm phân cực hoặc đường chuyển tiếp độc lập.",
+      "Lợi ích cao khi các nhánh ít cùng sụt và bộ thu chọn hoặc kết hợp được. Nêu đánh đổi tài nguyên hay độ trễ."
+    ]
+  },
+  {
+    "n": 12,
+    "brief": "SC chọn nhánh tốt nhất. EGC bù pha rồi cộng đều. MRC cân cả chất lượng từng nhánh, vì mỗi nhánh đưa vào tổng cả tín hiệu lẫn tạp âm.",
+    "oral": "Tại sao cộng thêm một nhánh rất yếu bằng trọng số như nhánh tốt có thể làm SNR giảm?",
+    "criteria": [
+      "Chuyển SNR sang tuyến tính trước khi tính.",
+      "Với EGC phải cộng biên độ sau bù pha và tính tạp âm đầu ra.",
+      "MRC đạt SNR bằng tổng SNR nhánh trong điều kiện kết hợp lý tưởng và nhiễu độc lập."
+    ],
+    "variants": [
+      {
+        "id": "12a",
+        "prompt": "Hai nhánh đồng pha có SNR tuyến tính 4 và 1, cùng phương sai tạp âm độc lập. Bộ EGC có SNR đầu ra bằng bao nhiêu?",
+        "options": [
+          "4,5",
+          "5",
+          "2,5"
+        ],
+        "why": "Biên độ tương đối là 2 và 1. EGC cho (2+1)²/(1+1) = 4,5. Giá trị 5 là MRC lý tưởng."
+      },
+      {
+        "id": "12b",
+        "prompt": "Hai nhánh có SNR 0 dB và 0 dB. MRC lý tưởng, tạp âm độc lập. Đầu ra xấp xỉ bao nhiêu dB?",
+        "options": [
+          "3 dB",
+          "0 dB",
+          "6 dB"
+        ],
+        "why": "Mỗi nhánh có SNR tuyến tính 1. Tổng là 2, tương đương 10 log₁₀(2) ≈ 3 dB."
+      }
+    ],
+    "originalEnglish": "Compare the three diversity combining techniques: Selection Combining (SC), Equal Gain Combining (EGC) and Maximal Ratio Combining (MRC), in terms of principle, performance and complexity.",
+    "examCriteria": [
+      "SC đo chất lượng và chọn một nhánh, thường đơn giản nhất.",
+      "EGC bù pha rồi cộng với cùng độ lớn trọng số. Nhánh yếu có thể thêm tạp âm nên EGC không luôn hơn SC ở mọi mẫu.",
+      "MRC bù pha và đặt trọng số theo kênh/tạp âm, tối đa SNR dưới giả định phù hợp nhưng cần ước lượng và tính toán nhiều hơn."
+    ]
+  },
+  {
+    "n": 13,
+    "brief": "Outage là sự kiện chất lượng tức thời không đạt một ngưỡng đã chọn. Với SC, outage là phần giao của các lần từng nhánh dưới ngưỡng.",
+    "oral": "Bạn có hai xác suất outage riêng lẻ. Chừng đó đã đủ để tính chính xác outage SC chưa?",
+    "criteria": [
+      "Viết sự kiện cả hai nhánh cùng dưới ngưỡng.",
+      "Cần phân bố chung, số đo đồng thời hoặc giả thiết độc lập.",
+      "Bậc phân tập là độ dốc tiệm cận, cần quan sát nhiều mức SNR để suy ra."
+    ],
+    "variants": [
+      {
+        "id": "13a",
+        "prompt": "Trong 1.000 thời điểm đồng bộ, A dưới ngưỡng 100 lần, B dưới ngưỡng 150 lần, cả hai cùng dưới ngưỡng 45 lần. Outage SC là bao nhiêu?",
+        "options": [
+          "4,5%",
+          "1,5%",
+          "25%"
+        ],
+        "why": "Đã biết số lần giao thực tế. SC mất trong 45/1.000 = 4,5% thời điểm. Không cần giả thiết độc lập."
+      },
+      {
+        "id": "13b",
+        "prompt": "Ba nhánh Rayleigh độc lập đều outage với xác suất 20% tại một mức SNR. Xác suất SC không tìm được nhánh đạt ngưỡng là bao nhiêu?",
+        "options": [
+          "0,8%",
+          "6%",
+          "60%"
+        ],
+        "why": "Cả ba phải mất cùng lúc. 0,2³ = 0,008 = 0,8%. Đây là xác suất tại một điểm hoạt động."
+      }
+    ],
+    "originalEnglish": "How should the outage probability of an SC system be interpreted? What is the diversity order, and what does it tell us about a system?",
+    "examCriteria": [
+      "SC outage khi SNR của nhánh tốt nhất vẫn thấp hơn ngưỡng. Đó là giao các sự kiện từng nhánh xấu.",
+      "Chỉ nhân xác suất biên khi các nhánh độc lập. Nếu có nhật ký đồng thời, đếm trực tiếp phần giao.",
+      "Bậc phân tập là độ dốc tiệm cận của lỗi hoặc outage theo SNR trung bình. L nhánh Rayleigh độc lập có thể đạt bậc L."
+    ]
+  },
+  {
+    "n": 14,
+    "brief": "Relay DF tạo lại bản tin sau khi giải mã; relay AF chuyển tiếp dạng sóng đã thu. Chặng đầu yếu sẽ ảnh hưởng đến hai cơ chế theo những cách khác nhau.",
+    "oral": "Đường relay tới đích rất tốt. Vì sao điều đó chưa đủ để bảo đảm dữ liệu đúng?",
+    "criteria": [
+      "DF có thể tái tạo một chuỗi bit sai nếu không phát hiện được lỗi.",
+      "AF khuếch đại cả tạp âm của chặng đầu.",
+      "Cần xét kiểm tra lỗi và chất lượng cả hai chặng."
+    ],
+    "variants": [
+      {
+        "id": "14a",
+        "prompt": "Một relay chỉ thay đổi độ lợi của dạng sóng thu rồi phát nó đi; nó không tìm ranh giới bit hay giải mã. Đây là phương thức gì?",
+        "options": [
+          "AF; tạp âm tại relay có thể được chuyển tiếp.",
+          "DF; tạp âm tại relay được loại sau khi giải mã.",
+          "SC; relay chọn nhánh có SNR cao nhất."
+        ],
+        "why": "AF làm việc trên dạng sóng. Vì nó không quyết định bit để tái tạo dữ liệu, tín hiệu và tạp âm đầu vào đều đi qua bộ khuếch đại."
+      },
+      {
+        "id": "14b",
+        "prompt": "Relay DF kiểm tra CRC và bỏ gói khi CRC thất bại. Điều gì xảy ra với lượt gửi đó nếu không có đường trực tiếp hay truyền lại?",
+        "options": [
+          "Đích không nhận được bản qua relay.",
+          "Đích chắc chắn nhận đúng vì relay có CRC.",
+          "Relay chuyển tiếp nguyên tạp âm chặng đầu."
+        ],
+        "why": "CRC giúp phát hiện gói hỏng. Nếu relay bỏ gói và không còn cơ hội nhận khác, lượt gửi đó thất bại."
+      }
+    ],
+    "originalEnglish": "What is a relay and why is it used? Compare Decode-and-Forward (DF) with Amplify-and-Forward (AF).",
+    "examCriteria": [
+      "Relay là nút nhận rồi chuyển tiếp, có thể vượt điểm khuất hoặc rút ngắn từng chặng.",
+      "DF giải mã, kiểm tra rồi mã hóa lại. Nêu hậu quả khi chặng đầu không giải được.",
+      "AF khuếch đại dạng sóng nên chuyển cả tạp âm. So yêu cầu xử lý và chất lượng đầu cuối."
+    ]
+  },
+  {
+    "n": 15,
+    "brief": "Hai chặng nối tiếp là một hành trình: cả hai phải tốt. Hai bản qua các đường độc lập là hai cơ hội: đích chỉ cần một bản đúng.",
+    "oral": "Vẽ hai sơ đồ và chỉ ra khi nào bạn nhân xác suất thành công, khi nào bạn nhân xác suất hỏng.",
+    "criteria": [
+      "Tuyến DF nối tiếp độc lập nhân xác suất thành công rồi lấy phần bù để tính hỏng.",
+      "Đích nhận qua nhiều đường độc lập nhân xác suất hỏng nếu chỉ cần một bản đúng.",
+      "Lợi ích giảm khoảng cách không tự làm tăng bậc phân tập."
+    ],
+    "variants": [
+      {
+        "id": "15a",
+        "prompt": "Một tuyến DF gồm hai chặng độc lập có xác suất thành công 80% và 90%. Không truyền lại. Xác suất hỏng toàn tuyến là bao nhiêu?",
+        "options": [
+          "28%",
+          "2%",
+          "30%"
+        ],
+        "why": "Thành công cả tuyến là 0,8 × 0,9 = 0,72. Hỏng ít nhất một chặng có xác suất 1 − 0,72 = 28%."
+      },
+      {
+        "id": "15b",
+        "prompt": "Một bản qua relay hỏng 25%, bản trực tiếp độc lập hỏng 12%. Đích dùng bất kỳ bản đúng nào. Xác suất không nhận được bản đúng là bao nhiêu?",
+        "options": [
+          "3%",
+          "37%",
+          "22%"
+        ],
+        "why": "Hai bản phải cùng hỏng: 0,25 × 0,12 = 0,03. Đích có 97% cơ hội nhận ít nhất một bản đúng."
+      }
+    ],
+    "originalEnglish": "Where do the main benefits of relaying come from? Why does an ordinary two-hop relay not increase the diversity order? State the limitations of using relays.",
+    "examCriteria": [
+      "Hai chặng ngắn có thể giảm suy hao hoặc tránh vật cản. Mỗi gói trên tuyến nối tiếp phải qua cả hai.",
+      "Mô tả sự khác nhau giữa hai chặng nối tiếp và hai đường song song. Tuyến Rayleigh hai chặng đơn nhánh thông thường vẫn bậc một.",
+      "Bàn về khe truyền bán song công, độ trễ, nguồn nuôi và điểm hỏng của relay."
+    ]
+  },
+  {
+    "n": 16,
+    "brief": "Một router nhiều chặng có ích khi vị trí của nó tạo ra hai đường dễ truyền. Tiêu chí quyết định vẫn là độ tin cậy và độ trễ đầu cuối, cùng nguồn điện cho nút trung gian.",
+    "oral": "Bạn sẽ đo thêm gì ngoài RSSI trước khi đặt router ở cầu thang?",
+    "criteria": [
+      "Đo PDR của cả hành trình và chiều xác nhận nếu giao thức cần.",
+      "Ghi trễ từng chặng, thời gian xử lý và hàng đợi vào giờ tải cao.",
+      "Kiểm tra nguồn nuôi, điểm lắp và chi phí bảo trì."
+    ],
+    "variants": [
+      {
+        "id": "16a",
+        "prompt": "Hai chặng độc lập truyền thành công 96% và 96%; mục tiêu đầu cuối là 93% trước truyền lại. Tuyến đạt không?",
+        "options": [
+          "Chưa đạt; PDR khoảng 92,16%.",
+          "Đạt; PDR đầu cuối bằng 96%.",
+          "Đạt; PDR đầu cuối khoảng 99,84%."
+        ],
+        "why": "Tuyến nối tiếp cần cả hai chặng tốt: 0,96² = 0,9216. Con số 96% chỉ thuộc từng chặng."
+      },
+      {
+        "id": "16b",
+        "prompt": "Mỗi chặng của một tuyến hai chặng mất 18 ms, relay xử lý 8 ms, hàng đợi giờ cao điểm thêm 12 ms. Hạn là 50 ms. Kết luận nào đúng?",
+        "options": [
+          "Tổng 56 ms, vượt hạn 6 ms.",
+          "Tổng 44 ms, còn 6 ms dự trữ.",
+          "Tổng 38 ms, còn 12 ms dự trữ."
+        ],
+        "why": "Cộng các thành phần trên hành trình: 18 + 8 + 12 + 18 = 56 ms. Bỏ hàng đợi sẽ dẫn tới kết luận ngược."
+      }
+    ],
+    "originalEnglish": "Give examples of real systems that use relaying or multi-hop ideas. When should a relay be preferred over simply increasing the transmit power?",
+    "examCriteria": [
+      "Nêu hệ thống cụ thể như router Thread chuyển gói hoặc Wi-Fi mesh dùng đường trục không dây.",
+      "Đưa tình huống đường trực tiếp bị chắn hoặc bị giới hạn công suất, hai chặng ngắn khả thi hơn.",
+      "Đánh giá cả hai chặng, nguồn cho relay, hạn trễ và tải kênh trước khi chốt vị trí."
+    ]
+  },
+  {
+    "n": 17,
+    "brief": "Shannon cho một giới hạn tốc độ dựa vào băng thông và SNR. Với fading, phải hỏi từ mã đi qua nhiều trạng thái hay chỉ nằm trong một trạng thái.",
+    "oral": "Một link có tốc độ trung bình dài hạn lớn hơn tốc độ bạn cần. Vì sao vẫn có thể hỏng nhiều gói ngắn?",
+    "criteria": [
+      "Tính C tức thời theo SNR từng trạng thái.",
+      "Từ mã đủ dài có thể khai thác trung bình qua nhiều trạng thái.",
+      "Gói ngắn ở một trạng thái bị outage khi dung lượng trạng thái đó thấp hơn tốc độ mục tiêu."
+    ],
+    "variants": [
+      {
+        "id": "17a",
+        "prompt": "Kênh AWGN có băng thông 2 MHz, SNR tuyến tính bằng 7. Dung lượng là bao nhiêu?",
+        "options": [
+          "6 Mbit/s",
+          "14 Mbit/s",
+          "3 Mbit/s"
+        ],
+        "why": "log₂(1+7) = 3 bit/s/Hz. Nhân với 2 MHz cho 6 Mbit/s. SNR trong công thức phải ở thang tuyến tính."
+      },
+      {
+        "id": "17b",
+        "prompt": "Kênh cho 1 Mbit/s trong 30% thời gian và 4 Mbit/s trong 70%. Một gói ngắn cần 3 Mbit/s và nằm trọn trong một trạng thái. Outage là bao nhiêu?",
+        "options": [
+          "30%",
+          "0%",
+          "70%"
+        ],
+        "why": "Trạng thái 1 Mbit/s không đáp ứng nên outage là 30%. Dung lượng trung bình dài hạn 3,1 Mbit/s không bảo đảm cho từng gói ngắn."
+      }
+    ],
+    "originalEnglish": "What is channel capacity (Shannon) and what does it mean? Which two factors determine it? On a fading channel, is capacity still a single fixed number?",
+    "examCriteria": [
+      "Dung lượng là giới hạn tốc độ tin cậy theo mô hình và ràng buộc đã nêu, khi mã đủ dài.",
+      "Trên AWGN, C = B log₂(1+SNR) với B theo Hz và SNR tuyến tính. Thông lượng ứng dụng còn chịu overhead.",
+      "Trên fading, dung lượng tức thời đổi theo kênh. Phân biệt trung bình dài hạn và xác suất thiếu tốc độ cho gói ngắn."
+    ]
+  },
+  {
+    "n": 18,
+    "brief": "CSI mô tả kênh làm suy giảm biên độ và xoay pha ra sao. Ai biết kênh, biết chi tiết đến đâu và biết kịp lúc nào sẽ quyết định có thể thích nghi gì.",
+    "oral": "Trong một gói OFDM, phía thu vừa đọc pilot còn phía phát chưa được phản hồi. Hãy nêu một thao tác hợp lý cho mỗi phía.",
+    "criteria": [
+      "Máy thu ước lượng, bù pha hoặc cân bằng theo sóng mang con.",
+      "Máy phát có thể dùng cấu hình cố định theo thống kê khi chưa có thông tin tức thời.",
+      "Phản hồi hoặc tính thuận nghịch cần đủ chính xác và đủ mới để thích nghi."
+    ],
+    "variants": [
+      {
+        "id": "18a",
+        "prompt": "Máy thu biết kênh làm quay pha −60°. Bỏ qua sai số ước lượng, bước bù pha thích hợp là gì?",
+        "options": [
+          "Quay tín hiệu thu +60°.",
+          "Quay tín hiệu thu thêm −60°.",
+          "Tăng công suất phát 60 dB."
+        ],
+        "why": "Bù pha đảo phép quay của kênh. Biên độ và pha là hai đại lượng khác nhau; công suất phát không thể thay cho bước này."
+      },
+      {
+        "id": "18b",
+        "prompt": "Phản hồi kênh đến sau 25 ms trong khi kênh biến đổi đáng kể sau khoảng 4 ms. Hành động nào hợp lý nhất?",
+        "options": [
+          "Xét độ cũ của CSI trước khi chọn tốc độ cho gói mới.",
+          "Dùng nguyên CSI đó như biết kênh hiện tại chính xác.",
+          "Bỏ pilot ở máy thu vì đã có phản hồi cũ ở máy phát."
+        ],
+        "why": "Đường phản hồi dài hơn nhiều thang tương quan. Ước lượng từng đúng ở thời điểm đo có thể dự báo kém cho gói hiện tại."
+      }
+    ],
+    "originalEnglish": "What is Channel State Information (CSI)? Consider three cases: no CSI, CSI at the receiver only, and CSI at both transmitter and receiver. What can be adapted in each case? Give a practical example.",
+    "examCriteria": [
+      "CSI là thông tin về hệ số kênh, gồm độ lớn và pha, có thể khác theo thời điểm, sóng mang hoặc cặp ăng-ten.",
+      "Chưa biết CSI tức thời: chọn theo thống kê. Chỉ bộ thu biết: bù kênh/kết hợp. Hai phía biết: còn có thể thích nghi công suất, tốc độ hoặc hướng phát.",
+      "Dùng ví dụ pilot và phản hồi. Xét thời gian CSI đến máy phát so với tốc độ thay đổi kênh."
+    ]
+  },
+  {
+    "n": 19,
+    "brief": "Water-filling dùng công suất ở nơi nó tăng tổng tốc độ hiệu quả nhất. Đảo kênh lại bù công suất cho kênh yếu để giữ SNR nhận ổn định.",
+    "oral": "Vì sao kênh rất xấu có thể bị tắt trong water-filling và lại đòi quá nhiều công suất khi đảo kênh?",
+    "criteria": [
+      "Đáy tương đương là tạp âm chia độ lợi kênh; chỉ đổ công suất trên đáy thấp hơn mực nước.",
+      "Đảo kênh cần công suất tỷ lệ với nghịch đảo độ lợi công suất.",
+      "Ngưỡng cắt cho phép hoãn hoặc bỏ các trạng thái quá yếu."
+    ],
+    "variants": [
+      {
+        "id": "19a",
+        "prompt": "Hai kênh con bằng băng thông có mức đáy 2 và 6. Ngân sách 2 đơn vị công suất. Water-filling phân bổ thế nào?",
+        "options": [
+          "(2, 0)",
+          "(1, 1)",
+          "(0, 2)"
+        ],
+        "why": "Dồn 2 vào đáy 2 chỉ đưa mực nước lên 4, vẫn thấp hơn đáy 6. Kênh thứ hai chưa được cấp công suất."
+      },
+      {
+        "id": "19b",
+        "prompt": "Độ lợi công suất g giảm từ 0,5 xuống 0,05. Để giữ nguyên SNR thu khi đảo kênh và nền tạp âm cố định, công suất phát cần thay đổi thế nào?",
+        "options": [
+          "Tăng 10 lần.",
+          "Giảm 10 lần.",
+          "Tăng 100 lần."
+        ],
+        "why": "SNR tỷ lệ với công suất phát nhân g. Khi g giảm mười lần, công suất phải tăng mười lần để giữ nguyên tích."
+      }
+    ],
+    "originalEnglish": "Explain the ideas behind water-filling and channel inversion. Why is full channel inversion impractical on a Rayleigh channel, and how is this handled? In which SNR regime is water-filling most useful?",
+    "examCriteria": [
+      "Water-filling phân công suất theo chất lượng để tăng tổng tốc độ, dồn cho kênh tốt. Với ràng buộc công suất trung bình, lợi ích so với chia đều thường rõ ở SNR thấp.",
+      "Đảo kênh bù nghịch độ lợi công suất để giữ SNR thu. Rayleigh có thể sụt rất sâu, làm công suất cần cho đảo hoàn toàn có kỳ vọng vô hạn.",
+      "Giới hạn công suất, cắt ngưỡng và hoãn/bỏ lượt quá xấu. Nêu cái giá là chờ hoặc outage."
+    ]
+  },
+  {
+    "n": 20,
+    "brief": "Một động tác tay thay đổi các đường phản xạ. CSI giữ biến thiên theo sóng mang, pha và thời gian nên có thể thấy những thay đổi bị mất khi chỉ đọc mức thu gộp.",
+    "oral": "Hãy cho một ví dụ hai trạng thái có tổng công suất bằng nhau nhưng dấu vết theo tần số khác nhau.",
+    "criteria": [
+      "Có thể chọn hai cặp (1,5; 0,5) và (0,5; 1,5), cùng tổng 2.",
+      "CSI còn có thông tin pha và chuỗi qua nhiều gói.",
+      "Trích đặc trưng rồi đánh giá bộ phân lớp trên dữ liệu chưa dùng khi huấn luyện."
+    ],
+    "variants": [
+      {
+        "id": "20a",
+        "prompt": "Trong một minh họa, công suất hai sóng mang đổi từ (2; 1) sang (1; 2). Nhận định nào đúng?",
+        "options": [
+          "Tổng giữ nguyên, phân bố theo sóng mang đã đổi.",
+          "Tổng tăng gấp đôi vì có hai sóng mang thay đổi.",
+          "CSI không thể đổi khi tổng công suất giữ nguyên."
+        ],
+        "why": "Cả hai tổng đều là 3. Một chỉ số gộp có thể bỏ mất sự hoán đổi, trong khi thông tin theo từng sóng mang giữ được nó."
+      },
+      {
+        "id": "20b",
+        "prompt": "Vì sao hệ thống nhận dạng cử chỉ thường lấy CSI từ nhiều gói liên tiếp?",
+        "options": [
+          "Để học trình tự, chiều và tốc độ biến thiên của kênh.",
+          "Để mỗi gói tự đo được chính xác vị trí từng ngón tay.",
+          "Để tổng RSSI của một gói tự chuyển thành pha tuyệt đối."
+        ],
+        "why": "Một chuỗi quan sát thể hiện động học theo thời gian. Một mẫu CSI đơn lẻ thường còn phụ thuộc mạnh vào kênh nền và vị trí."
+      }
+    ],
+    "originalEnglish": "On what principle does Wi-Fi sensing recognise gestures? How does CSI differ from RSSI, and why is CSI better suited to this task?",
+    "examCriteria": [
+      "Tay làm thay đổi đường phản xạ, tạo biến thiên biên độ và pha theo thời gian.",
+      "RSSI gộp cường độ, CSI giữ chi tiết theo sóng mang/cặp ăng-ten. Hai động tác có thể cùng RSSI nhưng khác CSI.",
+      "Thu chuỗi CSI, xử lý nhiễu, trích đặc trưng rồi nhận dạng. Kiểm tra trên lượt đo mới."
+    ]
+  },
+  {
+    "n": 21,
+    "brief": "Để biết mô hình có dùng được ngoài buổi ghi ban đầu không, hãy kiểm tra đúng kiểu thay đổi mà ứng dụng sẽ gặp: người mới, phòng mới, vị trí mới hoặc có người đi ngang.",
+    "oral": "Mô hình đạt điểm rất cao khi chia ngẫu nhiên cửa sổ chồng lấn. Bạn sẽ đánh giá lại thế nào?",
+    "criteria": [
+      "Chia theo người, phòng hoặc phiên ghi trước khi cắt cửa sổ.",
+      "Chỉ khớp tham số tiền xử lý và mô hình trên tập huấn luyện.",
+      "Đếm cả nhầm lẫn theo lớp, báo động giả lúc đứng yên và lỗi trong điều kiện mới."
+    ],
+    "variants": [
+      {
+        "id": "21a",
+        "prompt": "Mục tiêu là nhận dạng cử chỉ khi triển khai ở phòng chưa từng dùng. Phép chia nào kiểm tra sát mục tiêu nhất?",
+        "options": [
+          "Giữ toàn bộ dữ liệu của một số phòng cho tập kiểm tra cuối.",
+          "Trộn mọi gói từ mọi phòng rồi chia theo tỷ lệ 80/20.",
+          "Dùng tập kiểm tra để chọn bộ lọc cho từng phòng."
+        ],
+        "why": "Tập kiểm tra cần chứa phòng chưa xuất hiện khi xây dựng hệ thống. Trộn theo gói có thể đưa dấu vết cùng phòng vào cả hai tập."
+      },
+      {
+        "id": "21b",
+        "prompt": "Hệ thống báo cử chỉ 15 lần trong 30 phút ghi nhận lúc không ai ra hiệu. Chỉ số phù hợp để báo cho thử nghiệm này là gì?",
+        "options": [
+          "0,5 cảnh báo giả mỗi phút.",
+          "Độ chính xác nhận cử chỉ là 50%.",
+          "Tỷ lệ bỏ sót cử chỉ là 15%."
+        ],
+        "why": "Có mẫu số thời gian ở trạng thái không cử chỉ, nên tính được 15/30 = 0,5 báo giả/phút. Không có số cử chỉ thật để suy ra tỷ lệ bỏ sót."
+      }
+    ],
+    "originalEnglish": "Besides the gesture itself, which factors make CSI fluctuate and make a recognition system unstable? State the main remedies and the limitations of this technology.",
+    "examCriteria": [
+      "Ngoài cử chỉ còn có thay đổi phòng/người, nền chuyển động, vị trí ăng-ten, nhịp gói và sai pha phần cứng.",
+      "Đo nền, hiệu chỉnh hoặc lọc, thu nhiều bối cảnh. Tách người hoặc phòng trước khi tạo cửa sổ dữ liệu.",
+      "Nêu khó khăn khi có nhiều người hoặc chuyển sang phòng mới. Dùng ma trận nhầm lẫn và cảnh báo giả để đánh giá."
+    ]
+  },
+  {
+    "n": 22,
+    "brief": "Bắt đầu từ nhu cầu của thiết bị: bao nhiêu byte, gửi thường xuyên không, chờ lệnh xuống được bao lâu và có nguồn điện nào. Các câu trả lời quyết định nên dùng LoRaWAN, Wi-Fi hay mạng di động.",
+    "oral": "Một đồng hồ và một camera cùng cách bộ thu 300 m. Vì sao khoảng cách chưa đủ để chọn chung công nghệ?",
+    "criteria": [
+      "Ước tính tải ứng dụng, đặc biệt khi cần dữ liệu liên tục.",
+      "Xét vùng phủ, tầm xuống, độ trễ, nguồn điện và chi phí kết nối.",
+      "LoRa là điều chế; LoRaWAN còn quy định giao thức giữa thiết bị, gateway và máy chủ."
+    ],
+    "variants": [
+      {
+        "id": "22a",
+        "prompt": "Cảm biến gửi 30 byte mỗi 10 phút. Bỏ qua mọi tiêu đề, tải dữ liệu trung bình bằng bao nhiêu?",
+        "options": [
+          "0,4 bit/s",
+          "4 bit/s",
+          "24 bit/s"
+        ],
+        "why": "30 byte = 240 bit; 10 phút = 600 giây. Tải ứng dụng trung bình là 240/600 = 0,4 bit/s. Tốc độ vô tuyến trong lúc phát có thể cao hơn nhiều."
+      },
+      {
+        "id": "22b",
+        "prompt": "Hai mô-đun gửi trực tiếp bằng điều chế LoRa, không triển khai tầng giao thức mạng. Có thể suy ra điều gì?",
+        "options": [
+          "Đã dùng lớp vật lý LoRa; chưa đủ dữ kiện để gọi là mạng LoRaWAN.",
+          "Đã có đầy đủ máy chủ mạng và quản lý khóa LoRaWAN.",
+          "Đã có khả năng nhận lệnh mọi lúc như LoRaWAN Class C."
+        ],
+        "why": "Điều chế chỉ xác định cách truyền dạng sóng. LoRaWAN còn quy định khung tin, truy nhập, bảo mật và kiến trúc mạng."
+      }
+    ],
+    "originalEnglish": "What are LoRa and LoRaWAN? Compare LoRaWAN with Wi-Fi and cellular networks (4G/5G) in terms of coverage, data rate, power consumption and typical applications.",
+    "examCriteria": [
+      "LoRa là điều chế ở lớp vật lý, LoRaWAN là giao thức/kiến trúc mạng có gateway và máy chủ.",
+      "So ba công nghệ theo tầm phủ, tốc độ, nguồn điện trong tình huống cụ thể. Phân biệt di động băng rộng với NB-IoT/LTE-M.",
+      "Chọn một công nghệ cho đồng hồ đọc thưa và một công nghệ cho camera liên tục, nêu lý do và điều kiện triển khai."
+    ]
+  },
+  {
+    "n": 23,
+    "brief": "SF cao kéo dài ký hiệu để bộ thu giải được tín hiệu yếu hơn. Hãy xét chi phí trên một gói giao thành công, gồm cả lần phát lại, thay vì chỉ so thời gian một lần TX.",
+    "oral": "Khi chọn SF, trường hợp nào một chế độ chậm lại có thể dùng ít thời gian phát hơn cho mỗi gói tới đích?",
+    "criteria": [
+      "Giữ cố định băng thông, tải tin và công suất khi so sánh phù hợp.",
+      "Tính thời gian mỗi ký hiệu theo 2 mũ SF chia băng thông.",
+      "Với thử độc lập tới thành công, so thời gian một lượt chia xác suất nhận; xét riêng ràng buộc thời hạn."
+    ],
+    "variants": [
+      {
+        "id": "23a",
+        "prompt": "Giữ nguyên băng thông, tăng SF từ 8 lên 10. Thời gian một ký hiệu thay đổi thế nào?",
+        "options": [
+          "Tăng 4 lần.",
+          "Tăng 2 lần.",
+          "Tăng 10/8 lần."
+        ],
+        "why": "Thời gian ký hiệu tỷ lệ 2 mũ SF. Chênh hai bậc cho 2² = 4. Thời gian gói hoàn chỉnh còn phụ thuộc số ký hiệu."
+      },
+      {
+        "id": "23b",
+        "prompt": "Cùng công suất: A phát 0,12 s, nhận thành công 40%; B phát 0,18 s, nhận thành công 90%. Thử độc lập tới thành công. Chỉ tính TX, chọn phương án nào?",
+        "options": [
+          "B, khoảng 0,20 s cho một gói thành công.",
+          "A, khoảng 0,12 s cho một gói thành công.",
+          "A, khoảng 0,048 s cho một gói thành công."
+        ],
+        "why": "A dùng 0,12/0,40 = 0,30 s; B dùng 0,18/0,90 = 0,20 s. Phải chia cho xác suất nhận để tính cả số lần thử trung bình."
+      }
+    ],
+    "originalEnglish": "What is the LoRa Spreading Factor (SF)? How do low and high SF differ in terms of coverage, data rate, time on air and energy consumption?",
+    "examCriteria": [
+      "Với băng thông cố định, một ký hiệu LoRa có 2^SF chip và thời gian ký hiệu tăng khi SF tăng.",
+      "SF cao giúp giải mã tín hiệu yếu, thường tăng tầm hữu dụng nhưng tốc độ thấp và thời gian phát dài hơn. SF thấp có chiều đánh đổi ngược lại.",
+      "Phân biệt năng lượng mỗi lần gửi và mỗi gói giao thành công nếu phải thử lại. Xét PDR cùng thời gian chiếm kênh."
+    ]
+  },
+  {
+    "n": 24,
+    "brief": "Đặt gateway là chọn một tập vị trí đạt yêu cầu cho các nút trong giới hạn chi phí và nơi lắp. Tâm cụm chỉ cho biết điểm gần về hình học; tòa nhà, điện và đường trục còn quyết định khả năng dùng thật.",
+    "oral": "Nếu một tâm K-means nằm trên mái không được phép lắp, bạn đưa thông tin đó vào bước tối ưu thế nào?",
+    "criteria": [
+      "Ánh xạ hoặc ràng buộc phương án vào các vị trí lắp khả thi.",
+      "Dùng PSO đánh giá cả bộ vị trí theo độ phủ, chi phí và ràng buộc ưu tiên.",
+      "Kiểm tra bằng dữ liệu đo cùng cấu hình, loại bản trùng khi tính PDR."
+    ],
+    "variants": [
+      {
+        "id": "24a",
+        "prompt": "Phương án A phủ 99/100 nút nhưng chỉ 3/4 nút bắt buộc; B phủ 96/100 và đủ 4/4. Nếu phủ đủ bốn nút là điều kiện cứng, chọn gì?",
+        "options": [
+          "B trong hai phương án vì đạt điều kiện cứng.",
+          "A vì tổng số nút được phủ cao hơn.",
+          "Hai phương án tương đương nếu cùng số gateway."
+        ],
+        "why": "Một phương án vi phạm điều kiện bắt buộc không trở thành khả thi nhờ có điểm trung bình tốt hơn. Sau khi lọc phương án mới so mục tiêu phụ."
+      },
+      {
+        "id": "24b",
+        "prompt": "Gateway A nghe được 80 số thứ tự khác nhau, gateway B nghe được 70; có 58 số xuất hiện ở cả hai. Nút đã phát 100 gói. PDR sau loại trùng là bao nhiêu?",
+        "options": [
+          "92%",
+          "150%",
+          "58%"
+        ],
+        "why": "Số gói duy nhất là 80 + 70 − 58 = 92. Chia 100 gói đã phát được PDR 92%."
+      }
+    ],
+    "originalEnglish": "What is the LoRaWAN gateway placement problem in an urban area and why is it important? Describe the roles of K-means and Particle Swarm Optimization (PSO) in the group's solution, and the metrics used for evaluation.",
+    "examCriteria": [
+      "Đặt gateway để đáp ứng độ phủ/độ tin cậy trong ngân sách và các vị trí thật sự lắp được.",
+      "Giải thích một cách phối hợp: K-means gợi ý tâm cụm, PSO tìm bộ vị trí theo hàm mục tiêu và ràng buộc.",
+      "Nêu PDR gói duy nhất, tỷ lệ nút đạt, điểm yếu, số gateway/chi phí là các chỉ số có thể dùng. Chỉ khẳng định số liệu của nhóm khi có báo cáo."
+    ]
+  },
+  {
+    "n": 25,
+    "brief": "Tuổi pin phụ thuộc tổng dòng điện nhân thời gian. Một trạng thái có dòng vừa phải nhưng kéo dài cả phút có thể tốn nhiều điện hơn một xung TX lớn rất ngắn.",
+    "oral": "Muốn nguồn pin dùng lâu hơn, bước đo đầu tiên của bạn là gì?",
+    "criteria": [
+      "Đo dòng của cả bo qua chu kỳ đầy đủ, cả khởi động, RX, chờ và ngủ.",
+      "Nhân thời gian từng trạng thái với dòng rồi cộng để tính điện lượng.",
+      "Chia cho thời gian chu kỳ để ra dòng trung bình trước khi ước lượng tuổi pin."
+    ],
+    "variants": [
+      {
+        "id": "25a",
+        "prompt": "Chu kỳ 10 giây gồm TX 100 mA trong 0,1 s, nghe 20 mA trong 1 s và ngủ 0,1 mA trong 8,9 s. Dòng trung bình xấp xỉ bao nhiêu?",
+        "options": [
+          "3,09 mA",
+          "12,01 mA",
+          "30,89 mA"
+        ],
+        "why": "Tổng điện lượng là 10 + 20 + 0,89 = 30,89 mA·s. Chia cả chu kỳ 10 s cho kết quả 3,089 mA."
+      },
+      {
+        "id": "25b",
+        "prompt": "Trong mỗi chu kỳ, rút 2 s nghe chờ 30 mA để chuyển sang ngủ 0,1 mA. Điện lượng tiết kiệm khoảng bao nhiêu?",
+        "options": [
+          "59,8 mA·s",
+          "60 mAh",
+          "15 mA·s"
+        ],
+        "why": "Hiệu dòng là 29,9 mA, nhân 2 s được 59,8 mA·s. Muốn đổi từ mA·s sang mAh phải chia thêm 3.600."
+      }
+    ],
+    "originalEnglish": "Why is it said that the battery of an IoT device is drained mainly by \"being ready\" rather than by \"transmitting\"? Describe the energy-consumption states of a radio.",
+    "examCriteria": [
+      "Điện lượng một trạng thái bằng dòng nhân thời gian. Nghe chờ kéo dài có thể tốn hơn một xung phát ngắn.",
+      "Kể các trạng thái ngủ, thức/đồng bộ, chờ nghe, thu và phát, kể cả chi phí chuyển trạng thái.",
+      "Đo cả chu kỳ. Khi gửi dày hoặc gửi lại nhiều, phần phát có thể chiếm ưu thế."
+    ]
+  },
+  {
+    "n": 26,
+    "brief": "Send-on-Delta giảm gói khi giá trị ít đổi, heartbeat giúp nhận biết nút còn sống, ESP-NOW trao đổi ngắn và Deep Sleep giảm thời gian nghe chờ. Mốc so sánh phải sống qua giấc ngủ.",
+    "oral": "Một lần gửi không nhận được xác nhận ở tầng ứng dụng. Bạn cập nhật mốc và xử lý gói lặp thế nào?",
+    "criteria": [
+      "Nếu cam kết giao đến ứng dụng, giữ mốc đã được ứng dụng xác nhận.",
+      "Dùng số thứ tự, loại bản trùng và giới hạn số lần thử lại.",
+      "Chọn chu kỳ thức và heartbeat theo độ trễ, khả năng bỏ sót và pin."
+    ],
+    "variants": [
+      {
+        "id": "26a",
+        "prompt": "Mốc đã báo 30,0 °C, Δ = 0,4 °C; gửi khi độ lệch tuyệt đối đạt ngưỡng. Hai mẫu tiếp theo là 29,8 và 29,5 °C. Khi nào cần gửi nếu chưa đến heartbeat?",
+        "options": [
+          "Khi đo 29,5 °C.",
+          "Ngay khi đo 29,8 °C.",
+          "Chưa gửi vì mỗi bước giảm dưới 0,4 °C."
+        ],
+        "why": "So từng lần với mốc đã báo 30,0. Độ lệch lần lượt là 0,2 và 0,5 °C; lần thứ hai đã vượt ngưỡng."
+      },
+      {
+        "id": "26b",
+        "prompt": "Gói đã đến ứng dụng nhưng ACK bị mất. Nút gửi lại cùng số thứ tự. Cách xử lý nào vừa giữ độ tin cậy vừa tránh ghi sự kiện hai lần?",
+        "options": [
+          "Bên nhận nhận diện bản trùng và có thể gửi lại ACK.",
+          "Bên nhận luôn ghi một sự kiện mới cho mỗi lần thu.",
+          "Nút gửi bỏ hẳn số thứ tự để tránh nhầm."
+        ],
+        "why": "Số thứ tự và định danh nút cho phép nhận lại cùng bản tin mà không nhân đôi tác dụng. ACK lặp giúp nút gửi kết thúc lượt thử."
+      }
+    ],
+    "originalEnglish": "Explain the roles of the four techniques combined by the group: Send-on-Delta, Heartbeat, ESP-NOW and Deep Sleep. Which source of waste does each one address?",
+    "examCriteria": [
+      "Send-on-Delta chỉ gửi khi thay đổi đủ lớn. Heartbeat gửi thưa để phân biệt số đo ổn định với nút mất liên lạc.",
+      "ESP-NOW cho phép trao đổi trực tiếp giữa thiết bị phù hợp, giảm thủ tục kết nối theo cách triển khai, bên nhận phải sẵn sàng.",
+      "Deep Sleep giảm dòng chờ giữa các lần thức. Nêu đánh đổi về độ mới, nguy cơ bỏ lỡ sự kiện và xác nhận ở tầng ứng dụng."
+    ]
+  },
+  {
+    "n": 27,
+    "brief": "Ngủ lâu làm giảm số lần nghe nhưng kéo dài thời gian đợi lệnh xuống. Phải phân biệt trễ trung bình và trễ xấu nhất, vì người dùng có thể yêu cầu một hạn cứng.",
+    "oral": "Một thiết bị phải được gọi bất kỳ lúc nào. Bạn cần xem cơ chế nào ngoài lượng dữ liệu đường lên?",
+    "criteria": [
+      "Xác định lúc nào radio thật sự nghe cho từng chuẩn hoặc lớp thiết bị.",
+      "Tính thời gian đợi do lịch thức và chừa thời gian cho xử lý, truyền lại.",
+      "Nêu vì sao ứng dụng đo định kỳ thường chịu được trễ hơn cuộc gọi tương tác."
+    ],
+    "variants": [
+      {
+        "id": "27a",
+        "prompt": "Thiết bị nghe đúng mỗi 12 phút. Lệnh đến đều ngẫu nhiên, bỏ qua mất gói và xử lý. Thời gian đợi trung bình và xấu nhất gần bằng gì?",
+        "options": [
+          "6 phút và 12 phút.",
+          "12 phút và 12 phút.",
+          "6 phút và 6 phút."
+        ],
+        "why": "Thời gian đợi phân bố đều từ gần 0 đến gần 12 phút nên trung bình là 6. Dùng trung bình để cam kết hạn tối đa sẽ gây sai."
+      },
+      {
+        "id": "27b",
+        "prompt": "Máy chủ có lệnh cho một nút LoRaWAN Class A đang ngủ giữa hai lần uplink. Cơ hội thông thường để gửi lệnh tới nút là khi nào?",
+        "options": [
+          "Ở các cửa sổ nhận sau lần uplink kế tiếp.",
+          "Ngay khi gateway nhận lệnh từ Internet.",
+          "Tại mọi beacon của điểm truy cập Wi-Fi."
+        ],
+        "why": "Class A mở cơ hội thu ngắn sau uplink. Máy chủ có thể có dữ liệu sẵn nhưng radio ở nút vẫn cần mở để nhận."
+      }
+    ],
+    "originalEnglish": "How do IoT standards such as Wi-Fi, BLE, LoRaWAN Class A and NB-IoT/LTE-M save energy, and what do they trade off? Why is this trade-off acceptable for IoT but difficult for smartphones?",
+    "examCriteria": [
+      "Wi-Fi có lịch nghe beacon/TWT khi hỗ trợ. BLE dùng lịch sự kiện kết nối. LoRaWAN Class A mở cửa sổ nhận sau uplink.",
+      "NB-IoT/LTE-M dùng PSM hoặc eDRX để ngủ lâu hay giãn chu kỳ tìm gọi. Nêu sự khác nhau về khả năng nhận lệnh khi ngủ.",
+      "So thời gian chờ lệnh và năng lượng. Đồng hồ đọc thưa chịu được trễ mà ứng dụng cuộc gọi hoặc tương tác tức thời khó chấp nhận."
+    ]
+  },
+  {
+    "n": 28,
+    "brief": "Lần theo hai phần của hệ thống: đường số đo đi qua Wi-Fi tới người trực và chức năng bảo vệ tại trạm. Mỗi phần có yêu cầu về độ mới, độ tin cậy và phạm vi tác động khác nhau.",
+    "oral": "Một giá trị nhiệt độ bình thường cách đây 15 phút cho biết được gì về hiện tại?",
+    "criteria": [
+      "Đó là trạng thái tại thời điểm đo; phải đọc dấu thời gian và kiểm tra trạng thái liên lạc.",
+      "Giải thích vai trò AP trong infrastructure mode cùng bảo mật trên liên kết.",
+      "Giữ chức năng bảo vệ phù hợp tại chỗ khi đường báo từ xa bị gián đoạn."
+    ],
+    "variants": [
+      {
+        "id": "28a",
+        "prompt": "AP mất điện, mạng Ethernet phía máy chủ vẫn hoạt động, còn bộ điều khiển trạm có nguồn riêng. Kết luận nào hợp lý?",
+        "options": [
+          "Đường Wi-Fi từ nút bị gián đoạn; cần kiểm tra riêng bảo vệ tại chỗ.",
+          "Toàn bộ cảm biến chắc chắn mất điện cùng AP.",
+          "Máy chủ vẫn nhận đều vì mạng có dây phía mình còn tốt."
+        ],
+        "why": "Các thành phần có nguồn và đường truyền khác nhau. Mất AP cắt chặng không dây nhưng không cho phép tự suy ra tình trạng của từng mạch tại chỗ."
+      },
+      {
+        "id": "28b",
+        "prompt": "Cấu hình WPA3 phù hợp đang bảo vệ kết nối nút–AP. Thêm TLS đến máy chủ nhằm mục đích chính nào?",
+        "options": [
+          "Bảo vệ phiên truyền ứng dụng tới đầu cuối máy chủ.",
+          "Đo nhiệt độ chính xác hơn tại đầu cảm biến.",
+          "Bảo đảm chắc chắn không còn mất gói vô tuyến."
+        ],
+        "why": "Bảo mật Wi-Fi áp dụng cho liên kết. TLS bảo vệ phiên tới dịch vụ theo cấu hình xác thực; nó không thay chức năng cảm biến hay bảo đảm an toàn điện."
+      }
+    ],
+    "originalEnglish": "Describe the architecture of a Wi-Fi-based IoT system for electric-vehicle charging-station safety monitoring. Explain infrastructure mode and the role of WPA2/WPA3 security in this system.",
+    "examCriteria": [
+      "Lần theo dữ liệu từ cảm biến → bộ điều khiển tại trạm → AP → máy chủ, và nêu hành động cảnh báo tại chỗ.",
+      "Infrastructure mode có trạm khách kết nối qua AP để vào mạng. Khi mất mạng, trình bày cách báo dữ liệu cũ.",
+      "WPA2/WPA3 bảo vệ chặng Wi-Fi bằng xác thực/mã hóa. Dịch vụ phía sau cần bảo vệ riêng. Chức năng bảo vệ điện tại chỗ độc lập."
+    ]
+  },
+  {
+    "n": 29,
+    "brief": "Điều khiển theo ngưỡng chỉ phát sự kiện khi trạng thái cần thay đổi. Hai ngưỡng bật và xóa tạo một vùng mà hệ thống giữ trạng thái trước để tránh rung cảnh báo.",
+    "oral": "Nếu chỉ số đang nằm giữa hai ngưỡng, biết mỗi giá trị hiện tại đã đủ suy ra trạng thái chưa?",
+    "criteria": [
+      "Trạng thái trước quyết định trong khoảng giữa hai ngưỡng.",
+      "Phải nêu quy tắc chính xác ở biên, ví dụ ≥ ngưỡng bật và ≤ ngưỡng xóa.",
+      "Mất tín hiệu cảm biến là một trạng thái lỗi cần xử lý theo thiết kế."
+    ],
+    "variants": [
+      {
+        "id": "29a",
+        "prompt": "Một chỉ số vô thứ nguyên bật cảnh báo khi ≥ 90, xóa khi ≤ 75. Ban đầu tắt; chuỗi là 91, 83, 76, 75. Có bao nhiêu lần đổi trạng thái?",
+        "options": [
+          "2 lần.",
+          "3 lần.",
+          "4 lần."
+        ],
+        "why": "91 bật, 83 và 76 giữ bật, 75 xóa. Đếm sự kiện đổi trạng thái, không đếm số mẫu hay số lần gửi lại."
+      },
+      {
+        "id": "29b",
+        "prompt": "Chỉ số hiện tại 78, ngưỡng bật 85, ngưỡng xóa 70. Để biết cảnh báo đang bật hay tắt, còn cần gì?",
+        "options": [
+          "Trạng thái trước khi nhận mẫu 78.",
+          "Chỉ cần biết RSSI của gói báo gần nhất.",
+          "Chỉ cần biết mức trung bình của hai ngưỡng."
+        ],
+        "why": "78 ở giữa hai ngưỡng nên bộ điều khiển giữ trạng thái cũ. Các ngưỡng trong bài là ví dụ logic, không phải ngưỡng vận hành của trạm thật."
+      }
+    ],
+    "originalEnglish": "What is event-driven threshold control and what are its benefits? Why should Wi-Fi alone not be relied upon to ensure fire and explosion safety, and what must be added in real deployments?",
+    "examCriteria": [
+      "Số đo vượt ngưỡng hoặc đổi trạng thái kích hoạt hành động. Hai ngưỡng giúp tránh bật/tắt dồn dập.",
+      "Gửi theo sự kiện giảm bản tin lặp trong thời gian ổn định. Nêu yêu cầu lấy mẫu và xử lý lỗi cảm biến.",
+      "Wi-Fi có thể mất hoặc trễ. Nêu bảo vệ điện/nhiệt và ngắt an toàn tại chỗ, kiểm định chuyên môn, cùng cảnh báo mất liên lạc."
+    ]
+  },
+  {
+    "n": 30,
+    "brief": "TinyML đưa suy luận đến gần cảm biến. Lợi ích có thể là giảm truyền dữ liệu, giảm phụ thuộc mạng và phản ứng nhanh; phải kiểm tra cả thời gian lấy mẫu, bộ nhớ và độ chính xác.",
+    "oral": "Nếu mô hình chạy trong 30 ms, vì sao cảnh báo vẫn có thể cần hơn một giây?",
+    "criteria": [
+      "Có thể cần thu đủ cửa sổ dữ liệu mới trước khi suy luận.",
+      "Cộng thời gian chờ lịch, tiền xử lý, suy luận và truyền thông nếu cần.",
+      "Đo độ trễ đầu cuối cùng bỏ sót, báo giả và năng lượng trên phần cứng đích."
+    ],
+    "variants": [
+      {
+        "id": "30a",
+        "prompt": "Một trục gia tốc lấy 500 mẫu/giây, mỗi mẫu 2 byte. Gửi thô cả phút, bỏ qua tiêu đề, cần bao nhiêu byte?",
+        "options": [
+          "60.000 byte",
+          "1.000 byte",
+          "30.000 byte"
+        ],
+        "why": "500 × 2 = 1.000 byte/giây. Nhân 60 giây được 60.000 byte/phút; cần phân biệt mỗi giây với mỗi phút."
+      },
+      {
+        "id": "30b",
+        "prompt": "Thiết bị phải thu đủ 1,5 giây mẫu mới, tiền xử lý 50 ms và suy luận 100 ms. Trễ từ lúc bắt đầu thu đến quyết định là bao nhiêu?",
+        "options": [
+          "1,65 s",
+          "0,15 s",
+          "1,55 s"
+        ],
+        "why": "Cộng các bước nối tiếp: 1,5 + 0,05 + 0,10 = 1,65 s. Nếu sự kiện xảy ra trong lúc nút ngủ còn phải tính chờ đánh thức."
+      }
+    ],
+    "originalEnglish": "What is TinyML? Why run machine-learning models directly on a microcontroller instead of sending data to the cloud? Give some applications.",
+    "examCriteria": [
+      "TinyML là chạy suy luận mô hình nhỏ trên vi điều khiển, thường huấn luyện ở máy mạnh rồi chuyển mô hình xuống.",
+      "Nêu tác động tới độ trễ, riêng tư, dữ liệu truyền và hoạt động khi mất mạng. Đo lại năng lượng toàn nút.",
+      "Cho ví dụ như rung động cơ hoặc từ đánh thức. Kiểm tra flash, RAM, độ chính xác và thời gian từ lấy mẫu tới quyết định."
+    ]
+  },
+  {
+    "n": 31,
+    "brief": "Một mô hình dùng flash để lưu tham số và RAM để giữ tensor lúc chạy. Giảm trọng số chưa chắc giải quyết được vùng làm việc hoặc làm phần cứng chạy nhanh hơn.",
+    "oral": "Bạn kiểm tra những số nào trước và sau khi nén để biết mô hình thật sự chạy được trên vi điều khiển?",
+    "criteria": [
+      "Đo flash toàn phần và RAM cực đại của quá trình suy luận riêng biệt.",
+      "Đo độ trễ và năng lượng trên phần cứng với thư viện thực tế.",
+      "So độ chính xác, bỏ sót hoặc báo giả trên cùng bộ kiểm tra độc lập."
+    ],
+    "variants": [
+      {
+        "id": "31a",
+        "prompt": "Có 50.000 trọng số. Đổi từ float32 sang int8, chỉ tính vùng trọng số và dùng kB thập phân. Kích thước lý tưởng đổi thế nào?",
+        "options": [
+          "Từ 200 kB còn 50 kB.",
+          "Từ 50 kB còn 12,5 kB.",
+          "Từ 400 kB còn 100 kB."
+        ],
+        "why": "Mỗi trọng số giảm từ 4 byte xuống 1 byte. Nhân 50.000 cho 200.000 rồi 50.000 byte. Dung lượng tệp hoàn chỉnh có thêm dữ liệu cấu trúc."
+      },
+      {
+        "id": "31b",
+        "prompt": "Bạn huấn luyện một mạng nhỏ để khớp phân bố dự đoán của mạng lớn và cả nhãn thật. Khi triển khai chỉ dùng mạng nhỏ. Kỹ thuật nào đang được dùng?",
+        "options": [
+          "Chưng cất tri thức.",
+          "Cắt tỉa có cấu trúc.",
+          "Lượng tử hóa hậu huấn luyện."
+        ],
+        "why": "Mạng lớn đóng vai trò thầy, phân bố dự đoán mềm truyền thêm thông tin cho mạng học trò. Kiến trúc học trò quyết định phần lớn chi phí triển khai."
+      }
+    ],
+    "originalEnglish": "Name three model-compression techniques used in TinyML (quantization, pruning, knowledge distillation) and some popular tools or frameworks for deployment.",
+    "examCriteria": [
+      "Lượng tử hóa giảm số bit. Cắt tỉa bỏ trọng số hoặc cấu trúc ít cần. Chưng cất huấn luyện mô hình nhỏ theo tín hiệu từ mô hình lớn.",
+      "Nêu công cụ đúng vai trò, ví dụ LiteRT for Microcontrollers cho suy luận và CMSIS-NN cho các nhân tính toán tối ưu trên Cortex-M.",
+      "Đo lại chất lượng, flash, RAM cực đại, độ trễ và năng lượng trên phần cứng thật sau khi nén."
+    ]
+  }
+]

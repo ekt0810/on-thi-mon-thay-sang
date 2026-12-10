@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Một đồng hồ chỉ nghe lệnh mỗi 30 phút. Nếu lệnh đến ngẫu nhiên đều, thời gian chờ trung bình là 15 phút.
+
+00:00:06.000 --> 00:00:11.760
+Lệnh vừa bỏ lỡ kỳ nghe có thể phải chờ gần 30 phút. Vì vậy lịch này không bảo đảm hạn 5 phút.
+
+00:00:11.760 --> 00:00:20.320
+Với LoRaWAN lớp A, cơ hội nhận thường đến sau một lần phát lên. Với BLE và Wi-Fi, hai phía có thể theo lịch kết nối hoặc nghe.
+
+00:00:20.320 --> 00:00:26.040
+Với mạng di động cho thiết bị nhỏ, chế độ ngủ và chu kỳ gọi tìm quyết định khi nào mạng liên lạc được với nút.
+
+00:00:26.040 --> 00:00:30.080
+Rút ngắn chu kỳ nghe giúp lệnh tới nhanh hơn nhưng làm thiết bị thức thường xuyên hơn.
+
+00:00:30.080 --> 00:00:35.960
+Nếu đề cho hạn tối đa, hãy tính trường hợp xấu nhất và chừa thời gian cho xử lý, mất gói và thử lại.

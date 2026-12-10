@@ -1,0 +1,99 @@
+{
+  "slug": "03-doc-kenh",
+  "name": "Đọc kênh Wi-Fi để nhận ra một cử chỉ",
+  "range": "17–21",
+  "parts": [
+    {
+      "n": 17,
+      "title": "Dung lượng dài hạn và một gói ngắn",
+      "graph": "bars",
+      "labels": [
+        "Kênh xấu · SNR = 1|1|1 Mbit/s",
+        "Kênh tốt · SNR = 7|3|3 Mbit/s",
+        "Trung bình hai dung lượng|2|2 Mbit/s"
+      ],
+      "math": "B = 1 MHz · C = B log₂(1 + SNR) · hai trạng thái cùng thời lượng",
+      "lines": [
+        "Một nhóm muốn dùng Wi-Fi vừa truyền dữ liệu vừa theo dõi chuyển động bàn tay. Trước khi nhận ra cử chỉ, hãy hỏi đường truyền mang được bao nhiêu thông tin. Dung lượng Shannon là tốc độ giới hạn để truyền tin tin cậy với mã đủ dài dưới những giả định của mô hình.",
+        "Trên kênh AWGN, dung lượng bằng băng thông nhân logarit cơ số hai của một cộng SNR. Băng thông tính bằng hertz, SNR ở đây là tỷ số tuyến tính. SNR bằng một nghĩa là tín hiệu và tạp âm có cùng công suất.",
+        "Xét một kênh rộng 1 MHz. Trong nửa thời gian, SNR bằng một, dung lượng là 1 Mbit/s. Nửa còn lại SNR bằng bảy, dung lượng là 3 Mbit/s. Khi mã trải qua nhiều trạng thái với công suất phát cố định, lấy trung bình hai dung lượng được 2 Mbit/s.",
+        "?Một gói ngắn yêu cầu 2 Mbit/s và nằm trọn trong một trạng thái. Xác suất dung lượng tức thời thấp hơn tốc độ yêu cầu là bao nhiêu?",
+        "Nửa số trạng thái chỉ có 1 Mbit/s nên outage bằng 50%. Trung bình dài hạn không bảo đảm từng gói có ngay tốc độ ấy. Nếu lấy SNR trung bình bằng bốn rồi mới đưa vào công thức, kết quả khoảng 2,32 Mbit/s mô tả một kênh cố định khác.",
+        "Khi viết bài, phân biệt giới hạn lý thuyết với thông lượng ứng dụng. Đường truyền thật còn dành thời gian cho pilot, tiêu đề, tranh chấp kênh và gửi lại gói."
+      ]
+    },
+    {
+      "n": 18,
+      "title": "Một pilot cho biết kênh xoay tín hiệu bao nhiêu",
+      "graph": "phasor",
+      "labels": [
+        "Pilot phát|Biên độ 1 · pha 0°",
+        "Pilot nhận lý tưởng|Biên độ 0,5 · pha +60°",
+        "Bộ thu|Xoay −60° rồi bù biên độ"
+      ],
+      "math": "Ước lượng h từ pilot · chia cho h cũng tác động lên tạp âm",
+      "lines": [
+        "Hãy nhìn mũi tên ngang như một ký hiệu tham chiếu hai phía đã biết. Sau khi truyền, mũi tên thu ngắn còn một nửa và xoay thêm 60 độ. Hai thay đổi này là một ví dụ về thông tin trạng thái kênh, viết tắt là CSI.",
+        "Ở một sóng mang con, hệ số kênh là số phức. Độ lớn nói kênh làm tín hiệu mạnh hay yếu tới đâu, góc nói kênh xoay pha bao nhiêu. Máy thu so pilot nhận với pilot đã biết để ước lượng hệ số ấy.",
+        "Nếu máy thu biết hệ số hiện tại, nó có thể xoay ngược 60 độ rồi nhân biên độ lên hai để cân bằng. Tạp âm cũng bị nhân lên. Cân bằng giúp tách ký hiệu nhưng không thể sửa mọi quyết định sai.",
+        "Nếu cả hai phía chưa biết trạng thái tức thời, hệ thống có thể chọn cấu hình theo thống kê dài hạn. Khi chỉ bộ thu biết, nó cải thiện tách tín hiệu. Khi máy phát cũng biết, nó còn có thể chọn công suất, tốc độ hoặc hướng phát theo kênh.",
+        "Ví dụ kênh thay đổi trong khoảng 4 ms nhưng phản hồi về máy phát mất 16 ms. Bộ thu có pilot mới, còn máy phát có thể đang điều chỉnh cho một trạng thái đã qua. Luôn hỏi ai biết kênh và biết vào lúc nào."
+      ]
+    },
+    {
+      "n": 19,
+      "title": "Đổ nước và đảo kênh cho hai đáp số khác nhau",
+      "graph": "water",
+      "labels": [
+        "Đáy kênh 1|2",
+        "Đáy kênh 2|6",
+        "Ngân sách công suất|6"
+      ],
+      "math": "Mực μ = 7 → (p₁, p₂) = (5, 1) · hai kênh bằng băng thông",
+      "lines": [
+        "Hình dung hai kênh song song có cùng băng thông. Đáy mỗi bể là tạp âm quy đổi chia cho độ lợi công suất, lần lượt bằng hai và sáu. Tổng nước là sáu đơn vị công suất. Mục tiêu trước tiên là tối đa hóa tổng tốc độ.",
+        "Rót bốn đơn vị đầu vào bể thấp đưa mặt nước vừa chạm đáy bể cao. Còn hai đơn vị, chia đều mỗi bể thêm một. Mặt nước cuối ở mức bảy: kênh một nhận năm, kênh hai nhận một. Tổng đúng bằng sáu.",
+        "Vì sao không dành cả sáu cho kênh tốt? Khi kênh một đã nhận nhiều công suất, tốc độ tăng thêm từ mỗi đơn vị kế tiếp nhỏ dần. Khi hai mặt nước ngang nhau, dời một lượng rất nhỏ giữa hai kênh đang dùng không còn cải thiện tổng tốc độ.",
+        "?Giữ nguyên hai đáy và sáu đơn vị công suất. Nếu đề đổi thành giữ SNR trên hai kênh bằng nhau, em còn cấp năm và một không?",
+        "Để giữ SNR bằng nhau, kênh hai cần công suất gấp ba kênh một vì đáy của nó cao gấp ba. Chia sáu theo tỷ lệ một với ba được 1,5 và 4,5. Cả hai SNR đều bằng 0,75. Đây là mục tiêu của đảo kênh.",
+        "Trên Rayleigh, độ lợi công suất có thể sát không. Muốn giữ SNR dương mọi lúc phải cấp công suất tỷ lệ với nghịch đảo độ lợi; kỳ vọng lý thuyết của công suất cần có thể vô hạn. Ta đặt ngưỡng để hoãn hoặc bỏ lần phát xấu. Với ràng buộc công suất trung bình, lợi ích tốc độ của water-filling so với phát đều thường rõ hơn ở SNR thấp."
+      ]
+    },
+    {
+      "n": 20,
+      "title": "Hai cử chỉ cho cùng tổng công suất",
+      "graph": "spectrum",
+      "labels": [
+        "Quét sang phải|1,8 · 0,7 · 0,5",
+        "Quét sang trái|0,5 · 0,7 · 1,8",
+        "Tổng cả hai|3 đơn vị"
+      ],
+      "math": "Công suất chuẩn hóa · CSI thật còn có pha và chiều thời gian",
+      "lines": [
+        "Khi bàn tay lướt qua, một số đường phản xạ đổi chiều dài. Ở sóng mang này, các tia có thể cộng mạnh hơn; ở sóng mang khác, chúng lại triệt tiêu hơn. Bộ thu theo dõi dấu vết đó qua nhiều gói Wi-Fi.",
+        "Hãy nhìn ba cột công suất chuẩn hóa. Khi quét theo hướng thứ nhất, các giá trị là 1,8 rồi 0,7 và 0,5. Đổi hướng quét, cột thứ nhất và thứ ba hoán đổi. Tổng trong cả hai trường hợp vẫn bằng ba.",
+        "Nếu chỉ lưu tổng, em mất thông tin về cột nào tăng, cột nào giảm. RSSI trên thiết bị thường là chỉ báo cường độ tổng hợp, cách tính tùy máy. CSI lưu thông tin phức theo sóng mang và có thể theo từng cặp ăng-ten.",
+        "Theo thời gian ta có một bảng: mỗi hàng là một gói, mỗi cột là một sóng mang. Một quỹ đạo tay tạo ra chuỗi biến thiên. Hệ thống hiệu chỉnh, lọc, trích đặc trưng rồi dùng bộ phân lớp để quyết định cử chỉ.",
+        "Ba cột minh họa thông tin bị mất khi cộng gộp. Muốn kết luận hệ thống nhận được hướng thật, phải thử nhiều lần, nhiều người và có cả mẫu đứng yên."
+      ]
+    },
+    {
+      "n": 21,
+      "title": "Mô hình học chuyển động tay hay học căn phòng?",
+      "graph": "split",
+      "labels": [
+        "Thu dữ liệu|Phòng A · B · C",
+        "Huấn luyện và chọn tham số|A, B chia theo phiên",
+        "Kiểm tra cuối|Phòng C giữ riêng"
+      ],
+      "math": "Tách phòng hoặc người trước khi cắt cửa sổ chồng lấn",
+      "lines": [
+        "Giả sử nhóm ghi liên tục trong ba phòng. Mỗi cửa sổ một giây được dịch đi một phần mười giây. Hai cửa sổ liền kề dùng chung chín phần mười dữ liệu. Xáo từng cửa sổ rồi chia ngẫu nhiên có thể đưa gần như cùng một đoạn sóng vào hai tập.",
+        "Nếu ứng dụng cần sang phòng mới, hãy giữ toàn bộ phòng C cho kiểm tra cuối. Ở phòng A và B, tách theo phiên hoặc người để huấn luyện và chọn tham số. Chuẩn hóa bằng thống kê học trên phần huấn luyện, rồi áp dụng cho phần còn lại.",
+        "Ngoài bàn tay còn có quạt, người đi ngang, ăng-ten bị xoay, nhịp gói không đều và sai pha phần cứng. Đổi phòng làm đổi đường phản xạ nền. Có thể đo nền, hiệu chỉnh, lấy dữ liệu đa dạng và kiểm tra trên bối cảnh đúng mục tiêu.",
+        "Khi chấm kết quả, đếm cả báo nhầm lúc đứng yên. Ví dụ có 20 cử chỉ thật, hệ thống phát hiện đúng 18 và báo nhầm thêm 6 lần. Recall là 18 chia 20, bằng 90%. Precision là 18 chia 24, bằng 75%.",
+        "Một câu trả lời tự luận trọn ý nối ba bước: nguyên nhân ngoài cử chỉ, cách thiết kế phép thử để tách nguyên nhân ấy, và chỉ số đo phản ánh lỗi gì. Đó là cách đánh giá một mô hình khi mang sang căn phòng mới."
+      ]
+    }
+  ]
+}

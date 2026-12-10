@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.800
+1.000 gói phát đi, cả hai bộ thu cùng nghe.
+
+00:00:02.800 --> 00:00:05.320
+Máy chủ chỉ cần một bản đúng và loại bản trùng.
+
+00:00:05.320 --> 00:00:08.120
+Nhánh A mất 100 gói, nhánh B mất 200.
+
+00:00:08.120 --> 00:00:10.560
+Ta có thể trừ cả 300 gói không?
+
+00:00:10.560 --> 00:00:11.360
+Chưa thể.
+
+00:00:11.360 --> 00:00:14.360
+Một gói mà A mất nhưng B nhận được vẫn đến máy chủ.
+
+00:00:14.360 --> 00:00:20.440
+Việc đầu tiên là ghép hai nhật ký theo số thứ tự gói, rồi xác định số thứ tự nào không có ở cả hai bên.
+
+00:00:20.440 --> 00:00:24.840
+Cần có cả danh sách ở máy phát để nhận ra những gói vắng ở cả hai máy thu.
+
+00:00:24.840 --> 00:00:28.280
+Ở vị trí cùng cửa kho, hai bộ thu cùng mất 70 gói.
+
+00:00:28.280 --> 00:00:31.960
+Vậy máy chủ nhận 930 gói, tương đương 93%.
+
+00:00:31.960 --> 00:00:33.960
+Mục tiêu 97% chưa đạt.
+
+00:00:33.960 --> 00:00:38.880
+Nếu chỉ biết số mất riêng mà chưa ghép nhật ký, số cùng mất có thể từ 0 đến 100.
+
+00:00:38.880 --> 00:00:42.480
+Nhiều nhất là 100 vì nhánh ít mất hơn chỉ có 100 lần mất.
+
+00:00:42.480 --> 00:00:46.560
+Khi đặt hai bộ thu ở hai phía kho, số cùng mất giảm xuống 18.
+
+00:00:46.560 --> 00:00:51.280
+Hãy so dữ liệu này với 2%, là dự báo nếu hai sự kiện mất gói độc lập.
+
+00:00:51.280 --> 00:00:53.400
+2% của 1.000 là 20.
+
+00:00:53.400 --> 00:00:56.160
+18 gần 20, còn 70 lớn hơn nhiều.
+
+00:00:56.160 --> 00:00:58.600
+Lượt mới đạt 98,2%.
+
+00:00:58.600 --> 00:01:02.440
+Một lượt gần dự báo chưa đủ chứng minh hai nhánh độc lập trong mọi điều kiện.
+
+00:01:02.440 --> 00:01:06.240
+Một người đề xuất chỉ giữ một bộ thu rồi phát lại sau 5 ms.
+
+00:01:06.240 --> 00:01:08.960
+Kênh gần như giữ nguyên trong khoảng 40 ms.
+
+00:01:08.960 --> 00:01:11.680
+Hai lần phát gần nhau có thể vẫn gặp cùng một chỗ sụt.
+
+00:01:11.680 --> 00:01:15.120
+Nhưng chờ 40 ms đã vượt hạn 25 ms.
+
+00:01:15.120 --> 00:01:21.800
+Thử các khoảng chờ nằm trong hạn, đo số gói giao kịp, và so với hai nhánh không gian trên cùng đường đi của người và xe.
+
+00:01:21.800 --> 00:01:26.440
+Nếu gặp câu hỏi vì sao phân tập có tác dụng, hãy nói bắt đầu từ tiêu chí ở đích.
+
+00:01:26.440 --> 00:01:30.280
+Khi các bản không thường xuyên cùng xấu, cơ hội có một bản đúng tăng lên.
+
+00:01:30.280 --> 00:01:33.200
+Thêm một nhánh luôn nhìn qua cùng vật cản có thể giúp rất ít.
+
+00:01:33.200 --> 00:01:34.400
+Chốt bằng một phép đo.
+
+00:01:34.400 --> 00:01:39.720
+Ghi lại các lần cả hai nhánh cùng dưới ngưỡng hoặc cùng mất đúng một gói, nêu rõ mình đo chỉ tiêu nào.
+
+00:01:39.720 --> 00:01:43.400
+Muốn suy ra bậc phân tập còn phải xem độ dốc qua nhiều mức công suất.

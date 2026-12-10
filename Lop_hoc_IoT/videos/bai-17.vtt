@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.640
+Một liên kết rộng 1 MHz có SNR tuyến tính bằng 0 trong nửa thời gian và bằng 6 trong nửa còn lại.
+
+00:00:06.640 --> 00:00:12.440
+Áp dụng công thức Shannon cho từng trạng thái, ta được dung lượng bằng 0 hoặc khoảng 2,8 Mbit/s.
+
+00:00:12.440 --> 00:00:17.800
+Hãy lấy trung bình hai dung lượng sau khi tính. Kết quả khoảng 1,4 Mbit/s.
+
+00:00:17.800 --> 00:00:24.960
+Nếu lấy SNR trung bình bằng 3 rồi mới tính, kết quả là 2 Mbit/s. Đó là dung lượng của một kênh cố định khác.
+
+00:00:24.960 --> 00:00:29.280
+Một gói ngắn cần tốc độ 1 Mbit/s sẽ không truyền được ở trạng thái xấu.
+
+00:00:29.280 --> 00:00:34.840
+Dù dung lượng trung bình dài hạn lớn hơn 1 Mbit/s, xác suất không đạt tốc độ của gói này vẫn là 50%.

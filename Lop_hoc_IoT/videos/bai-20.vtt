@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.320
+Giả sử hai sóng mang có công suất chuẩn hóa là 1,6 và 0,4 khi tay quét sang phải.
+
+00:00:05.320 --> 00:00:10.320
+Tổng của chúng là 2. Một phép đo cường độ gộp sẽ chỉ giữ lại con số tổng này.
+
+00:00:10.320 --> 00:00:15.720
+Đổi hướng quét, hai sóng mang hoán đổi giá trị. Tổng vẫn là 2 dù cách năng lượng phân bố đã khác.
+
+00:00:15.720 --> 00:00:20.200
+Thông tin trạng thái kênh giữ được dấu vết theo từng sóng mang, gồm cả biên độ và pha.
+
+00:00:20.200 --> 00:00:27.160
+Theo dõi nhiều gói liên tiếp cho biết nhịp và hướng thay đổi. Lọc nhiễu, trích đặc trưng rồi kiểm tra bộ phân lớp trên lần thu mới.
+
+00:00:27.160 --> 00:00:34.640
+Hai con số trong ví dụ chỉ minh họa thông tin bị mất khi cộng gộp. Một hệ thống thật cần nhiều mẫu cử chỉ và cả trạng thái đứng yên.

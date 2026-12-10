@@ -1,0 +1,173 @@
+[
+ [
+  "Ngân sách đường truyền",
+  [
+   "Từ đầu phát đến đầu thu",
+   "16 dBm|Công suất EIRP",
+   "−122 dB|Suy hao đường",
+   "+1 dB|Ăng-ten và cáp thu",
+   "−105 dBm|Công suất nhận"
+  ],
+  [
+   "So với độ nhạy",
+   "#Dự trữ liên kết · dB|15",
+   "Dự trữ ban đầu|13",
+   "Mục tiêu|10",
+   "Sau khi đóng cửa|7"
+  ],
+  [
+   "Quyết định nghiệm thu",
+   "Hai chiều|Nếu có xác nhận",
+   "Điểm bất lợi|Đo sau lắp đặt",
+   "PDR|Đếm gói nhận được"
+  ]
+ ],
+ [
+  "Đọc đúng dB, dBm và dBi",
+  [
+   "Hai nguồn bằng nhau",
+   "−90 dBm|Nguồn thứ nhất",
+   "−90 dBm|Nguồn thứ hai",
+   "≈ −87 dBm|Tổng công suất độc lập"
+  ],
+  [
+   "Tổng công suất và nhiễu",
+   "#Công suất tương đối · đơn vị tuyến tính|2",
+   "Tín hiệu|1",
+   "Can nhiễu|1",
+   "Tổng|2"
+  ],
+  [
+   "Tăng độ lợi đúng hướng",
+   "dBm|Mức công suất",
+   "dB|Mức thay đổi",
+   "dBi|Độ lợi so với đẳng hướng"
+  ]
+ ],
+ [
+  "Độ nhạy và tầm phủ",
+  [
+   "So nền tạp âm",
+   "125 kHz|Kênh hẹp",
+   "20 MHz|Kênh rộng",
+   "≈22 dB|Chênh nền tạp âm"
+  ],
+  [
+   "Tìm độ nhạy",
+   "−127 dBm|Bộ thu A",
+   "−85 dBm|Bộ thu B",
+   "≈42 dB|Chênh độ nhạy"
+  ],
+  [
+   "SNR âm và thời gian ký hiệu",
+   "Kênh hẹp|Ít tạp âm hơn",
+   "Ký hiệu dài|Tích lũy tín hiệu",
+   "Tốc độ thấp|Chiếm kênh lâu hơn"
+  ]
+ ],
+ [
+  "Ba mô hình suy hao",
+  [
+   "Đọc hệ số từ hai điểm",
+   "#Suy hao trung vị · dB|120",
+   "100 m|80",
+   "1.000 m|110"
+  ],
+  [
+   "Khoảng lệch tại một vị trí",
+   "#Suy hao tại 1.000 m · dB|125",
+   "Trung vị|110",
+   "Điểm riêng lẻ|118"
+  ],
+  [
+   "Chọn mô hình theo địa hình",
+   "Friis|Đường truyền thoáng",
+   "Hai tia|Phản xạ mặt đất",
+   "Log-distance|Khớp dữ liệu đo"
+  ]
+ ],
+ [
+  "Khảo sát liên kết 868 MHz",
+  [
+   "Vùng quanh đường nhìn",
+   "868 MHz|Tần số",
+   "1 km|Độ dài tuyến",
+   "≈9,3 m|Bán kính Fresnel giữa tuyến"
+  ],
+  [
+   "Đối chiếu nhật ký gói",
+   "Có xe|Ghi chuỗi gói",
+   "Vắng xe|Giữ cùng cấu hình",
+   "So sánh|PDR và SNR"
+  ],
+  [
+   "Kiểm tra lại sau khi dời ăng-ten",
+   "Ăng-ten|Thử vị trí khác",
+   "Hai chiều|Kiểm tra xác nhận",
+   "Quy định|Đối chiếu nơi lắp"
+  ]
+ ],
+ [
+  "Fading do nhiều đường truyền",
+  [
+   "Cộng hai tia có pha",
+   "1 + 1|Hai tia cùng pha",
+   "2|Biên độ tổng",
+   "4|Công suất tương đối"
+  ],
+  [
+   "Nửa bước sóng và sự triệt tiêu",
+   "2,4 GHz|Tần số",
+   "12,5 cm|Bước sóng",
+   "6,25 cm|Nửa bước sóng"
+  ],
+  [
+   "Từ hai tia đến Rayleigh",
+   "Hai tia|Giải thích triệt tiêu",
+   "Nhiều tia nhỏ|Pha phân tán",
+   "Rayleigh|Khi không có tia trội"
+  ]
+ ],
+ [
+  "Mức độ fading trong mô hình Nakagami",
+  [
+   "Từ phương sai đến m",
+   "#Tham số m · cùng công suất trung bình|4",
+   "Phòng A|1",
+   "Phòng B|4"
+  ],
+  [
+   "Mức trung bình và độ ổn định",
+   "#Phương sai công suất chuẩn hóa|1",
+   "Phòng A|1",
+   "Phòng B|0.25"
+  ],
+  [
+   "Tách suy hao khỏi fading",
+   "Một khu vực|Mức trung bình ổn định",
+   "Lấy mẫu|Đo dao động cục bộ",
+   "Ước lượng m|So cùng điều kiện"
+  ]
+ ],
+ [
+  "Ước lượng BER bằng Monte Carlo",
+  [
+   "Khi chưa gặp lỗi nào",
+   "10.000|Phép thử",
+   "0|Lỗi quan sát",
+   "3 / N|Cận trên 95% gần đúng"
+  ],
+  [
+   "Tính cỡ mẫu",
+   "0,0003|Cận với 10.000 bit",
+   "0,00001|Cận mục tiêu",
+   "≈300.000|Phép thử cần thiết"
+  ],
+  [
+   "Số bit và số khối kênh",
+   "Cùng một khối|Cùng hệ số fading",
+   "Nhiều khối|Thêm hiện thực kênh",
+   "Khoảng tin cậy|Xét tương quan"
+  ]
+ ]
+]

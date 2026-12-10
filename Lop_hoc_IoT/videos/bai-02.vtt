@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.440
+Hai nguồn độc lập có cùng công suất −90 dBm. Có được cộng hai con số âm này không?
+
+00:00:05.440 --> 00:00:12.120
+Hãy cộng công suất theo thang tuyến tính. Tổng tăng gấp đôi, tương đương tăng khoảng 3 dB, lên −87 dBm.
+
+00:00:12.120 --> 00:00:16.520
+Nếu một nguồn là tín hiệu và nguồn kia là nhiễu, chỉ số công suất tổng vẫn tăng.
+
+00:00:16.520 --> 00:00:22.200
+Tín hiệu mong muốn giữ nguyên. Vì hai công suất bằng nhau, tỷ số tín hiệu trên nhiễu bằng 0 dB.
+
+00:00:22.200 --> 00:00:28.120
+dBm cho biết một mức công suất tuyệt đối, với mốc 1 mW. dB cho biết một tỷ số.
+
+00:00:28.120 --> 00:00:33.960
+dBi chỉ độ lợi ăng-ten theo một hướng so với nguồn đẳng hướng. Hãy nhìn đơn vị trước khi tính.

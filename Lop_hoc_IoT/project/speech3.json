@@ -1,0 +1,27 @@
+[
+ [
+  "Một liên kết rộng một mê ga héc có tỷ số tín hiệu trên tạp âm bằng không trong nửa thời gian, và bằng sáu trong nửa còn lại.|Áp dụng công thức Shannon cho từng trạng thái, ta được dung lượng bằng không hoặc khoảng hai phẩy tám mê ga bit mỗi giây.",
+  "Hãy lấy trung bình hai dung lượng sau khi tính. Kết quả khoảng một phẩy bốn mê ga bit mỗi giây.|Nếu lấy tỷ số tín hiệu trên tạp âm trung bình bằng ba rồi mới tính, kết quả là hai. Đó là dung lượng của một kênh cố định khác.",
+  "Một gói ngắn cần tốc độ một mê ga bit mỗi giây sẽ không truyền được ở trạng thái xấu.|Dù dung lượng trung bình dài hạn lớn hơn một, xác suất không đạt tốc độ của gói này vẫn là năm mươi phần trăm."
+ ],
+ [
+  "Trên một sóng mang con, tín hiệu pilot cho thấy kênh làm biên độ giảm một nửa và xoay pha chín mươi độ.|Máy thu có thể xoay ngược lại và cân bằng biên độ. Tuy nhiên nhân biên độ lên hai cũng nhân cả tạp âm.",
+  "Trong khi đó máy phát chưa có phản hồi nên chưa biết sóng mang nào đang yếu.|Nó vẫn có thể chọn cấu hình theo thống kê dài hạn. Muốn điều chỉnh nhanh theo kênh, thông tin phải về kịp thời.",
+  "Giả sử kênh chỉ còn tương quan trong năm mili giây nhưng phản hồi mất hai mươi mili giây.|Máy thu có pilot mới, còn máy phát có thể đang thích nghi theo một trạng thái đã qua. Hãy xét cả người biết kênh lẫn thời điểm họ biết."
+ ],
+ [
+  "Hãy hình dung hai kênh con là hai bể có mức đáy bằng một và bốn. Chỉ có hai đơn vị công suất để đổ vào.|Đổ cả hai vào bể thấp mới nâng mực lên ba, vẫn dưới đáy bể cao. Phân bổ tối ưu là hai và không.",
+  "Đưa phân bổ đó vào công thức tốc độ, tổng sau chuẩn hóa là khoảng một phẩy năm tám năm.|Chia đều công suất chỉ cho khoảng một phẩy ba hai hai. Khi năng lượng khan hiếm, tập trung vào kênh tốt mang lại lợi ích.",
+  "Đảo kênh theo đuổi mục tiêu khác: giữ tỷ số tín hiệu trên tạp âm như nhau. Ở ví dụ này cần tổng công suất năm để cả hai cùng đạt một.|Trên Rayleigh, khi kênh gần bằng không, công suất cần bù quá lớn. Thực tế phải chấp nhận bỏ hoặc hoãn lần phát."
+ ],
+ [
+  "Giả sử hai sóng mang có công suất chuẩn hóa là một phẩy sáu và không phẩy bốn khi tay quét sang phải.|Tổng của chúng là hai. Một phép đo cường độ gộp sẽ chỉ giữ lại con số tổng này.",
+  "Đổi hướng quét, hai sóng mang hoán đổi giá trị. Tổng vẫn là hai dù cách năng lượng phân bố đã khác.|Thông tin trạng thái kênh giữ được dấu vết theo từng sóng mang, gồm cả biên độ và pha.",
+  "Theo dõi nhiều gói liên tiếp cho biết nhịp và hướng thay đổi. Lọc nhiễu, trích đặc trưng rồi kiểm tra bộ phân lớp trên lần thu mới.|Hai con số trong ví dụ chỉ minh họa thông tin bị mất khi cộng gộp. Một hệ thống thật cần nhiều mẫu cử chỉ và cả trạng thái đứng yên."
+ ],
+ [
+  "Mô hình nhận cử chỉ đạt chín mươi tám phần trăm khi chia ngẫu nhiên các cửa sổ, nhưng sang phòng mới chỉ còn sáu mươi ba phần trăm.|Các cửa sổ chồng lấn có thể chứa cùng gói. Cùng buổi ghi còn có chung bố trí phòng và nền nhiễu.",
+  "Nếu mục tiêu là dùng ở phòng mới, hãy tách phòng hoặc phiên ghi trước khi cắt thành các cửa sổ.|Chỉ dùng tập huấn luyện để chọn tham số. Giữ phòng mới tách riêng đến bước kiểm tra cuối.",
+  "Nhìn thêm vào ma trận nhầm lẫn của từng cử chỉ và số cảnh báo giả khi không ai cử động.|Thử thay người thực hiện và thêm người chuyển động ở nền. Những phép thử ấy cho biết mô hình đang học cử chỉ hay học đặc điểm của căn phòng."
+ ]
+]

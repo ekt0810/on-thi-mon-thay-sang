@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.440
+Nhánh A ở dưới ngưỡng trong 10% thời gian, nhánh B trong 20%.
+
+00:00:04.440 --> 00:00:10.160
+Bộ chọn nhánh chỉ mất liên lạc khi cả hai cùng dưới ngưỡng. Nhật ký ghi nhận phần giao là 8%.
+
+00:00:10.160 --> 00:00:14.920
+Nếu độc lập, ta sẽ nhân 10% với 20% và chỉ được 2%.
+
+00:00:14.920 --> 00:00:20.560
+Kết quả đo là 8%. Nhân hai xác suất biên trong trường hợp này làm ta đánh giá quá lạc quan.
+
+00:00:20.560 --> 00:00:25.400
+Muốn giảm xác suất mất liên lạc, thử thay vị trí hoặc phân cực để hai nhánh ít cùng sụt hơn.
+
+00:00:25.400 --> 00:00:30.640
+Để ước lượng bậc phân tập, cần quan sát độ dốc trên nhiều mức công suất trung bình, đặc biệt ở miền cao.

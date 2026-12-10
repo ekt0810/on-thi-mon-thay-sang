@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.080
+Trường muốn tất cả các điểm đo đều giao được ít nhất 95% số gói.
+
+00:00:04.080 --> 00:00:05.920
+Mỗi điểm phát 200 gói duy nhất.
+
+00:00:05.920 --> 00:00:09.080
+Em sẽ lấy tổng cả trường, hay xét từng vị trí?
+
+00:00:09.080 --> 00:00:13.160
+Nếu cộng hết rồi chia, một vị trí rất tốt có thể che một vị trí không đạt.
+
+00:00:13.160 --> 00:00:16.560
+Ở đây, mỗi điểm riêng phải giao ít nhất 190 gói.
+
+00:00:16.560 --> 00:00:19.240
+Viết điều kiện đó trước khi nhìn các con số.
+
+00:00:19.240 --> 00:00:25.040
+Ở sân thoáng nhận 198 gói, sau cửa sắt 184, còn bãi xe 170.
+
+00:00:25.040 --> 00:00:27.400
+Hãy tạm dừng và tính phần trăm cho từng điểm.
+
+00:00:27.400 --> 00:00:31.320
+Vì mẫu số đều là 200, cứ 2 gói nhận tương ứng 1%.
+
+00:00:31.320 --> 00:00:35.600
+Ba kết quả lần lượt là 99%, 92% và 85%.
+
+00:00:35.600 --> 00:00:37.600
+Cửa sắt và bãi xe đều thiếu.
+
+00:00:37.600 --> 00:00:39.120
+Lấy mức thu trừ độ nhạy.
+
+00:00:39.120 --> 00:00:43.600
+Sau cửa sắt, −120 trừ −124 cho 4 dB.
+
+00:00:43.600 --> 00:00:45.920
+Đây là một dấu hiệu đường truyền ít dự trữ.
+
+00:00:45.920 --> 00:00:49.440
+Nhưng bãi xe có dự trữ 17 dB mà lại mất nhiều gói nhất.
+
+00:00:49.440 --> 00:00:51.960
+Mức thu ta đọc đến từ những gói còn giải được.
+
+00:00:51.960 --> 00:00:54.120
+Gói mất không đóng góp mức thu vào tập ấy.
+
+00:00:54.120 --> 00:00:57.080
+Hai số liệu đang mô tả hai khía cạnh khác nhau.
+
+00:00:57.080 --> 00:01:00.720
+Ở cửa sắt, giữ nguyên hai ăng-ten, cấu hình và độ dài gói.
+
+00:01:00.720 --> 00:01:02.840
+Lặp hai lượt mở cửa và đóng cửa.
+
+00:01:02.840 --> 00:01:08.920
+Ở bãi xe, ghi số thứ tự, thời điểm và SNR rồi so khi có và vắng xe.
+
+00:01:08.920 --> 00:01:13.920
+Nếu chỉ vừa dời ăng-ten vừa đổi công suất, kết quả tốt lên cũng chưa cho biết yếu tố nào giúp.
+
+00:01:13.920 --> 00:01:17.880
+Một phép thử có đối chứng khiến lời giải thích của em có thể được kiểm tra lại.
+
+00:01:17.880 --> 00:01:24.600
+Sau khi dời cổng thu, số gói nhận lần lượt là 197, 194 và 192.
+
+00:01:24.600 --> 00:01:27.240
+Cả ba đều vượt 190 gói trong lượt này.
+
+00:01:27.240 --> 00:01:31.640
+Khi viết bài, nêu rõ điều kiện, phép tính, quyết định và điều còn phải đo.
+
+00:01:31.640 --> 00:01:34.000
+Kết luận được cả ba vị trí đạt trong lượt thử.
+
+00:01:34.000 --> 00:01:39.480
+Để đánh giá vận hành dài hạn, lặp ở giờ tải cao, điều kiện vật cản và chiều trả lời thực tế.

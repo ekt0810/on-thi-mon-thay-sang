@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.840
+Hai nhánh có SNR tuyến tính bằng 9 và 1. Bộ chọn nhánh lấy nhánh mạnh hơn, nên đầu ra bằng 9.
+
+00:00:06.840 --> 00:00:09.840
+Đừng cộng trực tiếp các con số nếu đề đang cho theo dB.
+
+00:00:09.840 --> 00:00:15.600
+Với kết hợp đồng độ lợi, bù pha rồi cộng hai biên độ là 3 và 1. Bình phương tổng được 16.
+
+00:00:15.600 --> 00:00:22.320
+Hai tạp âm độc lập có cùng phương sai cộng thành 2 đơn vị. Chia 16 cho 2 được 8, lần này kém cả chọn nhánh.
+
+00:00:22.320 --> 00:00:28.960
+Kết hợp tỷ số cực đại giảm trọng số của nhánh yếu. SNR đầu ra bằng tổng hai nhánh, tức 10.
+
+00:00:28.960 --> 00:00:33.440
+Chỉ riêng một ví dụ đã cho thấy vì sao cần xét cả tạp âm khi quyết định trọng số.

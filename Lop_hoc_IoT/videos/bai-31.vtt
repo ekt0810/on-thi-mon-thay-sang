@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.720
+100.000 trọng số số thực 32 bit chiếm khoảng 400 kB theo hệ thập phân.
+
+00:00:04.720 --> 00:00:12.240
+Chuyển sang 8 bit giảm riêng phần trọng số còn khoảng 100 kB. Bộ nhớ chương trình có thể đủ sau khi cộng thêm phần cấu trúc và mã.
+
+00:00:12.240 --> 00:00:17.640
+Nhưng mô hình còn cần 80 kB cho vùng làm việc, trong khi vi điều khiển chỉ dành 64 kB.
+
+00:00:17.640 --> 00:00:23.920
+Dù trọng số đã vừa bộ nhớ lưu trữ, chương trình vẫn thiếu bộ nhớ lúc chạy. Hãy tìm tensor trung gian lớn nhất.
+
+00:00:23.920 --> 00:00:30.600
+Lượng tử hóa giảm số bit. Cắt tỉa có cấu trúc có thể bỏ cả kênh. Chưng cất huấn luyện một mạng học trò nhỏ hơn.
+
+00:00:30.600 --> 00:00:35.640
+Sau mỗi thay đổi, đo lại bộ nhớ, thời gian và độ chính xác ngay trên phần cứng mục tiêu.

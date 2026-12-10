@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.920
+Ta có hai kênh con bằng băng thông.
+
+00:00:01.920 --> 00:00:06.720
+Cùng một đơn vị công suất phát, kênh 1 tạo SNR cao hơn kênh 2.
+
+00:00:06.720 --> 00:00:08.760
+Đề cho tổng cộng 5 đơn vị công suất.
+
+00:00:08.760 --> 00:00:11.080
+Một câu hỏi quan trọng là tối ưu điều gì.
+
+00:00:11.080 --> 00:00:14.760
+Nếu cần tối đa tổng tốc độ, có thể dành nhiều công suất cho kênh tốt.
+
+00:00:14.760 --> 00:00:19.040
+Nếu cần hai kênh cùng SNR, quyết định sẽ khác hẳn.
+
+00:00:19.040 --> 00:00:21.600
+Chia đều, mỗi kênh nhận 2,5 đơn vị.
+
+00:00:21.600 --> 00:00:25.480
+Chia cho đáy tương ứng, ta được 2,5 và 0,625.
+
+00:00:25.480 --> 00:00:29.200
+Trước khi lấy log₂, nhớ cộng 1 vào từng tỷ số.
+
+00:00:29.200 --> 00:00:32.040
+Cộng tốc độ hai kênh cho khoảng 2,508.
+
+00:00:32.040 --> 00:00:34.760
+Đây là tổng đã chuẩn hóa theo băng thông của mỗi kênh.
+
+00:00:34.760 --> 00:00:37.680
+Muốn đổi ra bit/s phải nhân thêm băng thông ấy.
+
+00:00:37.680 --> 00:00:42.720
+Với cấp 4 đơn vị cho kênh 1 và 1 đơn vị cho kênh 2, đỉnh của hai cột đều bằng 5.
+
+00:00:42.720 --> 00:00:45.120
+Đáy càng thấp, lượng nước phía trên càng nhiều.
+
+00:00:45.120 --> 00:00:47.240
+Tổng phần nước đúng bằng ngân sách 5 đơn vị.
+
+00:00:47.240 --> 00:00:50.720
+Tổng tốc độ mới khoảng 2,644, cao hơn chia đều.
+
+00:00:50.720 --> 00:00:55.960
+Một cách kiểm tra nhanh là em vừa thỏa ngân sách công suất, vừa tạo cùng một mực ở các kênh được cấp.
+
+00:00:55.960 --> 00:01:00.760
+Nếu đề yêu cầu hai tỷ số bằng nhau, kênh có đáy cao gấp 4 phải nhận công suất gấp 4.
+
+00:01:00.760 --> 00:01:03.400
+Với tổng bằng 5, phương án thành (1, 4).
+
+00:01:03.400 --> 00:01:05.240
+Lần này kênh yếu được cấp nhiều hơn.
+
+00:01:05.240 --> 00:01:06.800
+Đây là ý tưởng đảo kênh.
+
+00:01:06.800 --> 00:01:10.760
+Trên kênh có suy giảm rất sâu, bù hoàn toàn có thể đòi công suất quá lớn.
+
+00:01:10.760 --> 00:01:16.400
+Giới hạn công suất hoặc bỏ qua trạng thái quá xấu tạo ra đánh đổi về thời gian chờ và xác suất phục vụ.
+
+00:01:16.400 --> 00:01:19.040
+Máy thu thấy tín hiệu tham chiếu ở thời điểm đầu.
+
+00:01:19.040 --> 00:01:24.480
+Thông tin trở về máy phát sau 15 ms, trong khi thời gian tương quan chỉ khoảng 3 ms.
+
+00:01:24.480 --> 00:01:27.200
+Tới lúc phân bổ, hai đáy có thể đã thay đổi.
+
+00:01:27.200 --> 00:01:30.240
+Bài tự luận đạt ý khi nêu được cả mục tiêu lẫn điều kiện.
+
+00:01:30.240 --> 00:01:32.840
+Tối đa tốc độ hay giữ chất lượng bằng nhau?
+
+00:01:32.840 --> 00:01:36.120
+Máy phát có thông tin kênh không, và còn đủ mới không?
+
+00:01:36.120 --> 00:01:40.120
+Hãy so phương án thích nghi với cấp cố định bằng chất lượng đo được lúc truyền.

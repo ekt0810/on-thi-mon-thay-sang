@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.960
+Một cảm biến tầng hầm chỉ giao thành công 70% gói trực tiếp. Router ở cầu thang tạo hai chặng đạt 97% và 99%.
+
+00:00:07.960 --> 00:00:12.440
+Nếu độc lập, cả tuyến đạt khoảng 96%, vượt mục tiêu 95%.
+
+00:00:12.440 --> 00:00:18.920
+Mỗi chặng mất 25 ms và router cần thêm 10 ms xử lý. Tổng là 60 ms.
+
+00:00:18.920 --> 00:00:23.560
+So với hạn 100 ms, còn 40 ms cho dao động và chờ đợi.
+
+00:00:23.560 --> 00:00:27.840
+Router đáng thử khi có nguồn điện và vị trí tạo được hai đường tốt qua vật cản.
+
+00:00:27.840 --> 00:00:33.200
+Trước khi lắp chính thức, hãy đo trong giờ đông, kể cả chiều trả lời và những gói phải chờ lâu.

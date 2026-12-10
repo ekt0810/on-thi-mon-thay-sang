@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.040
+Giả sử hai tia có cùng biên độ bằng 1. Khi cùng pha, hai biên độ cộng thành 2.
+
+00:00:05.040 --> 00:00:09.320
+Công suất tỷ lệ với bình phương biên độ, nên bằng 4 lần công suất của riêng một tia.
+
+00:00:09.320 --> 00:00:15.480
+Khi chênh lệch đường đi thay đổi nửa bước sóng, pha tương đối đổi 180°. Hai tia bằng nhau có thể triệt tiêu.
+
+00:00:15.480 --> 00:00:20.040
+Ở 2,4 GHz, nửa bước sóng chỉ khoảng 6,25 cm.
+
+00:00:20.040 --> 00:00:27.200
+Ví dụ hai tia giải thích vì sao mức thu dao động khi di chuyển. Để mô hình hóa biên độ theo Rayleigh, ta cần thêm điều kiện.
+
+00:00:27.200 --> 00:00:34.160
+Phải có nhiều thành phần nhỏ, pha phân tán và không có tia nào trội. Khi có một tia ổn định trội, thường dùng mô hình Rice.

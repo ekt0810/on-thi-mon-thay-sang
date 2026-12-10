@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.120
+Hai phòng có cùng công suất trung bình chuẩn hóa bằng 1. Phòng A có phương sai bằng 1, phòng B chỉ bằng 1/4.
+
+00:00:06.120 --> 00:00:12.480
+Trong mô hình Nakagami, lấy bình phương của công suất trung bình chia cho phương sai công suất. Ta được m = 1 và m = 4.
+
+00:00:12.480 --> 00:00:18.120
+Vậy phòng B ít dao động quanh giá trị trung bình hơn. Số m không cho biết máy phát mạnh bao nhiêu.
+
+00:00:18.120 --> 00:00:24.920
+Khi m = 1, biên độ theo Rayleigh. Khi m tăng rất lớn và giữ nguyên trung bình, biên độ tiến tới hằng số.
+
+00:00:24.920 --> 00:00:29.120
+Muốn ước lượng từ số đo, hãy chọn khu vực có mức thu trung bình tương đối ổn định.
+
+00:00:29.120 --> 00:00:33.680
+Trộn nhóm sát máy phát với nhóm rất xa có thể khiến suy hao khoảng cách bị nhầm với fading.

@@ -1,0 +1,150 @@
+{
+  "slug": "01-duong-truyen",
+  "name": "Một gói tin đi được bao xa?",
+  "range": "1–8",
+  "parts": [
+    {
+      "n": 1,
+      "title": "Lần theo công suất của một gói tin",
+      "graph": "budget",
+      "labels": [
+        "Máy phát|14 dBm",
+        "Sau cáp và ăng-ten phát|15 dBm EIRP",
+        "Tại máy thu|−97 dBm",
+        "Độ nhạy|−106 dBm"
+      ],
+      "math": "Dự trữ = −97 − (−106) = 9 dB",
+      "lines": [
+        "Một cảm biến đặt cuối vườn vẫn gửi được dữ liệu sáng nay. Chủ vườn hỏi liệu đóng cánh cửa kim loại có làm mất liên lạc hay không. Muốn trả lời, ta cần biết gói tin còn chịu thêm được bao nhiêu suy hao.",
+        "Hãy lần theo một gói. Máy phát cho 14 dBm tại cổng. Cáp phát mất 1 dB, ăng-ten phát có độ lợi 2 dBi về phía máy thu. Công suất bức xạ tương đương theo hướng ấy là 15 dBm.",
+        "Đường truyền làm mất 113 dB. Ở đầu kia, ăng-ten thu cộng 2 dB và cáp thu mất 1 dB. Tại đầu vào bộ thu còn −97 dBm. Mỗi số trong phép tính thuộc đúng một vị trí vật lý.",
+        "?Nếu độ nhạy là −106 dBm và thiết kế yêu cầu dự trữ 12 dB, tuyến còn thiếu bao nhiêu?",
+        "Lấy −97 trừ −106 được 9 dB. Tuyến thiếu 3 dB so với mục tiêu. Dự trữ dương giải thích vì sao sáng nay vẫn có gói đến. Để quyết định vị trí lắp, ta còn cần đo tại lúc bất lợi.",
+        "Nếu đề cho sẵn EIRP, hãy bắt đầu ngay sau ăng-ten phát. Cộng ăng-ten phát thêm lần nữa sẽ tạo ra một khoản dự trữ chỉ tồn tại trên giấy."
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Một mức công suất và một tỷ số khác nhau ra sao?",
+      "graph": "bars",
+      "labels": [
+        "0 dBm|1|1 mW",
+        "+3 dBm|1.995|≈ 2 mW",
+        "+10 dBm|10|10 mW"
+      ],
+      "math": "P (mW) = 10^(P_dBm / 10)",
+      "lines": [
+        "Trước khi cộng một con số vào ngân sách đường truyền, hãy hỏi nó là mức hay là tỷ số. dBm có mốc 1 miliwatt. Vì vậy chiếc máy phát tắt hẳn không tương ứng với 0 dBm. Ở 0 dBm, nó vẫn phát 1 miliwatt.",
+        "Nhìn chiều dài ba thanh trên hình. Từ 0 lên 3 dBm, công suất gần gấp đôi. Từ 0 lên 10 dBm, công suất gấp mười. Chênh lệch giữa hai mức dBm được ghi bằng dB.",
+        "Một ăng-ten 2 dBi cũng dùng thang logarit, nhưng chuẩn so sánh là ăng-ten đẳng hướng. Nó tập trung bức xạ theo một số hướng. Nhìn từ hướng khác, độ lợi có thể nhỏ hơn.",
+        "Giả sử hai nguồn độc lập cùng đưa 0 dBm tới máy thu. Mỗi nguồn là 1 miliwatt. Cộng trên thang tuyến tính được 2 miliwatt rồi đổi ngược, tổng gần 3 dBm.",
+        "Khi viết bài, chỉ ra lý do dùng logarit. Kênh nhân công suất với nhiều hệ số rất nhỏ. Lấy logarit biến các phép nhân thành phép cộng và đưa cả dải công suất lớn về vài con số dễ kiểm tra."
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Vì sao một máy thu nghe được tín hiệu yếu hơn?",
+      "graph": "steps",
+      "labels": [
+        "Băng thông|125 kHz và 1 MHz|Kênh rộng gấp 8 lần",
+        "Cùng hệ số tạp âm|+9 dB nền tạp âm|Giả sử cùng nhiệt độ",
+        "Ngưỡng giải mã|SNR yêu cầu theo cấu hình|So tại cùng tiêu chí lỗi"
+      ],
+      "math": "Độ nhạy ≈ nền tạp âm + SNR yêu cầu",
+      "lines": [
+        "Độ nhạy của máy thu được xác định bằng một thí nghiệm. Chọn cấu hình điều chế, tốc độ và tiêu chí lỗi. Hạ dần mức tín hiệu vào cho tới khi thiết bị vừa đạt tiêu chí ấy. Mức công suất đó là độ nhạy của cấu hình đang xét.",
+        "Giả sử hai bộ thu có cùng nhiệt độ và hệ số tạp âm. Bộ thứ nhất nghe trong 125 kHz, bộ thứ hai nghe trong 1 MHz. Bộ thứ hai gom tạp âm trên dải rộng gấp tám lần, nên nền tạp âm cao hơn khoảng 9 dB.",
+        "Để đi từ nền tạp âm đến độ nhạy, còn phải cộng tỷ số tín hiệu trên tạp âm cần để giải mã. LoRa ở cấu hình thích hợp dùng ký hiệu trải phổ dài, có thể tách tín hiệu ở SNR thấp. Điều này giúp tăng mức suy hao đường truyền cho phép.",
+        "Tại sao không dùng cấu hình đó cho camera? Mỗi ký hiệu chiếm nhiều thời gian, nên số bit hữu ích mỗi giây thấp. Camera cần luồng liên tục. Đồng hồ nước chỉ cần gửi vài byte rồi ngủ.",
+        "Khi so LoRa và Wi-Fi, hãy ghi rõ băng thông, cấu hình và mức lỗi yêu cầu. Chỉ so hai con số công suất phát sẽ bỏ sót nửa bài toán ở phía thu."
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Chọn mô hình cho con đường trước mặt",
+      "graph": "models",
+      "labels": [
+        "Không gian tự do|Đường thoáng ở trường xa",
+        "Hai tia|Đường trực tiếp và phản xạ đất",
+        "Log-distance|Khớp độ dốc từ số đo"
+      ],
+      "math": "Gấp đôi khoảng cách → tăng 10n log₁₀2 dB",
+      "lines": [
+        "Ra khỏi phòng thí nghiệm, ta phải chọn mô hình đường truyền. Với hai ăng-ten nhìn nhau, ở trường xa và ít phản xạ đáng kể, công thức không gian tự do là mốc xuất phát. Khi đó gấp đôi khoảng cách làm mất thêm khoảng 6 dB.",
+        "Nếu mặt đất tạo một đường phản xạ mạnh, bộ thu thấy cả tia trực tiếp lẫn tia phản xạ. Hai tín hiệu có thể tăng cường hoặc triệt tiêu tùy chênh lệch đường đi. Mô hình hai tia giúp giải thích các chỗ lõm mà một đường suy hao trơn bỏ qua.",
+        "Ở khu có nhiều công trình, ta có thể đo nhiều điểm rồi khớp mô hình log-distance. Hệ số n cho biết suy hao trung vị tăng nhanh đến đâu khi khoảng cách tăng. Nếu n bằng 3, gấp đôi khoảng cách mất thêm khoảng 9 dB.",
+        "Hãy lấy vài vị trí ở cùng khoảng cách. Một nút sau bức tường dày có thể yếu hơn trung vị. Phần lệch do vật cản lớn gọi là che khuất. Nó gợi ý việc đo nhiều vị trí ở mỗi khoảng cách, thay vì chỉ đi dọc một đường thẳng."
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Nhìn thấy ăng-ten vẫn có thể mất gói",
+      "graph": "fresnel",
+      "labels": [
+        "Đầu phát|0 m",
+        "Vật cản ở trung điểm|250 m",
+        "Đầu thu|500 m"
+      ],
+      "math": "868 MHz · λ ≈ 0,346 m · r₁ ở giữa ≈ 6,6 m",
+      "lines": [
+        "Xét một tuyến 500 mét ở 868 MHz. Đứng tại đầu này em nhìn thấy ăng-ten ở đầu kia. Dù vậy, một tán cây hoặc mái xe bên dưới đường nhìn vẫn có thể làm giảm mức thu. Năng lượng truyền không bị giới hạn trên một đường mảnh.",
+        "Hình bầu dục minh họa vùng Fresnel thứ nhất. Ở trung điểm của tuyến này, bán kính xấp xỉ 6,6 mét. Đây là bán kính của vùng cần xem xét ở điểm giữa, không phải độ cao mặc định phải lắp ăng-ten.",
+        "Khi khảo sát hãy ghi độ cao, hướng và phân cực của ăng-ten, tổn hao cáp, vật cản, nhiễu và cả chiều phản hồi. Hai đầu có thể có công suất phát và độ nhạy khác nhau. Một gói đi lên được chưa chắc kéo theo xác nhận đi xuống được.",
+        "Để thử ngoài hiện trường, đánh số các gói phát, ghi thời điểm và đếm số gói duy nhất đến đích. Đo ở các vị trí sử dụng thật và cả lúc có vật cản. Những gói không đến thường không có số đo RSSI trong nhật ký thu.",
+        "Vì thế, khoảng cách tính được là giả thuyết cho đợt khảo sát. Tầm sử dụng cần gắn với một tiêu chí, chẳng hạn tỷ lệ giao gói đạt yêu cầu ở từng điểm trong những điều kiện đã đo."
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Hai tia cùng mạnh có thể cộng thành gần bằng không",
+      "graph": "waves",
+      "labels": [
+        "Tia trực tiếp|Biên độ 1",
+        "Tia phản xạ|Biên độ 1",
+        "Tín hiệu tổng|Cộng theo pha"
+      ],
+      "math": "Cùng pha → biên độ 2 · ngược pha → biên độ 0",
+      "lines": [
+        "Giữ nguyên công suất phát và hình dung hai bản sao của cùng một sóng có biên độ bằng nhau. Khi hai đỉnh sóng tới cùng lúc, biên độ cộng thành hai. Công suất tỷ lệ với bình phương biên độ, nên lớn gấp bốn công suất của mỗi tia riêng.",
+        "Bây giờ tăng chênh lệch đường đi giữa hai tia thêm nửa bước sóng. Một đỉnh gặp một đáy. Quan sát đường tổng bên dưới: dù mỗi tia vẫn mạnh, đường tổng tiến về không.",
+        "Ở 868 MHz, nửa bước sóng xấp xỉ 17,3 cm. Đây là thay đổi của chênh lệch đường đi. Quãng đường phải dời chính cảm biến còn tùy hướng và hình học hai tia.",
+        "Khi có rất nhiều thành phần nhỏ với pha phân tán, hai thành phần vuông pha của tín hiệu tổng thường gần Gaussian. Nếu chúng độc lập, cùng phương sai và trung bình bằng không, độ lớn của tổng có phân bố Rayleigh.",
+        "Nếu có thêm thành phần ổn định trội, điểm trung tâm của đám véc-tơ dịch đi. Khi ấy mô hình Rice phù hợp hơn. Trong bài tự luận, nêu điều kiện thống kê sau khi giải thích cơ chế cộng pha."
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Cùng công suất trung bình, kênh nào hay sụt sâu?",
+      "graph": "bars",
+      "labels": [
+        "m = 1|22.12|≈ 22,1%",
+        "m = 4|1.90|≈ 1,9%"
+      ],
+      "math": "Tỷ lệ công suất dưới ¼ mức trung bình · mô hình Nakagami",
+      "lines": [
+        "Đặt hai cảm biến ở hai phòng và chuẩn hóa để cả hai có cùng công suất trung bình bằng một. Có phòng mức thu khá đều, có phòng thỉnh thoảng tụt rất sâu. Chỉ biết giá trị trung bình thì ta chưa phân biệt được chúng.",
+        "Mô hình Nakagami dùng tham số m để mô tả mức dao động của biên độ. Đối với công suất, ta có thể ước lượng m bằng bình phương của trung bình chia cho phương sai. Cần lấy mẫu trong vùng có điều kiện trung bình đủ ổn định.",
+        "Ví dụ trên hình so tỷ lệ công suất xuống dưới một phần tư mức trung bình. Với m bằng một, tỷ lệ theo mô hình khoảng 22%. Với m bằng bốn, chỉ còn gần 2%. Giá trị trung bình vẫn được giữ nguyên trong cả hai phép so.",
+        "Trường hợp m bằng một chính là biên độ Rayleigh. Khi m tăng rất lớn với công suất trung bình cố định, biên độ tiến gần một hằng số. Nếu trộn mẫu ở sát máy phát với mẫu từ rất xa, phương sai còn phản ánh suy hao do khoảng cách và ước lượng m sẽ khó diễn giải."
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Một nghìn lần thử chưa thấy lỗi nói được gì?",
+      "graph": "bars",
+      "labels": [
+        "N = 1.000|0.299|≈ 0,299%",
+        "N = 10.000|0.030|≈ 0,030%",
+        "N = 100.000|0.003|≈ 0,003%"
+      ],
+      "math": "Không thấy lỗi · cận trên một phía 95% ≈ 3/N",
+      "lines": [
+        "Monte Carlo cho ta một phòng thí nghiệm bằng số. Mỗi lượt sinh trạng thái kênh và tạp âm theo mô hình, truyền ký hiệu, chạy bộ thu rồi so kết quả với bit đã gửi. Lặp nhiều lượt, ta có thể ước lượng tỷ lệ lỗi hoặc xác suất mất liên lạc.",
+        "?Một sinh viên chạy 1.000 phép thử độc lập, thấy 0 lỗi và ghi BER bằng 0 trong báo cáo. Nếu là người chấm, em sẽ yêu cầu bổ sung điều gì?",
+        "Tỷ lệ quan sát đúng là 0 trên 1.000. Nhưng xác suất lỗi thật vẫn có thể dương. Khi không ghi nhận lỗi và giả thiết các phép thử Bernoulli độc lập phù hợp, cận trên một phía ở mức tin cậy 95% xấp xỉ ba chia cho số lần thử.",
+        "Với 1.000 lần thử, cận gần 0,3%. Muốn thu hẹp xuống khoảng 0,03% trong cùng tình huống không thấy lỗi, cần cỡ 10.000 lần thử độc lập. Khi ước lượng một tỷ lệ khác không, sai số chuẩn thường giảm theo căn bậc hai của số mẫu.",
+        "Nếu 1.000 bit đều đi qua cùng một lần fading tốt, ta chỉ quan sát một trạng thái kênh. Hãy ghi riêng số bit và số khối kênh độc lập. Đó là điều kiện khiến một kết quả mô phỏng có thể dùng để quyết định thiết kế."
+      ]
+    }
+  ]
+}

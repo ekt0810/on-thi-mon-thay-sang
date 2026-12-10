@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.600
+Gửi bit 1 bằng ký hiệu +1. Khi kênh tốt và mẫu tạp âm là −0,2, máy thu thấy +0,8.
+
+00:00:06.600 --> 00:00:08.720
+Quyết định theo dấu dương cho ra đúng bit 1.
+
+00:00:08.720 --> 00:00:15.240
+Giữ nguyên mẫu nhiễu nhưng để kênh làm tín hiệu còn 0,1. Kết quả bằng −0,1, nên bộ thu quyết định sai.
+
+00:00:15.240 --> 00:00:19.960
+Chia cho hệ số kênh cũng khuếch đại cả tạp âm. Bù kênh không thể đảo ngược mọi lỗi.
+
+00:00:19.960 --> 00:00:29.080
+4 bit sai trong 200 bit cho BER = 2%. Nếu cả 4 lỗi nằm trong 1 gói và chỉ có 2 gói, PER = 50%.
+
+00:00:29.080 --> 00:00:33.520
+Vì vậy, trước khi tính xác suất lỗi, hãy xác định đơn vị đếm là bit hay gói.

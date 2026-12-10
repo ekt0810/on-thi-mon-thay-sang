@@ -1,0 +1,52 @@
+[
+ [
+  "Đồng hồ nước gửi hai mươi byte mỗi mười lăm phút. Chia một trăm sáu mươi bit cho chín trăm giây, tải trung bình chỉ khoảng không phẩy mười tám bit mỗi giây.|Đây là dữ liệu ứng dụng. Các tiêu đề gói, báo hiệu và truyền lại còn làm tăng tải thực.",
+  "Camera cần hai mê ga bit mỗi giây liên tục. Cùng một khoảng cách nhưng yêu cầu dữ liệu khác xa đồng hồ.|LoRaWAN đáng xét cho đồng hồ chạy pin. Với camera có nguồn điện, hãy xét Wi-Fi gần điểm truy cập hoặc mạng di động băng rộng.",
+  "LoRa mô tả cách điều chế sóng. Hai mô đun có thể trao đổi trực tiếp bằng kỹ thuật đó.|Một mạng LoRaWAN còn có cơ chế truy nhập, bảo mật, gateway và máy chủ mạng. Đừng gán mọi tính năng giao thức cho riêng lớp điều chế."
+ ],
+ [
+  "Phương án A phát trong không phẩy không tám giây mỗi lần, nhưng chỉ một nửa số gói tới đích.|Nếu thử lại độc lập cho đến thành công, trung bình cần hai lần phát. Tổng thời gian phát trên một gói giao được là không phẩy mười sáu giây.",
+  "Phương án B chậm hơn nhưng tỷ lệ nhận đạt chín mươi lăm phần trăm. Chia một phần tư giây cho xác suất đó, được khoảng không phẩy hai sáu ba giây.|Trong ví dụ này A tiết kiệm thời gian phát hơn, còn B thường thành công ở lượt đầu.",
+  "Nếu chỉ được gửi một lần và yêu cầu đạt chín mươi phần trăm, hãy chọn B trong hai phương án.|Khi được phép thử lại, hãy tính thêm thời gian chờ xác nhận, độ trễ và giới hạn chiếm kênh. Hệ số trải phổ phải phù hợp mục tiêu."
+ ],
+ [
+  "Phương án A nhận chín mươi sáu trong một trăm gói nhưng chỉ phủ bảy nút ưu tiên. Phương án B nhận chín mươi bốn gói và phủ cả mười nút ưu tiên.|Nếu điều kiện bắt buộc là phủ đủ mười nút, B mới là phương án khả thi trong lượt đo này.",
+  "Khi tìm vị trí, K means gợi ý các tâm theo mật độ nút. Hãy đưa các tâm về những nơi thật sự có thể lắp.|Thuật toán bầy đàn có thể tinh chỉnh cả bộ vị trí và phạt các phương án bỏ sót nút ưu tiên hay vượt chi phí.",
+  "Đánh giá bằng gói duy nhất nhận được vì nhiều gateway có thể chuyển cùng một gói. Đo thêm theo từng khu vực và trong giờ tải cao.|Đây là ví dụ lựa chọn theo ràng buộc, còn chỉ số mà nhóm trên lớp thực sự dùng cần đọc trong báo cáo nhóm."
+ ],
+ [
+  "Trong một phút, nút phát một phần mười giây ở một trăm hai mươi mili ampe. Phần phát dùng mười hai mili ampe giây.|Chờ và khởi động trong một phẩy chín giây ở bốn mươi mili ampe lại ngốn bảy mươi sáu mili ampe giây. Thời gian giữ dòng mới quyết định điện lượng.",
+  "Cộng cả phần ngủ, tổng là tám mươi chín phẩy mười sáu mili ampe giây. Chia cho chu kỳ sáu mươi giây, dòng trung bình bằng khoảng một phẩy bốn chín mili ampe.|Với pin hai nghìn mili ampe giờ, tuổi pin lý tưởng khoảng năm mươi sáu ngày, trước các tổn hao thực tế.",
+  "Giảm một giây chờ và cho nút ngủ sớm tiết kiệm gần bốn mươi mili ampe giây mỗi chu kỳ.|Giảm một nửa thời gian phát chỉ tiết kiệm khoảng sáu. Hãy đo cả chu kỳ trước khi chọn phần cần tối ưu."
+ ],
+ [
+  "Nút đã báo nhiệt độ hai mươi lăm độ và ngưỡng thay đổi là nửa độ. Mẫu hai mươi lăm phẩy hai chưa cần gửi.|Mẫu hai mươi lăm phẩy sáu vượt ngưỡng, nên nút gửi bản tin qua ESP Now. Bên nhận phải đang nghe đúng kênh.",
+  "Nếu chưa có xác nhận của ứng dụng, giữ mốc ở hai mươi lăm độ. Mẫu tiếp theo hai mươi lăm phẩy bảy vẫn đủ điều kiện gửi.|Đánh số bản tin để bên nhận bỏ bản trùng trong trường hợp bản đầu đã đến nhưng xác nhận bị mất.",
+  "Gửi theo thay đổi giảm số gói thừa. Bản tin nhịp tim báo nút vẫn hoạt động khi giá trị ổn định lâu.|Giữa hai lần đo, nút ngủ sâu để giảm thời gian nghe chờ. Khoảng ngủ phải đủ ngắn để không bỏ lỡ sự kiện quan trọng."
+ ],
+ [
+  "Một đồng hồ chỉ nghe lệnh mỗi ba mươi phút. Nếu lệnh đến ngẫu nhiên đều, thời gian chờ trung bình là mười lăm phút.|Lệnh vừa bỏ lỡ kỳ nghe có thể phải chờ gần ba mươi phút. Vì vậy lịch này không bảo đảm hạn năm phút.",
+  "Với LoRaWAN lớp A, cơ hội nhận thường đến sau một lần phát lên. Với Bluetooth năng lượng thấp và Wi-Fi, hai phía có thể theo lịch kết nối hoặc nghe.|Với mạng di động cho thiết bị nhỏ, chế độ ngủ và chu kỳ gọi tìm quyết định khi nào mạng liên lạc được với nút.",
+  "Rút ngắn chu kỳ nghe giúp lệnh tới nhanh hơn nhưng làm thiết bị thức thường xuyên hơn.|Nếu đề cho hạn tối đa, hãy tính trường hợp xấu nhất và chừa thời gian cho xử lý, mất gói và thử lại."
+ ],
+ [
+  "Màn hình trạm sạc ghi nhiệt độ bình thường, nhưng số đo cuối cách đây mười hai phút. Đèn điểm truy cập vừa tắt.|Số hiển thị mô tả quá khứ. Trạng thái hiện tại chưa biết, nên người trực cần thấy rõ dấu thời gian và cảnh báo mất liên lạc.",
+  "Theo đường đi của bản tin: cảm biến đo tại trạm, bộ điều khiển ghi nhận, điểm truy cập nối tới máy chủ.|Khi mất mạng, có thể lưu sự kiện tại chỗ và gửi bù kèm thời điểm đo ban đầu.",
+  "Bảo vệ tại trạm phải phản ứng độc lập với việc máy chủ có nhận được bản tin. Mã hóa Wi-Fi bảo vệ chặng vô tuyến.|Các dịch vụ phía sau còn cần xác thực và phân quyền. Bảo mật kết nối và an toàn điện giải quyết các vấn đề khác nhau."
+ ],
+ [
+  "Xét bộ cảnh báo thử nghiệm với chỉ số vô thứ nguyên. Ban đầu đang tắt, mẫu bảy mươi chín chưa làm gì, tám mươi mốt bật cảnh báo.|Khi chỉ số xuống bảy mươi tám rồi bảy mươi hai, cảnh báo vẫn bật. Đến sáu mươi chín, nó mới được xóa.",
+  "Ngưỡng bật là tám mươi và ngưỡng xóa là bảy mươi. Ở giữa hai ngưỡng, bộ điều khiển nhớ trạng thái trước đó.|Điều này hạn chế việc bật tắt liên tục khi số đo dao động quanh ngưỡng.",
+  "Nếu cảm biến mất tín hiệu, hãy báo lỗi hoặc trạng thái chưa biết. Các số trong ví dụ chỉ minh họa nguyên lý.|Trên trạm sạc thật, ngưỡng bảo vệ và cơ cấu ngắt thuộc thiết kế chuyên dụng. Xóa cảnh báo trên màn hình không phải là lệnh đóng điện."
+ ],
+ [
+  "Một cảm biến rung ba trục lấy một nghìn mẫu mỗi giây trên mỗi trục. Mỗi mẫu dùng hai byte.|Nhân ba nhân một nghìn nhân hai, ta có sáu nghìn byte mỗi giây, tức ba trăm sáu mươi nghìn byte mỗi phút.",
+  "Nếu nút tự phân loại và chỉ gửi một bản tóm tắt mười hai byte mỗi phút, tải dữ liệu ứng dụng giảm ba mươi nghìn lần.|Nhưng tuổi pin không tăng theo cùng tỷ lệ. Cảm biến, tiền xử lý và mô hình vẫn tiêu thụ điện.",
+  "Đo cả bộ nhớ cực đại, độ trễ và tỷ lệ bỏ sót. Thời gian phải bắt đầu từ khi thu dữ liệu chứ không chỉ từ lúc mô hình chạy.|Một mô hình suy luận rất nhanh vẫn có thể cần cửa sổ lấy mẫu dài trước khi đưa ra cảnh báo."
+ ],
+ [
+  "Một trăm nghìn trọng số số thực ba mươi hai bit chiếm khoảng bốn trăm ki lô byte theo hệ thập phân.|Chuyển sang tám bit giảm riêng phần trọng số còn khoảng một trăm ki lô byte. Bộ nhớ chương trình có thể đủ sau khi cộng thêm phần cấu trúc và mã.",
+  "Nhưng mô hình còn cần tám mươi ki lô byte cho vùng làm việc, trong khi vi điều khiển chỉ dành sáu mươi tư.|Dù trọng số đã vừa bộ nhớ lưu trữ, chương trình vẫn thiếu bộ nhớ lúc chạy. Hãy tìm tensor trung gian lớn nhất.",
+  "Lượng tử hóa giảm số bit. Cắt tỉa có cấu trúc có thể bỏ cả kênh. Chưng cất huấn luyện một mạng học trò nhỏ hơn.|Sau mỗi thay đổi, đo lại bộ nhớ, thời gian và độ chính xác ngay trên phần cứng mục tiêu."
+ ]
+]

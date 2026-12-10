@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Hãy hình dung hai kênh con là hai bể có mức đáy bằng 1 và 4. Chỉ có 2 đơn vị công suất để đổ vào.
+
+00:00:06.000 --> 00:00:12.280
+Đổ cả 2 vào bể thấp mới nâng mực lên 3, vẫn dưới đáy bể cao. Phân bổ tối ưu là (2, 0).
+
+00:00:12.280 --> 00:00:16.840
+Đưa phân bổ đó vào công thức tốc độ, tổng sau chuẩn hóa là khoảng 1,585.
+
+00:00:16.840 --> 00:00:23.200
+Chia đều công suất chỉ cho khoảng 1,322. Khi năng lượng khan hiếm, tập trung vào kênh tốt mang lại lợi ích.
+
+00:00:23.200 --> 00:00:30.800
+Đảo kênh theo đuổi mục tiêu giữ SNR như nhau. Ở ví dụ này cần tổng công suất 5 để cả hai cùng đạt SNR = 1.
+
+00:00:30.800 --> 00:00:36.960
+Trên Rayleigh, khi kênh gần bằng 0, công suất cần bù quá lớn. Thực tế phải chấp nhận bỏ hoặc hoãn lần phát.

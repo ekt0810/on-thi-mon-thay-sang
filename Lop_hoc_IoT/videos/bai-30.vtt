@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.880
+Một cảm biến rung 3 trục lấy 1.000 mẫu/s trên mỗi trục. Mỗi mẫu dùng 2 byte.
+
+00:00:04.880 --> 00:00:10.240
+Nhân 3 × 1.000 × 2, ta có 6.000 byte/s, tức 360.000 byte/phút.
+
+00:00:10.240 --> 00:00:16.360
+Nếu nút tự phân loại và chỉ gửi một bản tóm tắt 12 byte/phút, tải dữ liệu ứng dụng giảm 30.000 lần.
+
+00:00:16.360 --> 00:00:21.880
+Nhưng tuổi pin không tăng theo cùng tỷ lệ. Cảm biến, tiền xử lý và mô hình vẫn tiêu thụ điện.
+
+00:00:21.880 --> 00:00:29.360
+Đo cả bộ nhớ cực đại, độ trễ và tỷ lệ bỏ sót. Thời gian phải bắt đầu từ khi thu dữ liệu chứ không chỉ từ lúc mô hình chạy.
+
+00:00:29.360 --> 00:00:34.080
+Một mô hình suy luận rất nhanh vẫn có thể cần cửa sổ lấy mẫu dài trước khi đưa ra cảnh báo.

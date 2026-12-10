@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Phương án A nhận 96 trong 100 gói nhưng chỉ phủ 7 nút ưu tiên. Phương án B nhận 94 gói và phủ cả 10 nút ưu tiên.
+
+00:00:08.000 --> 00:00:12.760
+Nếu điều kiện bắt buộc là phủ đủ 10 nút, B mới là phương án khả thi trong lượt đo này.
+
+00:00:12.760 --> 00:00:18.880
+Khi tìm vị trí, K-means gợi ý các tâm theo mật độ nút. Hãy đưa các tâm về những nơi thật sự có thể lắp.
+
+00:00:18.880 --> 00:00:24.440
+Thuật toán bầy đàn có thể tinh chỉnh cả bộ vị trí và phạt các phương án bỏ sót nút ưu tiên hay vượt chi phí.
+
+00:00:24.440 --> 00:00:31.320
+Đánh giá bằng gói duy nhất nhận được vì nhiều gateway có thể chuyển cùng một gói. Đo thêm theo từng khu vực và trong giờ tải cao.
+
+00:00:31.320 --> 00:00:37.000
+Đây là ví dụ lựa chọn theo ràng buộc. Chỉ số mà nhóm trên lớp thực sự dùng cần đọc trong báo cáo nhóm.

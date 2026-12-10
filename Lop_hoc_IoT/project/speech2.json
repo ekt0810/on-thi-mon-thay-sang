@@ -1,0 +1,42 @@
+[
+ [
+  "Gửi bit một bằng ký hiệu dương một. Khi kênh tốt và mẫu tạp âm là âm không phẩy hai, máy thu thấy dương không phẩy tám.|Quyết định theo dấu dương cho ra đúng bit một.",
+  "Giữ nguyên mẫu nhiễu nhưng để kênh làm tín hiệu còn một phần mười. Kết quả bằng âm không phẩy một, nên bộ thu quyết định sai.|Chia cho hệ số kênh cũng khuếch đại cả tạp âm. Bù kênh không thể đảo ngược mọi lỗi.",
+  "Bốn bit sai trong hai trăm bit là tỷ lệ lỗi bit hai phần trăm. Nếu cả bốn lỗi nằm trong một gói và chỉ có hai gói, tỷ lệ lỗi gói là năm mươi phần trăm.|Vì vậy, trước khi tính xác suất lỗi, hãy xác định đơn vị đếm là bit hay gói."
+ ],
+ [
+  "Trên kênh Rayleigh một nhánh, khi tăng năng lượng trên mỗi bit từ mười lên hai mươi đê bê so với mật độ tạp âm, tỷ lệ lỗi giảm khoảng chín lần.|Trục tung lô ga rít giúp ta nhìn được cả những xác suất rất nhỏ. Hãy so hai đường tại cùng một mức trên trục ngang.",
+  "Ngay cả khi tỷ số tín hiệu trên tạp âm trung bình đạt hai mươi đê bê, kênh đôi lúc vẫn sụt sâu.|Nếu độ lợi công suất tức thời giảm một trăm lần, tỷ số tức thời chỉ còn không đê bê. Những lần đó tạo phần lớn lỗi.",
+  "Ở vùng tỷ số tín hiệu trên tạp âm cao, tăng công suất mười lần giúp hệ bậc một giảm lỗi khoảng mười lần.|Với phân tập bậc hai, mức giảm tiệm cận là một trăm lần. Độ dốc cho biết lợi ích khi ta tăng công suất."
+ ],
+ [
+  "Một kênh gần như giữ nguyên trong ba mươi mili giây. Lặp gói sau hai mili giây rất dễ gặp lại chính lần sụt tín hiệu ban đầu.|Lặp sau một trăm mili giây có cơ hội tạo một quan sát khác biệt hơn.",
+  "Nhưng nếu ứng dụng phải phản hồi trong hai mươi mili giây, chờ một trăm mili giây sẽ trễ.|Giả sử băng thông tương quan là hai trăm ki lô héc. Hai kênh cách một mê ga héc là phương án phân tập tần số đáng thử.",
+  "Để kiểm chứng, hãy đồng bộ nhật ký của hai nhánh và đếm số lần chúng cùng mất gói.|Nếu cả hai cùng bị một vật cản che, thêm nhánh vẫn có thể đem lại rất ít phân tập."
+ ],
+ [
+  "Hai nhánh có tỷ số tín hiệu trên tạp âm tuyến tính bằng chín và một. Bộ chọn nhánh lấy nhánh mạnh hơn, nên đầu ra bằng chín.|Đừng cộng trực tiếp các con số nếu đề đang cho theo đê bê.",
+  "Với kết hợp đồng độ lợi, bù pha rồi cộng hai biên độ là ba và một. Bình phương tổng được mười sáu.|Hai tạp âm độc lập có cùng phương sai cộng thành hai đơn vị. Chia mười sáu cho hai được tám, lần này kém cả chọn nhánh.",
+  "Kết hợp tỷ số cực đại giảm trọng số của nhánh yếu. Tỷ số tín hiệu trên tạp âm đầu ra bằng tổng hai nhánh, tức mười.|Chỉ riêng một ví dụ đã cho thấy vì sao cần xét cả tạp âm khi quyết định trọng số."
+ ],
+ [
+  "Nhánh A ở dưới ngưỡng trong mười phần trăm thời gian, nhánh B trong hai mươi phần trăm.|Bộ chọn nhánh chỉ mất liên lạc khi cả hai cùng dưới ngưỡng. Nhật ký ghi nhận phần giao là tám phần trăm.",
+  "Nếu độc lập, ta sẽ nhân mười phần trăm với hai mươi phần trăm và chỉ được hai phần trăm.|Kết quả đo là tám phần trăm. Nhân hai xác suất biên trong trường hợp này làm ta đánh giá quá lạc quan.",
+  "Muốn giảm xác suất mất liên lạc, thử thay vị trí hoặc phân cực để hai nhánh ít cùng sụt hơn.|Để ước lượng bậc phân tập, cần quan sát độ dốc trên nhiều mức công suất trung bình, đặc biệt ở miền cao."
+ ],
+ [
+  "Relay giải mã và chuyển tiếp sẽ kiểm tra gói ở chặng đầu. Khi giải mã đúng, nó tạo bản tin mới cho chặng sau.|Nếu kiểm tra lỗi thất bại, giao thức có thể bỏ gói hoặc yêu cầu gửi lại.",
+  "Relay khuếch đại và chuyển tiếp lại làm việc trên dạng sóng. Nó khuếch đại cả tín hiệu lẫn tạp âm nhận được.|Dù chặng sau rất tốt, relay cũng không tự tạo lại thông tin đã mất ở chặng đầu.",
+  "Khi chọn giải mã và chuyển tiếp, hãy kiểm tra xử lý gói lỗi và độ trễ của nút.|Khi chọn khuếch đại, hãy tính chất lượng đầu cuối với cả tạp âm của relay lẫn tạp âm tại đích."
+ ],
+ [
+  "Hai chặng độc lập đều thành công với xác suất chín mươi phần trăm. Để gói tới đích qua relay, cả hai chặng phải thành công.|Nhân hai xác suất, được tám mươi mốt phần trăm thành công và mười chín phần trăm thất bại.",
+  "Bây giờ đích còn nhận thêm một bản trực tiếp. Đường trực tiếp hỏng mười phần trăm và độc lập với tuyến qua relay.|Chỉ khi cả hai bản đều hỏng ta mới mất gói. Xác suất đó là một phẩy chín phần trăm.",
+  "Hãy nhìn hình học của bài toán. Hai chặng nối tiếp tạo một hành trình; thêm một đường riêng mới tạo thêm cơ hội nhận.|Lợi ích phân tập còn phụ thuộc các đường có đủ độc lập và máy thu có khai thác được bản thứ hai hay không."
+ ],
+ [
+  "Một cảm biến tầng hầm chỉ giao thành công bảy mươi phần trăm gói trực tiếp. Router ở cầu thang tạo hai chặng đạt chín mươi bảy và chín mươi chín phần trăm.|Nếu độc lập, cả tuyến đạt khoảng chín mươi sáu phần trăm, vượt mục tiêu chín mươi lăm.",
+  "Mỗi chặng mất hai mươi lăm mili giây và router cần thêm mười mili giây xử lý. Tổng là sáu mươi mili giây.|So với hạn một trăm mili giây, còn bốn mươi mili giây cho dao động và chờ đợi.",
+  "Router đáng thử khi có nguồn điện và vị trí tạo được hai đường tốt qua vật cản.|Trước khi lắp chính thức, hãy đo trong giờ đông, kể cả chiều trả lời và những gói phải chờ lâu."
+ ]
+]

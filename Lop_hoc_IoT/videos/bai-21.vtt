@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.640
+Mô hình nhận cử chỉ đạt 98% khi chia ngẫu nhiên các cửa sổ, nhưng sang phòng mới chỉ còn 63%.
+
+00:00:06.640 --> 00:00:12.040
+Các cửa sổ chồng lấn có thể chứa cùng gói. Cùng buổi ghi còn có chung bố trí phòng và nền nhiễu.
+
+00:00:12.040 --> 00:00:17.040
+Nếu mục tiêu là dùng ở phòng mới, hãy tách phòng hoặc phiên ghi trước khi cắt thành các cửa sổ.
+
+00:00:17.040 --> 00:00:21.840
+Chỉ dùng tập huấn luyện để chọn tham số. Giữ phòng mới tách riêng đến bước kiểm tra cuối.
+
+00:00:21.840 --> 00:00:26.640
+Nhìn thêm vào ma trận nhầm lẫn của từng cử chỉ và số cảnh báo giả khi không ai cử động.
+
+00:00:26.640 --> 00:00:33.800
+Thử thay người thực hiện và thêm người chuyển động ở nền. Những phép thử ấy cho biết mô hình đang học cử chỉ hay học đặc điểm của căn phòng.

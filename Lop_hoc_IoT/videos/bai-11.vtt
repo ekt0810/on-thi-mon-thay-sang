@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.040
+Một kênh gần như giữ nguyên trong 30 ms. Lặp gói sau 2 ms rất dễ gặp lại chính lần sụt tín hiệu ban đầu.
+
+00:00:07.040 --> 00:00:10.720
+Lặp sau 100 ms có cơ hội tạo một quan sát khác biệt hơn.
+
+00:00:10.720 --> 00:00:15.680
+Nhưng nếu ứng dụng phải phản hồi trong 20 ms, chờ 100 ms sẽ trễ.
+
+00:00:15.680 --> 00:00:22.400
+Giả sử băng thông tương quan là 200 kHz. Hai kênh cách 1 MHz là phương án phân tập tần số đáng thử.
+
+00:00:22.400 --> 00:00:27.040
+Để kiểm chứng, hãy đồng bộ nhật ký của hai nhánh và đếm số lần chúng cùng mất gói.
+
+00:00:27.040 --> 00:00:31.360
+Nếu cả hai cùng bị một vật cản che, thêm nhánh vẫn có thể đem lại rất ít phân tập.

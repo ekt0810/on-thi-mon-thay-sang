@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.040
+Từ công suất bức xạ 16 dBm, trừ 122 dB suy hao đường truyền.
+
+00:00:05.040 --> 00:00:11.160
+Ăng-ten thu thêm 2 dB, cáp mất 1 dB. Công suất đến máy thu là −105 dBm.
+
+00:00:11.160 --> 00:00:16.560
+Độ nhạy là −118 dBm. Hiệu giữa mức thu và độ nhạy bằng 13 dB.
+
+00:00:16.560 --> 00:00:22.200
+Đóng cửa kim loại làm mất thêm 6 dB. Dự trữ chỉ còn 7 dB, thấp hơn mục tiêu 10 dB.
+
+00:00:22.200 --> 00:00:27.080
+Vậy mà nút vẫn có thể nhận được gói. Thu được một lần chưa chứng minh đạt yêu cầu thiết kế.
+
+00:00:27.080 --> 00:00:31.960
+Muốn nghiệm thu, hãy đo tỷ lệ nhận gói ở vị trí bất lợi và kiểm tra cả chiều xác nhận.

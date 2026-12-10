@@ -1,0 +1,150 @@
+{
+  "slug": "02-giu-goi-tin",
+  "name": "Cứu một gói tin đang mất",
+  "range": "9–16",
+  "parts": [
+    {
+      "n": 9,
+      "title": "Bộ thu nhìn thấy gì lúc một bit bị sai?",
+      "graph": "decision",
+      "labels": [
+        "Bit cần gửi|+1",
+        "Tạp âm cố định|−0,30",
+        "Kênh tốt / kênh yếu|h = 1 / h = 0,2"
+      ],
+      "math": "Mẫu thu y = h·x + n · ngưỡng quyết định tại 0",
+      "lines": [
+        "Một cảm biến ở kho lưu trữ gửi đi bit một nhưng máy thu lại ghi bit không. Hãy đặt mình vào vị trí bộ thu. Nó chỉ thấy một mẫu tín hiệu đã đi qua kênh và bị cộng tạp âm. Nó phải ra quyết định ngay từ mẫu đó.",
+        "Với BPSK, ta quy ước bit một thành ký hiệu cộng một, bit không thành trừ một. Hai ký hiệu có pha cách nhau 180 độ. Sau đồng bộ pha, trong ví dụ này bộ thu dùng dấu của mẫu để quyết định.",
+        "Giữ nguyên mẫu tạp âm bằng −0,30. Trên kênh có độ lợi biên độ bằng một, ký hiệu cộng một cho mẫu thu 0,70, ở bên phải ngưỡng. Chỉ đổi độ lợi kênh xuống 0,2, mẫu thu trở thành −0,10, nằm bên trái ngưỡng.",
+        "Tạp âm trong hai lần hoàn toàn giống nhau. Sự thay đổi quyết định đến từ việc tín hiệu bị kênh làm nhỏ đi. Nếu chia mẫu thu cho hệ số kênh để cân bằng, ta cũng chia cả tạp âm cho một số nhỏ.",
+        "BER là số bit sai chia số bit đối chiếu. Khi so AWGN với Rayleigh, nhớ giữ cùng năng lượng trung bình trên mỗi bit, cùng điều chế và giả định thu. Những lúc kênh Rayleigh sụt sâu làm BER trung bình cao hơn dù bộ thu biết kênh."
+      ]
+    },
+    {
+      "n": 10,
+      "title": "Đọc hai đường BER trên trục logarit",
+      "graph": "ber",
+      "labels": [
+        "AWGN|BPSK đồng bộ",
+        "Rayleigh|Một nhánh · biết kênh",
+        "Trục ngang|Eb/N₀ trung bình"
+      ],
+      "math": "Tại 10 dB: AWGN ≈ 3,87×10⁻⁶ · Rayleigh ≈ 2,33×10⁻²",
+      "lines": [
+        "Trên đồ thị, mỗi bậc xuống ở trục đứng là xác suất lỗi nhỏ đi mười lần. Để so hai mô hình, cố định một giá trị trên trục ngang rồi đọc hai giao điểm. Hai đường này được tính cho BPSK đồng bộ, một nhánh, không mã hóa.",
+        "Tại 10 dB, đường AWGN cho khoảng bốn lỗi trên một triệu bit. Đường Rayleigh cho khoảng hai mươi ba lỗi trên một nghìn bit. Đây là trung bình lý thuyết. Một lần đo trong kho có thể thuận lợi hoặc bất lợi hơn.",
+        "Tại sao chỉ tăng công suất lại tốn kém trên kênh fading? Trung bình cao hơn giúp phần lớn lần thu. Nhưng một phần nhỏ số lần vẫn rơi vào chỗ tín hiệu bị triệt tiêu rất mạnh. Những lần xấu đóng góp đáng kể vào tổng số lỗi.",
+        "Ở miền SNR cao, đường Rayleigh một nhánh giảm xấp xỉ tỷ lệ nghịch với SNR tuyến tính. Muốn giảm lỗi thêm khoảng mười lần, thường phải tăng công suất cỡ mười lần trong miền này.",
+        "Vì vậy khi thiết kế, ta tìm thêm một quan sát có cơ hội tốt vào đúng lúc quan sát thứ nhất xấu. Đó là bước chuyển từ tăng công suất sang phân tập."
+      ]
+    },
+    {
+      "n": 11,
+      "title": "Lặp gói khi nào mới cho thêm bằng chứng?",
+      "graph": "timeline",
+      "labels": [
+        "0 ms|Phát lần đầu",
+        "3 ms|Lần lặp rất gần",
+        "40 ms|Thang tương quan của ví dụ",
+        "90 ms|Lặp sau khi kênh có thể đổi"
+      ],
+      "math": "Hạn ứng dụng 20 ms · phải xét cả độ trễ lẫn tương quan",
+      "lines": [
+        "Giả sử cảm biến thích nghi theo một kênh gần như giữ nguyên trong vài chục mili giây. Nó gửi lại sau 3 ms. Nếu lần đầu rơi vào chỗ sụt sâu, lần thứ hai có thể vẫn ở ngay chỗ ấy. Hai lần gửi mới chỉ tạo hai bản, chưa chắc đã tạo hai cơ hội độc lập.",
+        "Chờ tới 90 ms có thể giúp kênh thay đổi nhiều hơn, nhưng bản tin này phải về trước 20 ms. Phân tập thời gian gặp giới hạn của ứng dụng. Hãy tìm chiều khác để lấy thông tin.",
+        "Với hai ăng-ten đặt ở các vị trí có fading ít tương quan, ta thu phân tập không gian. Truyền các phần thông tin liên hệ qua những dải tần cách nhau đủ xa so với băng thông tương quan là phân tập tần số. Cũng có thể khai thác phân cực khác nhau.",
+        "Điều kiện chung là các nhánh ít cùng rơi vào trạng thái xấu và bộ thu có cách khai thác các bản. Độ xa về thời gian hay vị trí chỉ là gợi ý. Cách kiểm tra trực tiếp là đồng bộ hai nhật ký và đếm xem chúng cùng hỏng bao nhiêu lần."
+      ]
+    },
+    {
+      "n": 12,
+      "title": "Ba bộ kết hợp nghe cùng hai ăng-ten",
+      "graph": "bars",
+      "labels": [
+        "SC|4|4,0",
+        "EGC|4.5|4,5",
+        "MRC|5|5,0"
+      ],
+      "math": "SNR hai nhánh = 4 và 1, tuyến tính · pha đã bù, tạp âm độc lập cùng phương sai",
+      "lines": [
+        "Ta cấp cho ba bộ thu cùng hai nhánh có SNR tuyến tính là bốn và một. Giả sử tạp âm mỗi nhánh có phương sai bằng một, độc lập giữa hai nhánh, và bộ thu đã biết pha. Em hãy nghĩ xem mỗi bộ dùng thông tin nào.",
+        "SC đo chất lượng rồi chỉ giữ nhánh mạnh hơn. Kết quả bằng bốn. Nó dễ triển khai vì sau khâu chọn, chỉ một nhánh đi tiếp. Nếu đề cho SNR theo dB, hãy đổi sang tuyến tính trước khi dùng phép cộng công suất.",
+        "EGC bù pha rồi cộng cùng trọng số. Biên độ tín hiệu là hai và một, cộng thành ba rồi bình phương được chín. Hai tạp âm độc lập cộng phương sai thành hai. Kết quả là chín chia hai, bằng 4,5.",
+        "MRC còn điều chỉnh độ lớn trọng số theo kênh và tạp âm. Với các giả định trên, SNR ra là tổng hai SNR nhánh, bằng năm. Đổi lại, bộ thu phải ước lượng chất lượng từng nhánh tốt hơn.",
+        "Khi trả lời phần so sánh, hãy nêu cả điều kiện. Nếu một nhánh yếu tới mức gần như chỉ có tạp âm, việc thêm nó với trọng số bằng nhánh mạnh có thể làm EGC thua cả SC trong lần thu đó."
+      ]
+    },
+    {
+      "n": 13,
+      "title": "Outage là phần giao của hai lần hỏng",
+      "graph": "sets",
+      "labels": [
+        "Cả hai hỏng|6",
+        "Chỉ A hỏng|4",
+        "Chỉ B hỏng|14",
+        "Cả hai tốt|76"
+      ],
+      "math": "100 khoảng đo · A dưới ngưỡng 10 lần · B dưới ngưỡng 20 lần",
+      "lines": [
+        "Xem một trăm khoảng đo đồng bộ dưới dạng một trăm ô. Ta tô màu theo việc nhánh nào dưới ngưỡng SNR: chỉ A, chỉ B, cả hai, hoặc không nhánh nào. Chỉ khi cả hai dưới ngưỡng thì SC cũng không có nhánh dùng được.",
+        "?A ở dưới ngưỡng 10 lần, B ở dưới ngưỡng 20 lần, trong đó có 6 lần trùng nhau. Vậy outage của SC theo số đo là bao nhiêu?",
+        "Xem sáu ô tô đậm. Phần giao bằng 6 trên 100, tức 6%. Nếu giả định hai sự kiện độc lập, tích hai xác suất biên chỉ ra 2%. Nhật ký đã cho phần giao thực, nên ưu tiên dùng thông tin đó.",
+        "Một mức công suất duy nhất chưa cho biết bậc phân tập. Ta tăng SNR trung bình qua nhiều mức rồi xem xác suất outage giảm nhanh tới đâu ở miền cao. Nếu tăng SNR tuyến tính mười lần mà xác suất gần giảm một trăm lần, độ dốc gợi bậc hai trong miền đang xét.",
+        "L nhánh Rayleigh độc lập với SNR trung bình cùng tăng có thể cho SC bậc L. Tại phòng thật, hai nhánh cùng bị một kệ kim loại che có thể mất phần lớn lợi ích. Nêu rõ giả định khi đi từ số đo sang mô hình."
+      ]
+    },
+    {
+      "n": 14,
+      "title": "Nút giữa chuyển tiếp sóng hay chuyển tiếp dữ liệu?",
+      "graph": "steps",
+      "labels": [
+        "Nguồn → relay|Chặng 1|Gói hoặc dạng sóng thu",
+        "Xử lý tại relay|DF giải mã · AF khuếch đại|Tạp âm đi tiếp khác nhau",
+        "Relay → đích|Chặng 2|Thêm suy hao và tạp âm mới"
+      ],
+      "math": "DF tái tạo sau khi giải đúng · AF chuyển cả dạng sóng nhận",
+      "lines": [
+        "Bây giờ đưa cảm biến xuống tầng hầm, máy thu ở tầng trên. Ta đặt một nút chuyển tiếp ở chiếu nghỉ có điện. Hai đầu đều nghe được nút giữa dù đường trực tiếp bị tường bê tông chắn.",
+        "Với DF, nút giữa thu và giải mã. Nếu kiểm tra gói đạt, nó tạo lại ký hiệu sạch để phát tiếp. Nếu giải sai hoặc kiểm tra lỗi thất bại, cách xử lý phụ thuộc giao thức, chẳng hạn bỏ gói hoặc yêu cầu gửi lại.",
+        "Với AF, nút giữa khuếch đại dạng sóng rồi chuyển tiếp. Nó xử lý đơn giản hơn ở khâu giải mã, nhưng mọi tạp âm đã trộn với tín hiệu ở chặng đầu cũng đi tiếp. Đích còn nhận thêm tạp âm của chính nó.",
+        "Cách làm bài là lần theo số phận của cùng một gói hoặc cùng một mẫu tín hiệu ở từng chặng. Chặng sau tốt giúp chuyển những gì relay hiện có. Nó không tự tái tạo phần thông tin đã mất ở chặng đầu."
+      ]
+    },
+    {
+      "n": 15,
+      "title": "Hai chặng nối tiếp, hai đường song song",
+      "graph": "relay",
+      "labels": [
+        "Nguồn → relay|Thành công 80%",
+        "Relay → đích|Thành công 90%",
+        "Đường trực tiếp|Hỏng 25%"
+      ],
+      "math": "Qua relay hỏng 28% · hỏng cả hai tuyến = 0,28 × 0,25 = 7%",
+      "lines": [
+        "Ta dùng DF và giả sử hai chặng độc lập. Chặng đầu thành công 80%, chặng hai 90%. Một gói muốn tới đích qua relay phải vượt qua cả hai, nên xác suất thành công là 0,8 nhân 0,9, bằng 72%. Tuyến qua relay hỏng 28%.",
+        "Việc rút ngắn khoảng cách hoặc tránh bức tường có thể làm mỗi chặng tốt hơn đáng kể. Nhưng hai chặng nối tiếp vẫn là một hành trình. Trong mô hình từng chặng Rayleigh đơn nhánh tiêu chuẩn, chặng yếu còn chi phối nên bậc phân tập thường vẫn bằng một.",
+        "?Bây giờ đích có thêm một bản trực tiếp, hỏng với xác suất 25%, độc lập với cả tuyến relay. Xác suất mất hết các bản bằng bao nhiêu?",
+        "Lấy 28% nhân 25% được 7%. Hình tam giác giúp kiểm tra phép tính. Dọc theo tuyến nối tiếp, nhân xác suất đi qua. Giữa hai cơ hội song song, xét sự kiện cả hai đều thất bại.",
+        "Chốt phần hạn chế: relay bán song công thường dùng thêm khe phát, có trễ xử lý, cần nguồn điện và bảo trì. Đặt relay tồi có thể thay một đường yếu bằng hai đường đều yếu."
+      ]
+    },
+    {
+      "n": 16,
+      "title": "Chọn vị trí chuyển tiếp cho một cảm biến tầng hầm",
+      "graph": "steps",
+      "labels": [
+        "Đường trực tiếp|Chỉ đạt 78%|Yêu cầu giao ≥ 95%",
+        "Vị trí cầu thang|98% × 98% ≈ 96,04%|Giả định độc lập",
+        "Trễ toàn tuyến|12 + 8 + 15 = 35 ms|Hạn 40 ms"
+      ],
+      "math": "Còn 5 ms cho dao động trước hạn 40 ms",
+      "lines": [
+        "Trong một lượt đo minh họa, cảm biến tầng hầm giao được 78% gói trực tiếp. Một router ở cầu thang tạo hai chặng đạt 98% mỗi chặng. Nếu tạm giả sử độc lập, tỷ lệ giao đầu cuối khoảng 96,04%, cao hơn mục tiêu 95%.",
+        "Xét thêm độ trễ. Hai lần truyền mất 12 và 15 ms, xử lý và chờ ở router mất 8 ms. Tổng ba khoảng nối tiếp bằng 35 ms. So với hạn 40 ms, chỉ còn 5 ms dự trữ thời gian.",
+        "Vì hàng đợi có thể dài khi đông thiết bị, cần đo tỷ lệ gói vừa đúng vừa kịp hạn ở giờ tải cao. Nếu hai chặng dùng cùng kênh, chúng còn phải chia sẻ thời gian phát. Một con số PDR trung bình chưa trả lời câu hỏi đúng hạn.",
+        "Trong mạng Thread có router chuyển gói cho thiết bị cuối. Trong Wi-Fi mesh, điểm truy cập có thể chuyển lưu lượng theo đường trục không dây. Những ví dụ này cho thấy khi nào relay hợp lý: có vị trí trang bị nguồn và nghe tốt cả hai phía, trong khi tăng công suất ở cảm biến tốn pin hoặc không giải quyết được vật cản."
+      ]
+    }
+  ]
+}

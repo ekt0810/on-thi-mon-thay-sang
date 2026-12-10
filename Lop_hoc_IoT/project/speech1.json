@@ -1,0 +1,42 @@
+[
+ [
+  "Từ công suất bức xạ mười sáu đê bê em, trừ một trăm hai mươi hai đê bê suy hao đường truyền.|Ăng ten thu thêm hai đê bê, cáp mất một đê bê. Công suất đến máy thu là âm một trăm lẻ năm đê bê em.",
+  "Độ nhạy là âm một trăm mười tám đê bê em. Hiệu giữa mức nhận và độ nhạy bằng mười ba đê bê.|Đóng cửa kim loại làm mất thêm sáu đê bê. Dự trữ chỉ còn bảy, thấp hơn mục tiêu mười đê bê.",
+  "Vậy mà nút vẫn có thể nhận được gói. Thu được một lần chưa chứng minh đạt yêu cầu thiết kế.|Muốn nghiệm thu, hãy đo tỷ lệ nhận gói ở vị trí bất lợi và kiểm tra cả chiều xác nhận."
+ ],
+ [
+  "Hai nguồn độc lập có cùng công suất âm chín mươi đê bê em. Có được cộng hai con số âm này không?|Hãy cộng công suất theo thang tuyến tính. Tổng tăng gấp đôi, tương đương tăng khoảng ba đê bê, lên âm tám mươi bảy đê bê em.",
+  "Nếu một nguồn là tín hiệu và nguồn kia là nhiễu, chỉ số công suất tổng vẫn tăng.|Tín hiệu mong muốn giữ nguyên. Vì hai công suất bằng nhau, tỷ số tín hiệu trên nhiễu bằng không đê bê.",
+  "Đê bê em cho biết một mức công suất tuyệt đối, với mốc một mili oát. Đê bê cho biết một tỷ số.|Đê bê i lại chỉ độ lợi ăng ten theo một hướng so với nguồn đẳng hướng. Hãy nhìn đơn vị trước khi tính."
+ ],
+ [
+  "Hai bộ thu có cùng hệ số tạp âm. Bộ thứ nhất dùng một trăm hai mươi lăm ki lô héc, bộ kia dùng hai mươi mê ga héc.|Kênh rộng hơn một trăm sáu mươi lần nên thu nhiều tạp âm hơn khoảng hai mươi hai đê bê.",
+  "Trong ví dụ, ngưỡng tỷ số tín hiệu trên tạp âm của hai bộ thu còn chênh hai mươi đê bê.|Gộp hai ảnh hưởng, độ nhạy ước tính là âm một trăm hai mươi bảy và âm tám mươi lăm đê bê em. Chênh lệch khoảng bốn mươi hai đê bê.",
+  "LoRa thường dùng kênh hẹp và ký hiệu trải phổ dài để tách tín hiệu yếu. Vì vậy nó chịu được suy hao lớn hơn.|Cái giá là tốc độ thấp hơn. Hãy so độ nhạy theo đúng cấu hình và tỷ lệ lỗi yêu cầu."
+ ],
+ [
+  "Tại một trăm mét, suy hao trung vị là tám mươi đê bê. Tại một ki lô mét, nó tăng lên một trăm mười.|Khoảng cách tăng mười lần trong khi suy hao tăng ba mươi đê bê. Trong mô hình theo khoảng cách, hệ số n bằng ba.",
+  "Một nút ở cùng khoảng cách lại chịu suy hao một trăm mười tám đê bê, cao hơn trung vị tám đê bê.|Che khuất bởi nhà hoặc tường có thể giải thích độ lệch này. Muốn kiểm tra, hãy đo thêm ở nhiều vị trí tương tự.",
+  "Đường truyền thoáng và ở vùng xa gợi ý mô hình không gian tự do. Có phản xạ mặt đất mạnh, hãy xét hai tia.|Khi đã có nhiều số đo trong phố, dùng chúng để khớp mô hình suy hao theo khoảng cách."
+ ],
+ [
+  "Tuyến một ki lô mét ở tám trăm sáu mươi tám mê ga héc có đường nhìn thẳng. Vì sao xe tải đỗ ở giữa vẫn có thể làm mất gói?|Ở trung điểm, bán kính vùng Fresnel thứ nhất khoảng chín phẩy ba mét. Vật cản ở gần đường nhìn cũng ảnh hưởng truyền sóng.",
+  "Đánh số từng gói và ghi thời điểm. So hai lượt đo khi có xe và khi vắng xe, giữ nguyên công suất, cấu hình và độ dài gói.|Mức thu của những gói nhận được có thể trông rất tốt. Nhưng những gói đã mất không có mặt trong tập số đo ấy.",
+  "Thử nâng hoặc dời ăng ten rồi đo lại, kể cả chiều trả lời nếu có xác nhận.|Khi mang bài toán ra hiện trường, hãy kiểm tra băng tần, công suất được phép và tỷ lệ nhận gói tại nơi sử dụng."
+ ],
+ [
+  "Giả sử hai tia có cùng biên độ bằng một. Khi cùng pha, hai biên độ cộng thành hai.|Công suất tỷ lệ với bình phương biên độ, nên bằng bốn lần công suất của riêng một tia.",
+  "Khi chênh đường đi đổi nửa bước sóng, pha tương đối đổi một trăm tám mươi độ. Hai tia bằng nhau có thể triệt tiêu.|Ở hai phẩy bốn ghi ga héc, nửa bước sóng chỉ khoảng sáu phẩy hai mươi lăm xen ti mét.",
+  "Ví dụ hai tia giải thích vì sao mức thu dao động khi di chuyển. Để mô hình hóa biên độ theo Rayleigh, ta cần thêm điều kiện.|Phải có nhiều thành phần nhỏ, pha phân tán và không có tia nào trội. Khi có một tia ổn định trội, thường dùng mô hình Rice."
+ ],
+ [
+  "Hai phòng có cùng công suất trung bình chuẩn hóa bằng một. Phòng A có phương sai bằng một, phòng B chỉ bằng một phần tư.|Trong mô hình Na ka ga mi, lấy bình phương trung bình chia cho phương sai công suất. Ta được m bằng một và bốn.",
+  "Vậy phòng B ít dao động quanh giá trị trung bình hơn. Số m không cho biết máy phát mạnh bao nhiêu.|Khi m bằng một, biên độ theo Rayleigh. Khi m tăng rất lớn và giữ nguyên trung bình, biên độ tiến tới hằng số.",
+  "Muốn ước lượng từ số đo, hãy chọn khu vực có mức thu trung bình tương đối ổn định.|Trộn nhóm sát máy phát với nhóm rất xa có thể khiến suy hao khoảng cách bị nhầm với fading."
+ ],
+ [
+  "Thử mười nghìn bit mà chưa gặp lỗi nào. Bạn có thể khẳng định liên kết gần như hoàn hảo chưa?|Trong các phép thử độc lập, vẫn có thể quan sát không lỗi dù xác suất lỗi thật lớn hơn không.",
+  "Khi thấy không lỗi, cận trên một phía ở mức tin cậy chín mươi lăm phần trăm xấp xỉ ba chia số lần thử.|Với mười nghìn bit, cận khoảng ba phần mười nghìn. Muốn cận xuống một phần trăm nghìn, cần khoảng ba trăm nghìn phép thử độc lập.",
+  "Trên kênh fading, rất nhiều bit có thể dùng chung một hệ số kênh thuận lợi.|Hãy đếm cả số khối kênh độc lập và báo khoảng tin cậy. Số bit lớn tự nó chưa bảo đảm mô phỏng đáng tin."
+ ]
+]

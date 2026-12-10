@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#142f39">
+  <title>Phòng chiếu bài giảng · Sóng</title>
+  <link rel="stylesheet" href="player.css">
+  <script defer src="lectures.js"></script>
+  <script defer src="player.js"></script>
+</head>
+<body>
+  <header class="mast"><a class="brand" href="../index.html">Sóng<span>.</span></a><span>Phòng chiếu bài giảng</span><a class="return" href="../index.html">Về lớp học</a></header>
+  <main>
+    <nav id="library" aria-label="Bốn phim chuyên đề"></nav>
+    <div class="layout">
+      <section class="lesson" aria-labelledby="name">
+        <p id="position"></p><h1 id="name"></h1>
+        <video id="film" controls playsinline preload="metadata" aria-label="Video bài giảng có thuyết minh tiếng Việt"></video>
+        <div class="actions"><button id="play" type="button">▶ Phát bài giảng</button><a id="direct">Mở MP4 riêng</a><label>Tốc độ <select id="speed"><option value="0.75">0,75×</option><option value="1" selected>1×</option><option value="1.25">1,25×</option><option value="1.5">1,5×</option><option value="2">2×</option></select></label></div>
+        <p class="error" id="status" role="status"></p>
+        <a class="to-board" id="board" href="../index.html">Mở bảng học của câu đang xem</a>
+      </section>
+      <aside><h2>Mốc theo câu ôn tập</h2><ol id="markers"></ol></aside>
+    </div>
+  </main>
+</body>
+</html>

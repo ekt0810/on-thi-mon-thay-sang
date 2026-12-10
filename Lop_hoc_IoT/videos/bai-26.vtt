@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.840
+Nút đã báo 25 °C và ngưỡng thay đổi là 0,5 °C. Mẫu 25,2 °C chưa cần gửi.
+
+00:00:05.840 --> 00:00:12.000
+Mẫu 25,6 °C vượt ngưỡng, nên nút gửi bản tin qua ESP-NOW. Bên nhận phải đang nghe đúng kênh.
+
+00:00:12.000 --> 00:00:18.760
+Nếu chưa có xác nhận của ứng dụng, giữ mốc ở 25 °C. Mẫu tiếp theo 25,7 °C vẫn đủ điều kiện gửi.
+
+00:00:18.760 --> 00:00:23.520
+Đánh số bản tin để bên nhận bỏ bản trùng trong trường hợp bản đầu đã đến nhưng xác nhận bị mất.
+
+00:00:23.520 --> 00:00:29.080
+Gửi theo thay đổi giảm số gói thừa. Bản tin nhịp tim báo nút vẫn hoạt động khi giá trị ổn định lâu.
+
+00:00:29.080 --> 00:00:35.720
+Giữa hai lần đo, nút ngủ sâu để giảm thời gian nghe chờ. Khoảng ngủ phải đủ ngắn để không bỏ lỡ sự kiện quan trọng.

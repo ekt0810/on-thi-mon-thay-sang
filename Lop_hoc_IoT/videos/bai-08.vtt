@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.280
+Thử 10.000 bit mà chưa gặp lỗi nào. Bạn có thể khẳng định liên kết gần như hoàn hảo chưa?
+
+00:00:05.280 --> 00:00:09.800
+Trong các phép thử độc lập, vẫn có thể quan sát 0 lỗi dù xác suất lỗi thật lớn hơn 0.
+
+00:00:09.800 --> 00:00:15.120
+Khi thấy 0 lỗi, cận trên một phía ở mức tin cậy 95% xấp xỉ 3/N, với N là số lần thử.
+
+00:00:15.120 --> 00:00:21.600
+Với 10.000 bit, cận khoảng 3/10.000. Muốn cận xuống 1/100.000, cần khoảng 300.000 phép thử độc lập.
+
+00:00:21.600 --> 00:00:25.440
+Trên kênh fading, rất nhiều bit có thể dùng chung một hệ số kênh thuận lợi.
+
+00:00:25.440 --> 00:00:31.600
+Hãy đếm cả số khối kênh độc lập và báo khoảng tin cậy. Số bit lớn tự nó chưa bảo đảm mô phỏng đáng tin.

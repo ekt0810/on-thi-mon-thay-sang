@@ -1,0 +1,382 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.920
+Một khuôn viên muốn lắp đồng hồ nước, camera lối vào và cảm biến rung.
+
+00:00:03.920 --> 00:00:13.160
+Nếu mua cùng một loại radio cho cả ba vì nhà sản xuất ghi tầm xa, ta đã bỏ qua câu hỏi quan trọng nhất: bản tin có bao nhiêu dữ liệu và phải tới khi nào?
+
+00:00:13.160 --> 00:00:17.800
+Đồng hồ gửi 24 byte mỗi 10 phút, tức 192 bit trong 600 giây.
+
+00:00:17.800 --> 00:00:21.440
+Tải trung bình chỉ 0,32 bit mỗi giây trước tiêu đề và phát lại.
+
+00:00:21.440 --> 00:00:25.000
+Nếu cần phủ xa và chạy pin, LoRaWAN là một ứng viên.
+
+00:00:25.000 --> 00:00:30.880
+LoRa mô tả điều chế bằng chirp; LoRaWAN bổ sung truy nhập, bảo mật, gateway và máy chủ mạng.
+
+00:00:30.880 --> 00:00:34.520
+Camera gửi hình liên tục, cần tốc độ cao và thường có nguồn điện.
+
+00:00:34.520 --> 00:00:37.880
+Wi-Fi hợp lý nếu đã có điểm truy cập gần và đủ băng thông.
+
+00:00:37.880 --> 00:00:44.280
+Khi cần di động hoặc phủ rộng hơn hạ tầng tại chỗ, có thể xét mạng di động băng rộng cùng chi phí dịch vụ và nguồn nuôi.
+
+00:00:44.280 --> 00:00:45.920
+Hãy hỏi thêm về chiều xuống.
+
+00:00:45.920 --> 00:00:50.000
+Một đồng hồ chỉ thức khi gửi có thể đáp ứng báo số nhưng khó nhận lệnh tức thì.
+
+00:00:50.000 --> 00:00:54.960
+So công nghệ theo vùng phủ thật, thông lượng, lịch hoạt động và nguồn năng lượng của chính ứng dụng.
+
+00:00:54.960 --> 00:00:58.640
+Hai nút đều gửi một phép đo, nhưng nút ở rìa vùng phủ hay thất bại.
+
+00:00:58.640 --> 00:01:02.760
+Em được phép đổi hệ số trải phổ của LoRa, gọi là SF.
+
+00:01:02.760 --> 00:01:07.600
+Với cùng băng thông, thời gian một ký hiệu tỷ lệ với hai lũy thừa SF.
+
+00:01:07.600 --> 00:01:13.360
+Ở 125 kHz, ký hiệu SF7 dài khoảng 1,024 ms.
+
+00:01:13.360 --> 00:01:16.200
+Đến SF9, nó dài gấp bốn.
+
+00:01:16.200 --> 00:01:21.200
+Ở SF12, một ký hiệu dài 32,768 ms.
+
+00:01:21.200 --> 00:01:26.920
+Đó là thời lượng một ký hiệu; thời lượng cả gói còn phụ thuộc tải tin, phần mở đầu và mã sửa lỗi.
+
+00:01:26.920 --> 00:01:32.920
+SF cao thường cho phép giải mã ở SNR thấp hơn và tăng dự trữ đường truyền.
+
+00:01:32.920 --> 00:01:38.520
+Đổi lại là tốc độ thấp, chiếm kênh lâu và thường tốn năng lượng hơn trên một lượt phát khi công suất giữ nguyên.
+
+00:01:38.520 --> 00:01:43.560
+Khi chọn ngoài hiện trường, hãy phân biệt chi phí cho một lượt phát với chi phí cho một gói tới đích.
+
+00:01:43.560 --> 00:01:47.680
+Nếu cấu hình nhanh phải phát đi phát lại, thứ tự tiết kiệm năng lượng có thể đảo.
+
+00:01:47.680 --> 00:01:52.120
+Ghi cả số lần gửi, tỷ lệ giao, thời gian phát và thời gian chờ xác nhận.
+
+00:01:52.120 --> 00:01:55.720
+Trên sơ đồ là các nút cần thu và vài điểm có thể đặt gateway.
+
+00:01:55.720 --> 00:01:59.240
+K-means có thể gom các nút thành cụm rồi tìm tâm gần chúng theo khoảng cách.
+
+00:01:59.240 --> 00:02:03.480
+Một tâm nằm giữa hồ hoặc trong tòa nhà không cho lắp thì chưa phải phương án triển khai.
+
+00:02:03.480 --> 00:02:07.160
+Ta ánh xạ gợi ý đó sang các điểm có điện, đường trục và quyền lắp.
+
+00:02:07.160 --> 00:02:10.800
+Trong một cách dùng PSO, mỗi hạt là cả bộ vị trí gateway.
+
+00:02:10.800 --> 00:02:17.680
+Hạt điều chỉnh theo phương án tốt nhất đã tìm của chính nó và của bầy, còn hàm mục tiêu phản ánh độ phủ, chi phí và ràng buộc.
+
+00:02:17.680 --> 00:02:21.680
+Một phương án thu tỷ lệ gói trung bình cao vẫn có thể bỏ sót nút ưu tiên.
+
+00:02:21.680 --> 00:02:25.680
+Hãy kiểm tra theo từng vùng, đo ở giờ tải cao và dùng gói duy nhất.
+
+00:02:25.680 --> 00:02:29.720
+Một gói tới hai gateway chỉ đóng góp một lần vào số gói ứng dụng nhận được.
+
+00:02:29.720 --> 00:02:34.680
+Khi trả lời câu hỏi về nhóm trên lớp, em có thể giải thích vai trò thuật toán theo nguyên lý này.
+
+00:02:34.680 --> 00:02:38.960
+Còn hàm mục tiêu, số gateway và mức cải thiện thật cần lấy từ báo cáo nhóm.
+
+00:02:38.960 --> 00:02:41.480
+Bản đồ ở đây là ví dụ học phương pháp.
+
+00:02:41.480 --> 00:02:46.480
+Một kỹ sư đề nghị giảm dòng phát vì 100 mA là con số lớn nhất trên bảng.
+
+00:02:46.480 --> 00:02:51.800
+Trước khi chọn phần cần tối ưu, ta phải nhân dòng của từng trạng thái với thời gian giữ trạng thái đó.
+
+00:02:51.800 --> 00:02:56.800
+Trong một phút, phát 0,2 giây ở 100 mA dùng 20 miliampe giây.
+
+00:02:56.800 --> 00:03:00.920
+Nghe chờ bốn giây ở 20 mA dùng 80 miliampe giây.
+
+00:03:00.920 --> 00:03:07.200
+Còn 55,8 giây ngủ ở 0,05 mA dùng khoảng 2,79 miliampe giây.
+
+00:03:07.200 --> 00:03:13.560
+Nếu được chọn giữa giảm một nửa thời gian phát hoặc thay một giây nghe chờ bằng ngủ, cách nào tiết kiệm điện lượng hơn trong ví dụ?
+
+00:03:13.560 --> 00:03:20.560
+Tự giải trước khi nghe lời giải.
+
+00:03:20.560 --> 00:03:23.720
+Giảm một nửa phần phát tiết kiệm gần 10 miliampe giây.
+
+00:03:23.720 --> 00:03:27.920
+Thay một giây nghe bằng ngủ tiết kiệm khoảng 19,95 miliampe giây.
+
+00:03:27.920 --> 00:03:31.360
+Ở chu kỳ này, rút ngắn nghe chờ tạo hiệu quả lớn hơn.
+
+00:03:31.360 --> 00:03:34.720
+Dòng trung bình cả chu kỳ khoảng 1,71 mA.
+
+00:03:34.720 --> 00:03:40.120
+Khi đo bo mạch thật, thêm cả thời gian thức dậy, đồng bộ, thu, cảm biến và tổn hao nguồn.
+
+00:03:40.120 --> 00:03:45.040
+Nếu ngày mai tải tin gửi dày hơn, hãy đo lại vì phần phát có thể trở thành phần chính.
+
+00:03:45.040 --> 00:03:49.200
+Đặt mốc nhiệt độ đã xác nhận là 20 độ và ngưỡng thay đổi bằng 0,4 độ.
+
+00:03:49.200 --> 00:03:51.440
+Mẫu mới 20,2 chưa cần gửi.
+
+00:03:51.440 --> 00:03:54.520
+Mẫu 20,5 vượt ngưỡng, nên nút gửi bản tin.
+
+00:03:54.520 --> 00:03:58.320
+Send-on-Delta giảm các lần truyền ít thông tin khi môi trường ổn định.
+
+00:03:58.320 --> 00:04:02.560
+Nếu ứng dụng yêu cầu xác nhận mà nút chưa nhận được, nó vẫn giữ mốc 20 độ.
+
+00:04:02.560 --> 00:04:07.200
+Mẫu kế tiếp 20,6 vẫn lệch đủ lớn để thử lại theo chính sách của hệ thống.
+
+00:04:07.200 --> 00:04:12.160
+Dùng số thứ tự giúp máy chủ bỏ bản trùng nếu lần đầu đã tới mà xác nhận đi ngược bị mất.
+
+00:04:12.160 --> 00:04:17.520
+Trong thời gian nhiệt độ đứng yên, heartbeat gửi thưa để máy chủ phân biệt nút sống với nút mất liên lạc.
+
+00:04:17.520 --> 00:04:22.680
+Hai cơ chế có hai lý do phát khác nhau: biến đổi số đo và xác nhận tình trạng hoạt động.
+
+00:04:22.680 --> 00:04:29.000
+ESP-NOW cho thiết bị phù hợp trao đổi trực tiếp mà không cần thực hiện quy trình kết nối Wi-Fi thông thường cho từng bản tin.
+
+00:04:29.000 --> 00:04:31.040
+Hai phía phải nghe đúng kênh vào đúng lúc.
+
+00:04:31.040 --> 00:04:36.240
+Deep Sleep tiết kiệm dòng chờ giữa các lần thức, nhưng khoảng ngủ quá dài có thể bỏ lỡ sự kiện ngắn.
+
+00:04:36.240 --> 00:04:41.440
+Khi viết về giải pháp của nhóm, hãy nối từng kỹ thuật với một nguồn lãng phí hoặc một mục tiêu tin cậy.
+
+00:04:41.440 --> 00:04:44.440
+Các con số ngưỡng trên hình chỉ phục vụ tình huống minh họa.
+
+00:04:44.440 --> 00:04:46.880
+Giả sử đồng hồ chỉ nghe mỗi 12 phút.
+
+00:04:46.880 --> 00:04:50.080
+Một phút sau khi nó ngủ, máy chủ nhận lệnh đổi cấu hình.
+
+00:04:50.080 --> 00:04:52.160
+Rất có thể lệnh phải đợi thêm 11 phút.
+
+00:04:52.160 --> 00:04:56.800
+Nếu thời điểm lệnh đến phân bố đều, chờ trung bình sáu phút nhưng xấu nhất gần 12 phút.
+
+00:04:56.800 --> 00:05:00.480
+Trong LoRaWAN Class A, hai cửa sổ nhận mở sau một lần truyền lên.
+
+00:05:00.480 --> 00:05:03.080
+BLE có thể theo các sự kiện kết nối đã định.
+
+00:05:03.080 --> 00:05:07.800
+Wi-Fi có cơ chế nghe beacon hoặc lịch thức thỏa thuận khi thiết bị và hạ tầng hỗ trợ.
+
+00:05:07.800 --> 00:05:12.880
+NB-IoT và LTE-M có các cơ chế như PSM và eDRX.
+
+00:05:12.880 --> 00:05:21.040
+Ở chế độ ngủ sâu PSM, mạng khó gọi nút cho tới khi nó thức; giãn chu kỳ tìm gọi bằng eDRX đổi độ trễ lấy thời gian ngủ.
+
+00:05:21.040 --> 00:05:29.320
+Nếu bài yêu cầu nhận lệnh trong năm phút thì chờ trung bình sáu phút đã là dấu hiệu không phù hợp; để bảo đảm phải xem cả trường hợp xấu nhất và phần trễ còn lại.
+
+00:05:29.320 --> 00:05:34.800
+Đồng hồ đọc thưa có thể chấp nhận, còn người đang chờ cuộc gọi hoặc điều khiển tương tác sẽ nhận thấy độ trễ ngay.
+
+00:05:34.800 --> 00:05:36.920
+Theo dấu một mẫu nhiệt độ từ trạm sạc.
+
+00:05:36.920 --> 00:05:41.320
+Cảm biến đo tại chỗ, bộ điều khiển kiểm tra giá trị và ghi thời điểm lấy mẫu.
+
+00:05:41.320 --> 00:05:46.280
+Một nhánh xử lý tại trạm, nhánh truyền thông gửi trạng thái về máy chủ để lưu và hiển thị.
+
+00:05:46.280 --> 00:05:50.520
+Ở chế độ hạ tầng, nút là trạm khách nối qua điểm truy cập vào mạng nội bộ.
+
+00:05:50.520 --> 00:05:53.200
+Máy chủ có thể ở ngay mạng đó hoặc ở xa.
+
+00:05:53.200 --> 00:05:59.160
+Dấu thời gian đi cùng số đo giúp màn hình phân biệt số mới với bản tin được gửi bù sau khi mạng hoạt động lại.
+
+00:05:59.160 --> 00:06:04.640
+WPA2 hoặc WPA3 được cấu hình phù hợp giúp xác thực và mã hóa chặng Wi-Fi.
+
+00:06:04.640 --> 00:06:10.560
+Dịch vụ trên máy chủ còn cần xác thực thiết bị, phân quyền cho thao tác và bảo vệ dữ liệu trên đường tới ứng dụng.
+
+00:06:10.560 --> 00:06:15.160
+Giả sử màn hình còn hiện một nhiệt độ bình thường nhưng lần lấy mẫu đã cách đây 12 phút.
+
+00:06:15.160 --> 00:06:17.440
+Kết luận đúng là trạng thái hiện giờ chưa rõ.
+
+00:06:17.440 --> 00:06:23.000
+Báo mất liên lạc và bảo vệ điện tại chỗ có nhiệm vụ khác nhau, cả hai đều cần hoạt động đúng thiết kế.
+
+00:06:23.000 --> 00:06:25.800
+Xem một chỉ số thử nghiệm, ban đầu cảnh báo tắt.
+
+00:06:25.800 --> 00:06:30.920
+Nó đi qua 76, 82, 79, 74 rồi 68.
+
+00:06:30.920 --> 00:06:35.680
+Nếu chỉ dùng một ngưỡng, một tín hiệu rung quanh ngưỡng có thể khiến hệ thống bật và tắt liên tục.
+
+00:06:35.680 --> 00:06:39.400
+Ở đây ta bật khi đạt 80 và chỉ xóa khi xuống tới 70.
+
+00:06:39.400 --> 00:06:41.320
+Mẫu 82 tạo sự kiện bật.
+
+00:06:41.320 --> 00:06:43.640
+Mẫu 79 rồi 74 vẫn giữ bật.
+
+00:06:43.640 --> 00:06:46.000
+Đến 68 mới tạo sự kiện xóa.
+
+00:06:46.000 --> 00:06:52.080
+Khi nêu đáp án, hãy ghi cả trạng thái ban đầu vì cùng một giá trị ở giữa có thể cho hai kết quả khác nhau.
+
+00:06:52.080 --> 00:06:54.360
+Gửi khi trạng thái đổi làm giảm bản tin lặp.
+
+00:06:54.360 --> 00:06:59.720
+Bộ điều khiển vẫn phải lấy mẫu đủ nhanh để phát hiện sự kiện, đồng thời phát hiện tín hiệu cảm biến bất hợp lệ.
+
+00:06:59.720 --> 00:07:02.320
+Không có bản tin mới cũng có thể do mất mạng.
+
+00:07:02.320 --> 00:07:08.640
+Ở trạm thật, sự cố Wi-Fi, điểm truy cập mất điện hoặc máy chủ trễ không được làm vô hiệu chức năng bảo vệ tại trạm.
+
+00:07:08.640 --> 00:07:14.600
+Bảo vệ điện và nhiệt, cơ cấu ngắt, phát hiện lỗi và kiểm định thuộc thiết kế chuyên dụng theo thiết bị và điều kiện áp dụng.
+
+00:07:14.600 --> 00:07:18.120
+Ví dụ hai ngưỡng ở đây dùng để hiểu cách ghi nhớ trạng thái.
+
+00:07:18.120 --> 00:07:21.440
+Một cảm biến rung chạy mô hình phân loại ngay trên vi điều khiển.
+
+00:07:21.440 --> 00:07:25.600
+Máy mạnh dùng để huấn luyện, còn nút làm suy luận và chỉ gửi một kết quả tóm tắt.
+
+00:07:25.600 --> 00:07:30.520
+Khi Wi-Fi mất, thiết bị vẫn có thể đưa cảnh báo cục bộ nếu đã được thiết kế cho việc đó.
+
+00:07:30.520 --> 00:07:36.560
+Cửa sổ lấy mẫu dài 800 ms, tiền xử lý 60 ms, suy luận 40 ms.
+
+00:07:36.560 --> 00:07:41.200
+Khi ba khâu nối tiếp và bắt đầu lấy mẫu ngay, cảnh báo sớm nhất sau bao lâu?
+
+00:07:41.200 --> 00:07:48.200
+Tự giải trước khi nghe lời giải.
+
+00:07:48.200 --> 00:07:49.840
+Tổng bằng 900 ms.
+
+00:07:49.840 --> 00:07:54.800
+Nếu chỉ nêu 40 ms, ta bỏ quên phần lớn thời gian người dùng thực sự phải chờ.
+
+00:07:54.800 --> 00:08:00.520
+Nếu nút ngủ khi rung xuất hiện, phải cộng thời gian chờ thức, hoặc xem liệu sự kiện đã trôi qua hay chưa.
+
+00:08:00.520 --> 00:08:04.440
+TinyML hữu ích cho cảm biến rung, từ đánh thức hay phân loại động tác.
+
+00:08:04.440 --> 00:08:10.120
+Nó giảm dữ liệu phải truyền, giữ dữ liệu thô nhạy cảm tại chỗ và có thể rút ngắn đường đi tới cảnh báo.
+
+00:08:10.120 --> 00:08:14.560
+Đổi lại, cảm biến, bộ xử lý và bộ đệm vẫn dùng điện và bộ nhớ.
+
+00:08:14.560 --> 00:08:19.640
+Muốn chứng minh lợi ích về pin, đo cả chu kỳ đo, tiền xử lý, suy luận và truyền.
+
+00:08:19.640 --> 00:08:24.640
+Muốn chứng minh chất lượng, đếm số sự kiện bị bỏ sót và số báo giả trên dữ liệu độc lập.
+
+00:08:24.640 --> 00:08:27.160
+Mô hình cuối có 120.000 trọng số.
+
+00:08:27.160 --> 00:08:33.680
+Mỗi trọng số float32 dùng bốn byte, nên riêng phần trọng số là 480 kilobyte theo hệ thập phân.
+
+00:08:33.680 --> 00:08:36.880
+Chuyển sang int8 còn 120 kilobyte.
+
+00:08:36.880 --> 00:08:39.080
+Đây là ví dụ của lượng tử hóa.
+
+00:08:39.080 --> 00:08:45.360
+Nhưng lúc thực thi, các tensor trung gian và bộ đệm cần 88 kilobyte RAM trong khi phần có sẵn là 80.
+
+00:08:45.360 --> 00:08:48.000
+Vừa kích thước tệp lưu chỉ giải quyết một phần ràng buộc.
+
+00:08:48.000 --> 00:08:51.760
+Ta còn thiếu ít nhất tám kilobyte bộ nhớ chạy theo số liệu này.
+
+00:08:51.760 --> 00:08:54.600
+Cắt tỉa có thể bỏ trọng số hoặc bỏ cả kênh ít quan trọng.
+
+00:08:54.600 --> 00:08:59.080
+Muốn phép tính nhanh hơn thật, phần cứng và nhân tính toán phải tận dụng được cấu trúc sau khi cắt.
+
+00:08:59.080 --> 00:09:02.920
+Chưng cất dùng mô hình lớn hướng dẫn một mô hình nhỏ hơn trong lúc huấn luyện.
+
+00:09:02.920 --> 00:09:10.720
+Khi triển khai có thể dùng LiteRT for Microcontrollers để chạy suy luận, cùng các nhân CMSIS-NN tối ưu cho Arm Cortex-M khi phù hợp.
+
+00:09:10.720 --> 00:09:14.240
+Hãy phân biệt công cụ chạy mô hình với kỹ thuật làm nó nhỏ đi.
+
+00:09:14.240 --> 00:09:23.080
+Trả lời câu cuối bằng một quyết định có số đo: sau khi nén, so flash, RAM cực đại, thời gian đầu cuối, điện năng và độ chính xác trên bo mạch mục tiêu.
+
+00:09:23.080 --> 00:09:29.040
+Đó cũng là điểm gặp nhau của cả khóa học: một quyết định kỹ thuật chỉ hữu ích khi đáp ứng đúng yêu cầu của ứng dụng.

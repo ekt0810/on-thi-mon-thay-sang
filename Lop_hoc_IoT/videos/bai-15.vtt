@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.840
+Hai chặng độc lập đều thành công với xác suất 90%. Để gói tới đích qua relay, cả hai chặng phải thành công.
+
+00:00:06.840 --> 00:00:11.120
+Nhân hai xác suất, được 81% thành công và 19% thất bại.
+
+00:00:11.120 --> 00:00:16.840
+Đích còn nhận thêm một bản trực tiếp. Đường trực tiếp hỏng 10% và độc lập với tuyến qua relay.
+
+00:00:16.840 --> 00:00:22.200
+Chỉ khi cả hai bản đều hỏng ta mới mất gói. Xác suất đó là 1,9%.
+
+00:00:22.200 --> 00:00:28.520
+Hãy nhìn hình học của bài toán. Hai chặng nối tiếp tạo một hành trình. Thêm một đường riêng mới tạo thêm cơ hội nhận.
+
+00:00:28.520 --> 00:00:33.760
+Lợi ích phân tập còn phụ thuộc các đường có đủ độc lập và máy thu có khai thác được bản thứ hai hay không.

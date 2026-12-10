@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.360
+Trên kênh Rayleigh một nhánh, khi tăng Eᵦ/N₀ từ 10 dB lên 20 dB, tỷ lệ lỗi giảm khoảng 9 lần.
+
+00:00:07.360 --> 00:00:13.520
+Trục tung logarit giúp ta nhìn được cả những xác suất rất nhỏ. Hãy so hai đường tại cùng một mức trên trục ngang.
+
+00:00:13.520 --> 00:00:18.840
+Ngay cả khi SNR trung bình đạt 20 dB, kênh đôi lúc vẫn sụt sâu.
+
+00:00:18.840 --> 00:00:25.440
+Nếu độ lợi công suất tức thời giảm 100 lần, SNR tức thời chỉ còn 0 dB. Những lần đó tạo phần lớn lỗi.
+
+00:00:25.440 --> 00:00:30.840
+Ở vùng SNR cao, tăng công suất 10 lần giúp hệ bậc 1 giảm lỗi khoảng 10 lần.
+
+00:00:30.840 --> 00:00:36.840
+Với phân tập bậc 2, mức giảm tiệm cận là 100 lần. Độ dốc cho biết lợi ích khi ta tăng công suất.

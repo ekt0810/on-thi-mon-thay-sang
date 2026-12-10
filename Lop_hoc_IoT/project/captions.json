@@ -1,0 +1,250 @@
+[
+  [
+    "Từ công suất bức xạ 16 dBm, trừ 122 dB suy hao đường truyền.",
+    "Ăng-ten thu thêm 2 dB, cáp mất 1 dB. Công suất đến máy thu là −105 dBm.",
+    "Độ nhạy là −118 dBm. Hiệu giữa mức thu và độ nhạy bằng 13 dB.",
+    "Đóng cửa kim loại làm mất thêm 6 dB. Dự trữ chỉ còn 7 dB, thấp hơn mục tiêu 10 dB.",
+    "Vậy mà nút vẫn có thể nhận được gói. Thu được một lần chưa chứng minh đạt yêu cầu thiết kế.",
+    "Muốn nghiệm thu, hãy đo tỷ lệ nhận gói ở vị trí bất lợi và kiểm tra cả chiều xác nhận."
+  ],
+  [
+    "Hai nguồn độc lập có cùng công suất −90 dBm. Có được cộng hai con số âm này không?",
+    "Hãy cộng công suất theo thang tuyến tính. Tổng tăng gấp đôi, tương đương tăng khoảng 3 dB, lên −87 dBm.",
+    "Nếu một nguồn là tín hiệu và nguồn kia là nhiễu, chỉ số công suất tổng vẫn tăng.",
+    "Tín hiệu mong muốn giữ nguyên. Vì hai công suất bằng nhau, tỷ số tín hiệu trên nhiễu bằng 0 dB.",
+    "dBm cho biết một mức công suất tuyệt đối, với mốc 1 mW. dB cho biết một tỷ số.",
+    "dBi chỉ độ lợi ăng-ten theo một hướng so với nguồn đẳng hướng. Hãy nhìn đơn vị trước khi tính."
+  ],
+  [
+    "Hai bộ thu có cùng hệ số tạp âm. Bộ thứ nhất dùng 125 kHz, bộ kia dùng 20 MHz.",
+    "Kênh rộng hơn 160 lần nên thu nhiều tạp âm hơn khoảng 22 dB.",
+    "Trong ví dụ, ngưỡng SNR của hai bộ thu còn chênh 20 dB.",
+    "Gộp hai ảnh hưởng, độ nhạy ước tính là −127 dBm và −85 dBm. Chênh lệch khoảng 42 dB.",
+    "LoRa thường dùng kênh hẹp và ký hiệu trải phổ dài để tách tín hiệu yếu. Vì vậy nó chịu được suy hao lớn hơn.",
+    "Cái giá là tốc độ thấp hơn. Hãy so độ nhạy theo đúng cấu hình và tỷ lệ lỗi yêu cầu."
+  ],
+  [
+    "Tại 100 m, suy hao trung vị là 80 dB. Tại 1 km, nó tăng lên 110 dB.",
+    "Khoảng cách tăng 10 lần trong khi suy hao tăng 30 dB. Trong mô hình theo khoảng cách, hệ số n = 3.",
+    "Một nút ở cùng khoảng cách lại chịu suy hao 118 dB, cao hơn trung vị 8 dB.",
+    "Che khuất bởi nhà hoặc tường có thể giải thích độ lệch này. Muốn kiểm tra, hãy đo thêm ở nhiều vị trí tương tự.",
+    "Đường truyền thoáng và ở vùng xa gợi ý mô hình không gian tự do. Có phản xạ mặt đất mạnh, hãy xét hai tia.",
+    "Khi đã có nhiều số đo trong phố, dùng chúng để khớp mô hình suy hao theo khoảng cách."
+  ],
+  [
+    "Tuyến 1 km ở 868 MHz có đường nhìn thẳng. Vì sao xe tải đỗ ở giữa vẫn có thể làm mất gói?",
+    "Ở trung điểm, bán kính vùng Fresnel thứ nhất khoảng 9,3 m. Vật cản ở gần đường nhìn cũng ảnh hưởng truyền sóng.",
+    "Đánh số từng gói và ghi thời điểm. So hai lượt đo khi có xe và khi vắng xe, giữ nguyên công suất, cấu hình và độ dài gói.",
+    "Mức thu của những gói nhận được có thể trông rất tốt. Nhưng những gói đã mất không có mặt trong tập số đo ấy.",
+    "Thử nâng hoặc dời ăng-ten rồi đo lại, kể cả chiều trả lời nếu có xác nhận.",
+    "Khi mang bài toán ra hiện trường, hãy kiểm tra băng tần, công suất được phép và tỷ lệ nhận gói tại nơi sử dụng."
+  ],
+  [
+    "Giả sử hai tia có cùng biên độ bằng 1. Khi cùng pha, hai biên độ cộng thành 2.",
+    "Công suất tỷ lệ với bình phương biên độ, nên bằng 4 lần công suất của riêng một tia.",
+    "Khi chênh lệch đường đi thay đổi nửa bước sóng, pha tương đối đổi 180°. Hai tia bằng nhau có thể triệt tiêu.",
+    "Ở 2,4 GHz, nửa bước sóng chỉ khoảng 6,25 cm.",
+    "Ví dụ hai tia giải thích vì sao mức thu dao động khi di chuyển. Để mô hình hóa biên độ theo Rayleigh, ta cần thêm điều kiện.",
+    "Phải có nhiều thành phần nhỏ, pha phân tán và không có tia nào trội. Khi có một tia ổn định trội, thường dùng mô hình Rice."
+  ],
+  [
+    "Hai phòng có cùng công suất trung bình chuẩn hóa bằng 1. Phòng A có phương sai bằng 1, phòng B chỉ bằng 1/4.",
+    "Trong mô hình Nakagami, lấy bình phương của công suất trung bình chia cho phương sai công suất. Ta được m = 1 và m = 4.",
+    "Vậy phòng B ít dao động quanh giá trị trung bình hơn. Số m không cho biết máy phát mạnh bao nhiêu.",
+    "Khi m = 1, biên độ theo Rayleigh. Khi m tăng rất lớn và giữ nguyên trung bình, biên độ tiến tới hằng số.",
+    "Muốn ước lượng từ số đo, hãy chọn khu vực có mức thu trung bình tương đối ổn định.",
+    "Trộn nhóm sát máy phát với nhóm rất xa có thể khiến suy hao khoảng cách bị nhầm với fading."
+  ],
+  [
+    "Thử 10.000 bit mà chưa gặp lỗi nào. Bạn có thể khẳng định liên kết gần như hoàn hảo chưa?",
+    "Trong các phép thử độc lập, vẫn có thể quan sát 0 lỗi dù xác suất lỗi thật lớn hơn 0.",
+    "Khi thấy 0 lỗi, cận trên một phía ở mức tin cậy 95% xấp xỉ 3/N, với N là số lần thử.",
+    "Với 10.000 bit, cận khoảng 3/10.000. Muốn cận xuống 1/100.000, cần khoảng 300.000 phép thử độc lập.",
+    "Trên kênh fading, rất nhiều bit có thể dùng chung một hệ số kênh thuận lợi.",
+    "Hãy đếm cả số khối kênh độc lập và báo khoảng tin cậy. Số bit lớn tự nó chưa bảo đảm mô phỏng đáng tin."
+  ],
+  [
+    "Gửi bit 1 bằng ký hiệu +1. Khi kênh tốt và mẫu tạp âm là −0,2, máy thu thấy +0,8.",
+    "Quyết định theo dấu dương cho ra đúng bit 1.",
+    "Giữ nguyên mẫu nhiễu nhưng để kênh làm tín hiệu còn 0,1. Kết quả bằng −0,1, nên bộ thu quyết định sai.",
+    "Chia cho hệ số kênh cũng khuếch đại cả tạp âm. Bù kênh không thể đảo ngược mọi lỗi.",
+    "4 bit sai trong 200 bit cho BER = 2%. Nếu cả 4 lỗi nằm trong 1 gói và chỉ có 2 gói, PER = 50%.",
+    "Vì vậy, trước khi tính xác suất lỗi, hãy xác định đơn vị đếm là bit hay gói."
+  ],
+  [
+    "Trên kênh Rayleigh một nhánh, khi tăng Eᵦ/N₀ từ 10 dB lên 20 dB, tỷ lệ lỗi giảm khoảng 9 lần.",
+    "Trục tung logarit giúp ta nhìn được cả những xác suất rất nhỏ. Hãy so hai đường tại cùng một mức trên trục ngang.",
+    "Ngay cả khi SNR trung bình đạt 20 dB, kênh đôi lúc vẫn sụt sâu.",
+    "Nếu độ lợi công suất tức thời giảm 100 lần, SNR tức thời chỉ còn 0 dB. Những lần đó tạo phần lớn lỗi.",
+    "Ở vùng SNR cao, tăng công suất 10 lần giúp hệ bậc 1 giảm lỗi khoảng 10 lần.",
+    "Với phân tập bậc 2, mức giảm tiệm cận là 100 lần. Độ dốc cho biết lợi ích khi ta tăng công suất."
+  ],
+  [
+    "Một kênh gần như giữ nguyên trong 30 ms. Lặp gói sau 2 ms rất dễ gặp lại chính lần sụt tín hiệu ban đầu.",
+    "Lặp sau 100 ms có cơ hội tạo một quan sát khác biệt hơn.",
+    "Nhưng nếu ứng dụng phải phản hồi trong 20 ms, chờ 100 ms sẽ trễ.",
+    "Giả sử băng thông tương quan là 200 kHz. Hai kênh cách 1 MHz là phương án phân tập tần số đáng thử.",
+    "Để kiểm chứng, hãy đồng bộ nhật ký của hai nhánh và đếm số lần chúng cùng mất gói.",
+    "Nếu cả hai cùng bị một vật cản che, thêm nhánh vẫn có thể đem lại rất ít phân tập."
+  ],
+  [
+    "Hai nhánh có SNR tuyến tính bằng 9 và 1. Bộ chọn nhánh lấy nhánh mạnh hơn, nên đầu ra bằng 9.",
+    "Đừng cộng trực tiếp các con số nếu đề đang cho theo dB.",
+    "Với kết hợp đồng độ lợi, bù pha rồi cộng hai biên độ là 3 và 1. Bình phương tổng được 16.",
+    "Hai tạp âm độc lập có cùng phương sai cộng thành 2 đơn vị. Chia 16 cho 2 được 8, lần này kém cả chọn nhánh.",
+    "Kết hợp tỷ số cực đại giảm trọng số của nhánh yếu. SNR đầu ra bằng tổng hai nhánh, tức 10.",
+    "Chỉ riêng một ví dụ đã cho thấy vì sao cần xét cả tạp âm khi quyết định trọng số."
+  ],
+  [
+    "Nhánh A ở dưới ngưỡng trong 10% thời gian, nhánh B trong 20%.",
+    "Bộ chọn nhánh chỉ mất liên lạc khi cả hai cùng dưới ngưỡng. Nhật ký ghi nhận phần giao là 8%.",
+    "Nếu độc lập, ta sẽ nhân 10% với 20% và chỉ được 2%.",
+    "Kết quả đo là 8%. Nhân hai xác suất biên trong trường hợp này làm ta đánh giá quá lạc quan.",
+    "Muốn giảm xác suất mất liên lạc, thử thay vị trí hoặc phân cực để hai nhánh ít cùng sụt hơn.",
+    "Để ước lượng bậc phân tập, cần quan sát độ dốc trên nhiều mức công suất trung bình, đặc biệt ở miền cao."
+  ],
+  [
+    "Relay giải mã và chuyển tiếp kiểm tra gói ở chặng đầu. Khi giải mã đúng, nó tạo bản tin mới cho chặng sau.",
+    "Nếu kiểm tra lỗi thất bại, giao thức có thể bỏ gói hoặc yêu cầu gửi lại.",
+    "Relay khuếch đại và chuyển tiếp làm việc trên dạng sóng. Nó khuếch đại cả tín hiệu lẫn tạp âm nhận được.",
+    "Dù chặng sau rất tốt, relay cũng không tự tạo lại thông tin đã mất ở chặng đầu.",
+    "Khi chọn giải mã và chuyển tiếp, hãy kiểm tra cách xử lý gói lỗi và độ trễ của nút.",
+    "Khi chọn khuếch đại, hãy tính chất lượng đầu cuối với cả tạp âm của relay lẫn tạp âm tại đích."
+  ],
+  [
+    "Hai chặng độc lập đều thành công với xác suất 90%. Để gói tới đích qua relay, cả hai chặng phải thành công.",
+    "Nhân hai xác suất, được 81% thành công và 19% thất bại.",
+    "Đích còn nhận thêm một bản trực tiếp. Đường trực tiếp hỏng 10% và độc lập với tuyến qua relay.",
+    "Chỉ khi cả hai bản đều hỏng ta mới mất gói. Xác suất đó là 1,9%.",
+    "Hãy nhìn hình học của bài toán. Hai chặng nối tiếp tạo một hành trình. Thêm một đường riêng mới tạo thêm cơ hội nhận.",
+    "Lợi ích phân tập còn phụ thuộc các đường có đủ độc lập và máy thu có khai thác được bản thứ hai hay không."
+  ],
+  [
+    "Một cảm biến tầng hầm chỉ giao thành công 70% gói trực tiếp. Router ở cầu thang tạo hai chặng đạt 97% và 99%.",
+    "Nếu độc lập, cả tuyến đạt khoảng 96%, vượt mục tiêu 95%.",
+    "Mỗi chặng mất 25 ms và router cần thêm 10 ms xử lý. Tổng là 60 ms.",
+    "So với hạn 100 ms, còn 40 ms cho dao động và chờ đợi.",
+    "Router đáng thử khi có nguồn điện và vị trí tạo được hai đường tốt qua vật cản.",
+    "Trước khi lắp chính thức, hãy đo trong giờ đông, kể cả chiều trả lời và những gói phải chờ lâu."
+  ],
+  [
+    "Một liên kết rộng 1 MHz có SNR tuyến tính bằng 0 trong nửa thời gian và bằng 6 trong nửa còn lại.",
+    "Áp dụng công thức Shannon cho từng trạng thái, ta được dung lượng bằng 0 hoặc khoảng 2,8 Mbit/s.",
+    "Hãy lấy trung bình hai dung lượng sau khi tính. Kết quả khoảng 1,4 Mbit/s.",
+    "Nếu lấy SNR trung bình bằng 3 rồi mới tính, kết quả là 2 Mbit/s. Đó là dung lượng của một kênh cố định khác.",
+    "Một gói ngắn cần tốc độ 1 Mbit/s sẽ không truyền được ở trạng thái xấu.",
+    "Dù dung lượng trung bình dài hạn lớn hơn 1 Mbit/s, xác suất không đạt tốc độ của gói này vẫn là 50%."
+  ],
+  [
+    "Trên một sóng mang con, tín hiệu pilot cho thấy kênh làm biên độ giảm một nửa và xoay pha 90°.",
+    "Máy thu có thể xoay ngược lại và cân bằng biên độ. Tuy nhiên nhân biên độ lên 2 cũng nhân cả tạp âm.",
+    "Trong khi đó máy phát chưa có phản hồi nên chưa biết sóng mang nào đang yếu.",
+    "Nó vẫn có thể chọn cấu hình theo thống kê dài hạn. Muốn điều chỉnh nhanh theo kênh, thông tin phải về kịp thời.",
+    "Giả sử kênh chỉ còn tương quan trong 5 ms nhưng phản hồi mất 20 ms.",
+    "Máy thu có pilot mới, còn máy phát có thể đang thích nghi theo một trạng thái đã qua. Hãy xét cả người biết kênh lẫn thời điểm họ biết."
+  ],
+  [
+    "Hãy hình dung hai kênh con là hai bể có mức đáy bằng 1 và 4. Chỉ có 2 đơn vị công suất để đổ vào.",
+    "Đổ cả 2 vào bể thấp mới nâng mực lên 3, vẫn dưới đáy bể cao. Phân bổ tối ưu là (2, 0).",
+    "Đưa phân bổ đó vào công thức tốc độ, tổng sau chuẩn hóa là khoảng 1,585.",
+    "Chia đều công suất chỉ cho khoảng 1,322. Khi năng lượng khan hiếm, tập trung vào kênh tốt mang lại lợi ích.",
+    "Đảo kênh theo đuổi mục tiêu giữ SNR như nhau. Ở ví dụ này cần tổng công suất 5 để cả hai cùng đạt SNR = 1.",
+    "Trên Rayleigh, khi kênh gần bằng 0, công suất cần bù quá lớn. Thực tế phải chấp nhận bỏ hoặc hoãn lần phát."
+  ],
+  [
+    "Giả sử hai sóng mang có công suất chuẩn hóa là 1,6 và 0,4 khi tay quét sang phải.",
+    "Tổng của chúng là 2. Một phép đo cường độ gộp sẽ chỉ giữ lại con số tổng này.",
+    "Đổi hướng quét, hai sóng mang hoán đổi giá trị. Tổng vẫn là 2 dù cách năng lượng phân bố đã khác.",
+    "Thông tin trạng thái kênh giữ được dấu vết theo từng sóng mang, gồm cả biên độ và pha.",
+    "Theo dõi nhiều gói liên tiếp cho biết nhịp và hướng thay đổi. Lọc nhiễu, trích đặc trưng rồi kiểm tra bộ phân lớp trên lần thu mới.",
+    "Hai con số trong ví dụ chỉ minh họa thông tin bị mất khi cộng gộp. Một hệ thống thật cần nhiều mẫu cử chỉ và cả trạng thái đứng yên."
+  ],
+  [
+    "Mô hình nhận cử chỉ đạt 98% khi chia ngẫu nhiên các cửa sổ, nhưng sang phòng mới chỉ còn 63%.",
+    "Các cửa sổ chồng lấn có thể chứa cùng gói. Cùng buổi ghi còn có chung bố trí phòng và nền nhiễu.",
+    "Nếu mục tiêu là dùng ở phòng mới, hãy tách phòng hoặc phiên ghi trước khi cắt thành các cửa sổ.",
+    "Chỉ dùng tập huấn luyện để chọn tham số. Giữ phòng mới tách riêng đến bước kiểm tra cuối.",
+    "Nhìn thêm vào ma trận nhầm lẫn của từng cử chỉ và số cảnh báo giả khi không ai cử động.",
+    "Thử thay người thực hiện và thêm người chuyển động ở nền. Những phép thử ấy cho biết mô hình đang học cử chỉ hay học đặc điểm của căn phòng."
+  ],
+  [
+    "Đồng hồ nước gửi 20 byte mỗi 15 phút. Lấy 160 bit chia 900 giây, tải trung bình chỉ khoảng 0,18 bit/s.",
+    "Đây là dữ liệu ứng dụng. Các tiêu đề gói, báo hiệu và truyền lại còn làm tăng tải thực.",
+    "Camera cần 2 Mbit/s liên tục. Cùng một khoảng cách nhưng yêu cầu dữ liệu khác xa đồng hồ.",
+    "LoRaWAN đáng xét cho đồng hồ chạy pin. Với camera có nguồn điện, hãy xét Wi-Fi gần điểm truy cập hoặc mạng di động băng rộng.",
+    "LoRa mô tả cách điều chế sóng. Hai mô-đun có thể trao đổi trực tiếp bằng kỹ thuật đó.",
+    "Một mạng LoRaWAN còn có cơ chế truy nhập, bảo mật, gateway và máy chủ mạng. Đừng gán mọi tính năng giao thức cho riêng lớp điều chế."
+  ],
+  [
+    "Phương án A phát trong 0,08 s mỗi lần, nhưng chỉ một nửa số gói tới đích.",
+    "Nếu thử lại độc lập cho đến thành công, trung bình cần 2 lần phát. Tổng thời gian phát trên một gói giao được là 0,16 s.",
+    "Phương án B chậm hơn nhưng tỷ lệ nhận đạt 95%. Chia 0,25 s cho xác suất đó, được khoảng 0,263 s.",
+    "Trong ví dụ này A tiết kiệm thời gian phát hơn, còn B thường thành công ở lượt đầu.",
+    "Nếu chỉ được gửi một lần và yêu cầu đạt 90%, hãy chọn B trong hai phương án.",
+    "Khi được phép thử lại, hãy tính thêm thời gian chờ xác nhận, độ trễ và giới hạn chiếm kênh. Hệ số trải phổ phải phù hợp mục tiêu."
+  ],
+  [
+    "Phương án A nhận 96 trong 100 gói nhưng chỉ phủ 7 nút ưu tiên. Phương án B nhận 94 gói và phủ cả 10 nút ưu tiên.",
+    "Nếu điều kiện bắt buộc là phủ đủ 10 nút, B mới là phương án khả thi trong lượt đo này.",
+    "Khi tìm vị trí, K-means gợi ý các tâm theo mật độ nút. Hãy đưa các tâm về những nơi thật sự có thể lắp.",
+    "Thuật toán bầy đàn có thể tinh chỉnh cả bộ vị trí và phạt các phương án bỏ sót nút ưu tiên hay vượt chi phí.",
+    "Đánh giá bằng gói duy nhất nhận được vì nhiều gateway có thể chuyển cùng một gói. Đo thêm theo từng khu vực và trong giờ tải cao.",
+    "Đây là ví dụ lựa chọn theo ràng buộc. Chỉ số mà nhóm trên lớp thực sự dùng cần đọc trong báo cáo nhóm."
+  ],
+  [
+    "Trong 1 phút, nút phát 0,1 s ở 120 mA. Phần phát dùng 12 mA·s.",
+    "Chờ và khởi động trong 1,9 s ở 40 mA lại ngốn 76 mA·s. Thời gian giữ dòng mới quyết định điện lượng.",
+    "Cộng cả phần ngủ, tổng là 89,16 mA·s. Chia cho chu kỳ 60 s, dòng trung bình khoảng 1,49 mA.",
+    "Với pin 2.000 mAh, tuổi pin lý tưởng khoảng 56 ngày, trước các tổn hao thực tế.",
+    "Giảm 1 s chờ và cho nút ngủ sớm tiết kiệm gần 40 mA·s mỗi chu kỳ.",
+    "Giảm một nửa thời gian phát chỉ tiết kiệm khoảng 6 mA·s. Hãy đo cả chu kỳ trước khi chọn phần cần tối ưu."
+  ],
+  [
+    "Nút đã báo 25 °C và ngưỡng thay đổi là 0,5 °C. Mẫu 25,2 °C chưa cần gửi.",
+    "Mẫu 25,6 °C vượt ngưỡng, nên nút gửi bản tin qua ESP-NOW. Bên nhận phải đang nghe đúng kênh.",
+    "Nếu chưa có xác nhận của ứng dụng, giữ mốc ở 25 °C. Mẫu tiếp theo 25,7 °C vẫn đủ điều kiện gửi.",
+    "Đánh số bản tin để bên nhận bỏ bản trùng trong trường hợp bản đầu đã đến nhưng xác nhận bị mất.",
+    "Gửi theo thay đổi giảm số gói thừa. Bản tin nhịp tim báo nút vẫn hoạt động khi giá trị ổn định lâu.",
+    "Giữa hai lần đo, nút ngủ sâu để giảm thời gian nghe chờ. Khoảng ngủ phải đủ ngắn để không bỏ lỡ sự kiện quan trọng."
+  ],
+  [
+    "Một đồng hồ chỉ nghe lệnh mỗi 30 phút. Nếu lệnh đến ngẫu nhiên đều, thời gian chờ trung bình là 15 phút.",
+    "Lệnh vừa bỏ lỡ kỳ nghe có thể phải chờ gần 30 phút. Vì vậy lịch này không bảo đảm hạn 5 phút.",
+    "Với LoRaWAN lớp A, cơ hội nhận thường đến sau một lần phát lên. Với BLE và Wi-Fi, hai phía có thể theo lịch kết nối hoặc nghe.",
+    "Với mạng di động cho thiết bị nhỏ, chế độ ngủ và chu kỳ gọi tìm quyết định khi nào mạng liên lạc được với nút.",
+    "Rút ngắn chu kỳ nghe giúp lệnh tới nhanh hơn nhưng làm thiết bị thức thường xuyên hơn.",
+    "Nếu đề cho hạn tối đa, hãy tính trường hợp xấu nhất và chừa thời gian cho xử lý, mất gói và thử lại."
+  ],
+  [
+    "Màn hình trạm sạc ghi nhiệt độ bình thường, nhưng số đo cuối cách đây 12 phút. Đèn điểm truy cập vừa tắt.",
+    "Số hiển thị mô tả quá khứ. Trạng thái hiện tại chưa biết, nên người trực cần thấy rõ dấu thời gian và cảnh báo mất liên lạc.",
+    "Theo đường đi của bản tin từ cảm biến tại trạm, qua bộ điều khiển và điểm truy cập, tới máy chủ.",
+    "Khi mất mạng, có thể lưu sự kiện tại chỗ và gửi bù kèm thời điểm đo ban đầu.",
+    "Bảo vệ tại trạm phải phản ứng độc lập với việc máy chủ có nhận được bản tin. Mã hóa Wi-Fi bảo vệ chặng vô tuyến.",
+    "Các dịch vụ phía sau còn cần xác thực và phân quyền. Bảo mật kết nối và an toàn điện giải quyết các vấn đề khác nhau."
+  ],
+  [
+    "Xét bộ cảnh báo thử nghiệm với chỉ số vô thứ nguyên. Ban đầu đang tắt. Mẫu 79 chưa làm gì, 81 bật cảnh báo.",
+    "Khi chỉ số xuống 78 rồi 72, cảnh báo vẫn bật. Đến 69, nó mới được xóa.",
+    "Ngưỡng bật là 80 và ngưỡng xóa là 70. Ở giữa hai ngưỡng, bộ điều khiển nhớ trạng thái trước đó.",
+    "Điều này hạn chế việc bật tắt liên tục khi số đo dao động quanh ngưỡng.",
+    "Nếu cảm biến mất tín hiệu, hãy báo lỗi hoặc trạng thái chưa biết. Các số trong ví dụ chỉ minh họa nguyên lý.",
+    "Trên trạm sạc thật, ngưỡng bảo vệ và cơ cấu ngắt thuộc thiết kế chuyên dụng. Xóa cảnh báo trên màn hình không phải là lệnh đóng điện."
+  ],
+  [
+    "Một cảm biến rung 3 trục lấy 1.000 mẫu/s trên mỗi trục. Mỗi mẫu dùng 2 byte.",
+    "Nhân 3 × 1.000 × 2, ta có 6.000 byte/s, tức 360.000 byte/phút.",
+    "Nếu nút tự phân loại và chỉ gửi một bản tóm tắt 12 byte/phút, tải dữ liệu ứng dụng giảm 30.000 lần.",
+    "Nhưng tuổi pin không tăng theo cùng tỷ lệ. Cảm biến, tiền xử lý và mô hình vẫn tiêu thụ điện.",
+    "Đo cả bộ nhớ cực đại, độ trễ và tỷ lệ bỏ sót. Thời gian phải bắt đầu từ khi thu dữ liệu chứ không chỉ từ lúc mô hình chạy.",
+    "Một mô hình suy luận rất nhanh vẫn có thể cần cửa sổ lấy mẫu dài trước khi đưa ra cảnh báo."
+  ],
+  [
+    "100.000 trọng số số thực 32 bit chiếm khoảng 400 kB theo hệ thập phân.",
+    "Chuyển sang 8 bit giảm riêng phần trọng số còn khoảng 100 kB. Bộ nhớ chương trình có thể đủ sau khi cộng thêm phần cấu trúc và mã.",
+    "Nhưng mô hình còn cần 80 kB cho vùng làm việc, trong khi vi điều khiển chỉ dành 64 kB.",
+    "Dù trọng số đã vừa bộ nhớ lưu trữ, chương trình vẫn thiếu bộ nhớ lúc chạy. Hãy tìm tensor trung gian lớn nhất.",
+    "Lượng tử hóa giảm số bit. Cắt tỉa có cấu trúc có thể bỏ cả kênh. Chưng cất huấn luyện một mạng học trò nhỏ hơn.",
+    "Sau mỗi thay đổi, đo lại bộ nhớ, thời gian và độ chính xác ngay trên phần cứng mục tiêu."
+  ]
+]

@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.720
+Trong 1 phút, nút phát 0,1 s ở 120 mA. Phần phát dùng 12 mA·s.
+
+00:00:06.720 --> 00:00:14.600
+Chờ và khởi động trong 1,9 s ở 40 mA lại ngốn 76 mA·s. Thời gian giữ dòng mới quyết định điện lượng.
+
+00:00:14.600 --> 00:00:23.600
+Cộng cả phần ngủ, tổng là 89,16 mA·s. Chia cho chu kỳ 60 s, dòng trung bình khoảng 1,49 mA.
+
+00:00:23.600 --> 00:00:29.400
+Với pin 2.000 mAh, tuổi pin lý tưởng khoảng 56 ngày, trước các tổn hao thực tế.
+
+00:00:29.400 --> 00:00:34.440
+Giảm 1 s chờ và cho nút ngủ sớm tiết kiệm gần 40 mA·s mỗi chu kỳ.
+
+00:00:34.440 --> 00:00:40.240
+Giảm một nửa thời gian phát chỉ tiết kiệm khoảng 6 mA·s. Hãy đo cả chu kỳ trước khi chọn phần cần tối ưu.

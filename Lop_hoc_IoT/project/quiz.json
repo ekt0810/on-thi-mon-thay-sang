@@ -1,0 +1,157 @@
+[
+ [
+  "−110 dBm, dự trữ 8 dB",
+  "−105 dBm, dự trữ 13 dB",
+  "−110 dBm, dự trữ 18 dB"
+ ],
+ [
+  "Khoảng 2,51 mW",
+  "4 mW",
+  "Khoảng 40 mW"
+ ],
+ [
+  "Nhạy hơn khoảng 3 dB",
+  "Nhạy hơn 6 dB",
+  "Giữ nguyên độ nhạy"
+ ],
+ [
+  "Khoảng 3,01 dB",
+  "Khoảng 10 dB",
+  "Khoảng 30 dB"
+ ],
+ [
+  "96%, chưa đạt",
+  "98%, vừa đạt",
+  "Đạt vì một vài gói có RSSI tốt"
+ ],
+ [
+  "4%",
+  "20%",
+  "96%"
+ ],
+ [
+  "m giữ nguyên",
+  "m tăng gấp đôi",
+  "m giảm còn một nửa"
+ ],
+ [
+  "B có sai số chuẩn nhỏ hơn khoảng 10 lần",
+  "Hai lần có cùng sai số chuẩn",
+  "B có sai số chuẩn nhỏ hơn khoảng 100 lần"
+ ],
+ [
+  "BER 2%, PER 50%",
+  "BER 2%, PER 2%",
+  "BER 4%, PER 50%"
+ ],
+ [
+  "Giảm 10 và 100 lần, chưa kết luận ở SNR thấp",
+  "Cả hai giảm 10 lần ở mọi SNR",
+  "Giảm 10 và 20 lần, bậc hai luôn tốt hơn"
+ ],
+ [
+  "Chưa chắc vì có thể chung một lần fading",
+  "Chắc chắn, vì gửi ba lần",
+  "Chỉ có thể đạt nếu tăng công suất gấp ba"
+ ],
+ [
+  "SC 10 dB, MRC và EGC khoảng 13 dB",
+  "SC 10 dB, MRC 20 dB",
+  "SC và EGC 10 dB, MRC khoảng 13 dB"
+ ],
+ [
+  "Outage 0,5%, còn dùng được 99,5%",
+  "Outage 15%, còn dùng được 85%",
+  "Outage 5%, còn dùng được 95%"
+ ],
+ [
+  "Relay có thể phát lại một chuỗi bit đã giải sai",
+  "Công suất thu mạnh sẽ tự sửa mọi bit",
+  "Tạp âm chặng một luôn bị khuếch đại như AF"
+ ],
+ [
+  "30,7%, ưu tiên chặng hai",
+  "31%, ưu tiên chặng một",
+  "0,3%, ưu tiên cả hai như nhau"
+ ],
+ [
+  "96,04%, dưới mục tiêu",
+  "98%, đạt mục tiêu",
+  "99,96%, vượt mục tiêu"
+ ],
+ [
+  "Outage 20%, trung bình 2,5 Mbit/s",
+  "Outage 0%, trung bình 2 Mbit/s",
+  "Outage 80%, trung bình 1,75 Mbit/s"
+ ],
+ [
+  "Máy thu có CSI mới từ pilot",
+  "Máy phát có CSI tốt hơn vì có phản hồi",
+  "Hai bên luôn có CSI mới như nhau"
+ ],
+ [
+  "Mực 5, phân bổ (4, 1)",
+  "Mực 5, phân bổ (2,5; 2,5)",
+  "Mực 4, phân bổ (5, 0)"
+ ],
+ [
+  "Các sóng mang có thể đổi ngược chiều, giữ nguyên tổng",
+  "RSSI cố định buộc mọi pha cố định",
+  "Pha chỉ thay đổi khi RSSI đổi"
+ ],
+ [
+  "Giữ riêng toàn bộ dữ liệu của một số người",
+  "Chia ngẫu nhiên mọi gói trong một phiên",
+  "Dùng cửa sổ chồng lấn ở cả hai tập"
+ ],
+ [
+  "Lệnh có thể phải chờ đến sau lần uplink kế tiếp",
+  "Class A luôn có độ trễ dưới một giây",
+  "Gửi ít dữ liệu luôn bảo đảm nhận lệnh nhanh"
+ ],
+ [
+  "Chế độ chậm, khoảng 0,333 s/gói",
+  "Chế độ nhanh, vì mỗi lượt chỉ 0,1 s",
+  "Cả hai đều cần 0,5 s/gói"
+ ],
+ [
+  "93%",
+  "110%",
+  "100%"
+ ],
+ [
+  "Khoảng 23,9 ngày",
+  "Khoảng 56 ngày",
+  "Khoảng 112 ngày"
+ ],
+ [
+  "Phải so 20,6 với mốc đã báo 20,0",
+  "Chỉ gửi nếu hai mẫu liên tiếp lệch ít nhất 0,5",
+  "Đặt lại mốc sau mỗi lần thức"
+ ],
+ [
+  "Trung bình 4 phút, tối đa gần 8 phút",
+  "Tối đa 4 phút nên bảo đảm hạn 5 phút",
+  "Trung bình 8 phút, tối đa 16 phút"
+ ],
+ [
+  "Chưa đủ, phải kiểm tra độ mới và bảo vệ cục bộ",
+  "TLS tốt chứng minh số đo còn mới",
+  "Chỉ cần AP còn hoạt động"
+ ],
+ [
+  "Giữ cảnh báo bật, báo lỗi riêng khi mất cảm biến",
+  "Xóa cảnh báo ngay ở 75",
+  "Mất tín hiệu đồng nghĩa chỉ số bằng 0"
+ ],
+ [
+  "Ít nhất khoảng 2,04 giây",
+  "40 mili giây",
+  "2 giây dù suy luận mất thêm 40 ms"
+ ],
+ [
+  "Không, còn phụ thuộc biểu diễn và nhân tính toán",
+  "Chắc chắn cả hai cùng giảm 50%",
+  "RAM và flash luôn tự giải phóng một nửa"
+ ]
+]

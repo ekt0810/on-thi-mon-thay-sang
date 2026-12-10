@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.560
+Phương án A phát trong 0,08 s mỗi lần, nhưng chỉ một nửa số gói tới đích.
+
+00:00:04.560 --> 00:00:11.880
+Nếu thử lại độc lập cho đến thành công, trung bình cần 2 lần phát. Tổng thời gian phát trên một gói giao được là 0,16 s.
+
+00:00:11.880 --> 00:00:19.360
+Phương án B chậm hơn nhưng tỷ lệ nhận đạt 95%. Chia 0,25 s cho xác suất đó, được khoảng 0,263 s.
+
+00:00:19.360 --> 00:00:23.720
+Trong ví dụ này A tiết kiệm thời gian phát hơn, còn B thường thành công ở lượt đầu.
+
+00:00:23.720 --> 00:00:28.840
+Nếu chỉ được gửi một lần và yêu cầu đạt 90%, hãy chọn B trong hai phương án.
+
+00:00:28.840 --> 00:00:36.520
+Khi được phép thử lại, hãy tính thêm thời gian chờ xác nhận, độ trễ và giới hạn chiếm kênh. Hệ số trải phổ phải phù hợp mục tiêu.

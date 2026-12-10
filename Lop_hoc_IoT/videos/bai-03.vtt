@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.720
+Hai bộ thu có cùng hệ số tạp âm. Bộ thứ nhất dùng 125 kHz, bộ kia dùng 20 MHz.
+
+00:00:06.720 --> 00:00:11.120
+Kênh rộng hơn 160 lần nên thu nhiều tạp âm hơn khoảng 22 dB.
+
+00:00:11.120 --> 00:00:15.960
+Trong ví dụ, ngưỡng SNR của hai bộ thu còn chênh 20 dB.
+
+00:00:15.960 --> 00:00:23.200
+Gộp hai ảnh hưởng, độ nhạy ước tính là −127 dBm và −85 dBm. Chênh lệch khoảng 42 dB.
+
+00:00:23.200 --> 00:00:29.560
+LoRa thường dùng kênh hẹp và ký hiệu trải phổ dài để tách tín hiệu yếu. Vì vậy nó chịu được suy hao lớn hơn.
+
+00:00:29.560 --> 00:00:34.760
+Cái giá là tốc độ thấp hơn. Hãy so độ nhạy theo đúng cấu hình và tỷ lệ lỗi yêu cầu.

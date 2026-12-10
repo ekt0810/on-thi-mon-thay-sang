@@ -1,0 +1,109 @@
+[
+ [
+  "Dung lượng trong kênh fading",
+  [
+   "Hai trạng thái kênh",
+   "#Dung lượng tức thời · Mbit/s|3",
+   "Kênh xấu|0",
+   "Kênh tốt|2.807"
+  ],
+  [
+   "Tính trung bình đúng thứ tự",
+   "#Dung lượng · Mbit/s|2.2",
+   "Fading, trung bình|1.404",
+   "SNR cố định bằng 3|2"
+  ],
+  [
+   "Chọn tốc độ gói",
+   "1 Mbit/s|Tốc độ mục tiêu",
+   "50%|Thời gian kênh xấu",
+   "50%|Outage cho gói ngắn"
+  ]
+ ],
+ [
+  "Biết kênh ở phía nào",
+  [
+   "Ước lượng từ pilot",
+   "×0,5|Suy giảm biên độ",
+   "+90°|Xoay pha",
+   "−90°|Bù pha phía thu"
+  ],
+  [
+   "Giới hạn của phía phát",
+   "Máy thu|Có pilot mới",
+   "Máy phát|Chưa có phản hồi",
+   "Cấu hình|Chọn theo thống kê"
+  ],
+  [
+   "Phản hồi phải đủ mới",
+   "5 ms|Thời gian tương quan",
+   "20 ms|Trễ phản hồi",
+   "CSI cũ|Rủi ro chọn sai tốc độ"
+  ]
+ ],
+ [
+  "Phân bổ công suất",
+  [
+   "Mực nước và đáy kênh",
+   "1 và 4|Hai mức đáy",
+   "2|Tổng công suất",
+   "(2, 0)|Phân bổ tối ưu"
+  ],
+  [
+   "Kiểm tra bằng tốc độ",
+   "#Tổng tốc độ chuẩn hóa|1.7",
+   "Water-filling|1.585",
+   "Chia đều|1.322"
+  ],
+  [
+   "Đảo kênh để giữ SNR",
+   "1 và 4|Hai công suất cần",
+   "5|Tổng để SNR bằng 1",
+   "Kênh quá yếu|Tạm dừng hoặc giảm tốc"
+  ]
+ ],
+ [
+  "Nhận cử chỉ bằng CSI",
+  [
+   "Phép cộng che mất biến đổi",
+   "#Công suất minh họa · đơn vị tuyến tính|2",
+   "Sóng mang 1|1.6",
+   "Sóng mang 2|0.4",
+   "Tổng|2"
+  ],
+  [
+   "Cùng tổng nhưng đổi vị trí",
+   "#Công suất minh họa · đơn vị tuyến tính|2",
+   "Sóng mang 1|0.4",
+   "Sóng mang 2|1.6",
+   "Tổng|2"
+  ],
+  [
+   "Từ CSI đến cử chỉ",
+   "Nhiều gói|Chuỗi theo thời gian",
+   "Đặc trưng|Pha và biên độ",
+   "Phân lớp|Kiểm tra trên lần thu mới"
+  ]
+ ],
+ [
+  "Đánh giá khi đổi phòng",
+  [
+   "Vì sao kết quả giảm",
+   "#Độ chính xác minh họa · %|100",
+   "Chia cửa sổ ngẫu nhiên|98",
+   "Sang phòng khác|63"
+  ],
+  [
+   "Chia tập trước khi cắt cửa sổ",
+   "Phiên thu|Tách nhóm trước",
+   "Huấn luyện|Chọn tham số ở đây",
+   "Kiểm tra|Giữ phòng mới riêng"
+  ],
+  [
+   "Nhìn vào các lỗi cụ thể",
+   "Cử chỉ|Đếm từng lớp",
+   "Đứng yên|Đếm báo động giả",
+   "Nhiều người|Thử điều kiện khó"
+  ]
+ ]
+]

@@ -1,0 +1,1006 @@
+[
+  {
+    "key": "vung-phu",
+    "name": "Khảo sát vùng phủ ở bãi đỗ xe",
+    "scenes": [
+      {
+        "title": "Đọc đúng điều kiện nghiệm thu",
+        "caption": "95% ở từng điểm thử",
+        "rows": [
+          [
+            "Mỗi vị trí",
+            "200 gói duy nhất"
+          ],
+          [
+            "Mục tiêu",
+            "≥ 190 gói đúng"
+          ],
+          [
+            "Phép đo",
+            "Cùng cấu hình phát"
+          ]
+        ],
+        "audio": [
+          {
+            "id": "vung-phu-0-0-0",
+            "spoken": "Trường muốn tất cả các điểm đo đều giao được ít nhất chín mươi lăm phần trăm số gói.",
+            "text": "Trường muốn tất cả các điểm đo đều giao được ít nhất 95% số gói."
+          },
+          {
+            "id": "vung-phu-0-0-1",
+            "spoken": "Mỗi điểm phát hai trăm gói duy nhất.",
+            "text": "Mỗi điểm phát 200 gói duy nhất."
+          },
+          {
+            "id": "vung-phu-0-0-2",
+            "spoken": "Em sẽ lấy tổng cả trường, hay xét từng vị trí?",
+            "text": "Em sẽ lấy tổng cả trường, hay xét từng vị trí?"
+          },
+          {
+            "id": "vung-phu-0-1-0",
+            "spoken": "Nếu cộng hết rồi chia, một vị trí rất tốt có thể che một vị trí không đạt.",
+            "text": "Nếu cộng hết rồi chia, một vị trí rất tốt có thể che một vị trí không đạt."
+          },
+          {
+            "id": "vung-phu-0-1-1",
+            "spoken": "Ở đây, mỗi điểm riêng phải giao ít nhất một trăm chín mươi gói.",
+            "text": "Ở đây, mỗi điểm riêng phải giao ít nhất 190 gói."
+          },
+          {
+            "id": "vung-phu-0-1-2",
+            "spoken": "Viết điều kiện đó trước khi nhìn các con số.",
+            "text": "Viết điều kiện đó trước khi nhìn các con số."
+          }
+        ]
+      },
+      {
+        "title": "Tính tỷ lệ giao gói tại từng điểm",
+        "caption": "Số nhận / số phát",
+        "rows": [
+          [
+            "Sân thoáng",
+            "198 / 200 → 99%"
+          ],
+          [
+            "Sau cửa sắt",
+            "184 / 200 → 92%"
+          ],
+          [
+            "Bãi xe",
+            "170 / 200 → 85%"
+          ]
+        ],
+        "audio": [
+          {
+            "id": "vung-phu-1-0-0",
+            "spoken": "Ở sân thoáng nhận một trăm chín mươi tám gói, sau cửa sắt một trăm tám mươi tư, còn bãi xe một trăm bảy mươi.",
+            "text": "Ở sân thoáng nhận 198 gói, sau cửa sắt 184, còn bãi xe 170."
+          },
+          {
+            "id": "vung-phu-1-0-1",
+            "spoken": "Hãy tạm dừng và tính phần trăm cho từng điểm.",
+            "text": "Hãy tạm dừng và tính phần trăm cho từng điểm."
+          },
+          {
+            "id": "vung-phu-1-1-0",
+            "spoken": "Vì mẫu số đều là hai trăm, cứ hai gói nhận tương ứng một phần trăm.",
+            "text": "Vì mẫu số đều là 200, cứ 2 gói nhận tương ứng 1%."
+          },
+          {
+            "id": "vung-phu-1-1-1",
+            "spoken": "Ba kết quả lần lượt là chín mươi chín, chín mươi hai và tám mươi lăm phần trăm.",
+            "text": "Ba kết quả lần lượt là 99%, 92% và 85%."
+          },
+          {
+            "id": "vung-phu-1-1-2",
+            "spoken": "Cửa sắt và bãi xe đều thiếu.",
+            "text": "Cửa sắt và bãi xe đều thiếu."
+          }
+        ]
+      },
+      {
+        "title": "Vì sao điểm thu mạnh vẫn mất gói?",
+        "caption": "Dự trữ so với độ nhạy −124 dBm",
+        "rows": [
+          [
+            "Sân thoáng",
+            "−105 − (−124) = 19 dB"
+          ],
+          [
+            "Sau cửa sắt",
+            "−120 − (−124) = 4 dB"
+          ],
+          [
+            "Bãi xe",
+            "−107 − (−124) = 17 dB"
+          ]
+        ],
+        "audio": [
+          {
+            "id": "vung-phu-2-0-0",
+            "spoken": "Lấy mức thu trừ độ nhạy.",
+            "text": "Lấy mức thu trừ độ nhạy."
+          },
+          {
+            "id": "vung-phu-2-0-1",
+            "spoken": "Sau cửa sắt, âm một trăm hai mươi trừ âm một trăm hai mươi tư cho bốn đê bê.",
+            "text": "Sau cửa sắt, −120 trừ −124 cho 4 dB."
+          },
+          {
+            "id": "vung-phu-2-0-2",
+            "spoken": "Đây là một dấu hiệu đường truyền ít dự trữ.",
+            "text": "Đây là một dấu hiệu đường truyền ít dự trữ."
+          },
+          {
+            "id": "vung-phu-2-1-0",
+            "spoken": "Nhưng bãi xe có dự trữ mười bảy đê bê mà lại mất nhiều gói nhất.",
+            "text": "Nhưng bãi xe có dự trữ 17 dB mà lại mất nhiều gói nhất."
+          },
+          {
+            "id": "vung-phu-2-1-1",
+            "spoken": "Mức thu ta đọc đến từ những gói còn giải được.",
+            "text": "Mức thu ta đọc đến từ những gói còn giải được."
+          },
+          {
+            "id": "vung-phu-2-1-2",
+            "spoken": "Gói mất không đóng góp mức thu vào tập ấy.",
+            "text": "Gói mất không đóng góp mức thu vào tập ấy."
+          },
+          {
+            "id": "vung-phu-2-1-3",
+            "spoken": "Hai số liệu đang mô tả hai khía cạnh khác nhau.",
+            "text": "Hai số liệu đang mô tả hai khía cạnh khác nhau."
+          }
+        ]
+      },
+      {
+        "title": "Biến phỏng đoán thành phép thử",
+        "caption": "Thay một điều kiện mỗi lượt",
+        "rows": [
+          [
+            "Cửa sắt",
+            "So cửa mở và đóng"
+          ],
+          [
+            "Bãi xe",
+            "So giờ có xe và vắng xe"
+          ],
+          [
+            "Nhật ký",
+            "Số thứ tự, SNR, thời điểm"
+          ]
+        ],
+        "audio": [
+          {
+            "id": "vung-phu-3-0-0",
+            "spoken": "Ở cửa sắt, giữ nguyên hai ăng ten, cấu hình và độ dài gói.",
+            "text": "Ở cửa sắt, giữ nguyên hai ăng-ten, cấu hình và độ dài gói."
+          },
+          {
+            "id": "vung-phu-3-0-1",
+            "spoken": "Lặp hai lượt mở cửa và đóng cửa.",
+            "text": "Lặp hai lượt mở cửa và đóng cửa."
+          },
+          {
+            "id": "vung-phu-3-0-2",
+            "spoken": "Ở bãi xe, ghi số thứ tự, thời điểm và tỷ số tín hiệu trên tạp âm rồi so khi có và vắng xe.",
+            "text": "Ở bãi xe, ghi số thứ tự, thời điểm và SNR rồi so khi có và vắng xe."
+          },
+          {
+            "id": "vung-phu-3-1-0",
+            "spoken": "Nếu chỉ vừa dời ăng ten vừa đổi công suất, kết quả tốt lên cũng chưa cho biết yếu tố nào giúp.",
+            "text": "Nếu chỉ vừa dời ăng-ten vừa đổi công suất, kết quả tốt lên cũng chưa cho biết yếu tố nào giúp."
+          },
+          {
+            "id": "vung-phu-3-1-1",
+            "spoken": "Một phép thử có đối chứng khiến lời giải thích của em có thể được kiểm tra lại.",
+            "text": "Một phép thử có đối chứng khiến lời giải thích của em có thể được kiểm tra lại."
+          }
+        ]
+      },
+      {
+        "title": "Viết kết luận đúng phạm vi",
+        "caption": "Lượt sau khi dời gateway",
+        "rows": [
+          [
+            "Sân thoáng",
+            "197 / 200 = 98,5%"
+          ],
+          [
+            "Sau cửa sắt",
+            "194 / 200 = 97%"
+          ],
+          [
+            "Bãi xe",
+            "192 / 200 = 96%"
+          ]
+        ],
+        "audio": [
+          {
+            "id": "vung-phu-4-0-0",
+            "spoken": "Sau khi dời cổng thu, số gói nhận lần lượt là một trăm chín mươi bảy, một trăm chín mươi tư và một trăm chín mươi hai.",
+            "text": "Sau khi dời cổng thu, số gói nhận lần lượt là 197, 194 và 192."
+          },
+          {
+            "id": "vung-phu-4-0-1",
+            "spoken": "Cả ba đều vượt một trăm chín mươi gói trong lượt này.",
+            "text": "Cả ba đều vượt 190 gói trong lượt này."
+          },
+          {
+            "id": "vung-phu-4-1-0",
+            "spoken": "Khi viết bài, nêu rõ điều kiện, phép tính, quyết định và điều còn phải đo.",
+            "text": "Khi viết bài, nêu rõ điều kiện, phép tính, quyết định và điều còn phải đo."
+          },
+          {
+            "id": "vung-phu-4-1-1",
+            "spoken": "Kết luận được cả ba vị trí đạt trong lượt thử.",
+            "text": "Kết luận được cả ba vị trí đạt trong lượt thử."
+          },
+          {
+            "id": "vung-phu-4-1-2",
+            "spoken": "Để đánh giá vận hành dài hạn, lặp ở giờ tải cao, điều kiện vật cản và chiều trả lời thực tế.",
+            "text": "Để đánh giá vận hành dài hạn, lặp ở giờ tải cao, điều kiện vật cản và chiều trả lời thực tế."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "cam-bien-rung",
+    "name": "Chọn mô hình cho cảm biến rung",
+    "scenes": [
+      {
+        "title": "Tách ba yêu cầu bắt buộc",
+        "caption": "Quyết định ngay tại cảm biến",
+        "rows": [
+          [
+            "Thời hạn",
+            "≤ 2 giây"
+          ],
+          [
+            "Bộ nhớ",
+            "64 kB RAM · 200 kB flash"
+          ],
+          [
+            "Phát hiện",
+            "≥ 97 / 100 sự kiện"
+          ]
+        ],
+        "audio": [
+          {
+            "id": "cam-bien-rung-0-0-0",
+            "spoken": "Một nút cảm biến rung phải cảnh báo cục bộ trong hai giây.",
+            "text": "Một nút cảm biến rung phải cảnh báo cục bộ trong 2 s."
+          },
+          {
+            "id": "cam-bien-rung-0-0-1",
+            "spoken": "Nó có sáu mươi tư ki lô byte bộ nhớ chạy, hai trăm ki lô byte bộ nhớ chứa mô hình, và phải bắt được ít nhất chín mươi bảy trong một trăm sự kiện.",
+            "text": "Nó có 64 kB bộ nhớ chạy, 200 kB bộ nhớ chứa mô hình, và phải bắt được ít nhất 97 trong 100 sự kiện."
+          },
+          {
+            "id": "cam-bien-rung-0-1-0",
+            "spoken": "Trước khi xếp hạng mô hình, hãy gạch chân từ “đồng thời”.",
+            "text": "Trước khi xếp hạng mô hình, hãy gạch chân từ “đồng thời”."
+          },
+          {
+            "id": "cam-bien-rung-0-1-1",
+            "spoken": "Chỉ cần trượt một yêu cầu bắt buộc, phương án đó chưa dùng được.",
+            "text": "Chỉ cần trượt một yêu cầu bắt buộc, phương án đó chưa dùng được."
+          },
+          {
+            "id": "cam-bien-rung-0-1-2",
+            "spoken": "Bộ nhớ để lưu trọng số và bộ nhớ để tính toán cần so riêng.",
+            "text": "Bộ nhớ để lưu trọng số và bộ nhớ để tính toán cần so riêng."
+          }
+        ]
+      },
+      {
+        "title": "Thời gian bắt đầu từ đâu?",
+        "caption": "Đường đi từ mẫu đầu đến cảnh báo",
+        "rows": [
+          [
+            "Thu đủ cửa sổ",
+            "1,00 s"
+          ],
+          [
+            "Tiền xử lý",
+            "+ 0,08 s"
+          ],
+          [
+            "Suy luận",
+            "+ 0,12 s → 1,20 s"
+          ]
+        ],
+        "audio": [
+          {
+            "id": "cam-bien-rung-1-0-0",
+            "spoken": "Mô hình mất một trăm hai mươi mili giây để suy luận.",
+            "text": "Mô hình mất 120 ms để suy luận."
+          },
+          {
+            "id": "cam-bien-rung-1-0-1",
+            "spoken": "Nếu chỉ nhìn con số đó, ta sẽ bỏ quên một giây lấy mẫu và tám mươi mili giây tiền xử lý.",
+            "text": "Nếu chỉ nhìn con số đó, ta sẽ bỏ quên 1 s lấy mẫu và 80 ms tiền xử lý."
+          },
+          {
+            "id": "cam-bien-rung-1-1-0",
+            "spoken": "Giả sử ba khâu nối tiếp và bắt đầu lấy mẫu kịp, thời gian tới quyết định là một phẩy hai giây.",
+            "text": "Giả sử ba khâu nối tiếp và bắt đầu lấy mẫu kịp, thời gian tới quyết định là 1,2 s."
+          },
+          {
+            "id": "cam-bien-rung-1-1-1",
+            "spoken": "Mất mạng chỉ làm chậm báo từ xa nếu cảm biến tự đưa ra cảnh báo tại chỗ.",
+            "text": "Mất mạng chỉ làm chậm báo từ xa nếu cảm biến tự đưa ra cảnh báo tại chỗ."
+          },
+          {
+            "id": "cam-bien-rung-1-1-2",
+            "spoken": "Hãy ghi giả định này cạnh kết quả.",
+            "text": "Hãy ghi giả định này cạnh kết quả."
+          }
+        ]
+      },
+      {
+        "title": "So từng mô hình với từng giới hạn",
+        "caption": "A chính xác hơn, B nhẹ hơn",
+        "rows": [
+          [
+            "A · float32",
+            "82 kB RAM · 270 kB flash · 98/100"
+          ],
+          [
+            "B · int8",
+            "50 kB RAM · 80 kB flash · 95/100"
+          ],
+          [
+            "Yêu cầu",
+            "≤ 64 kB · ≤ 200 kB · ≥ 97/100"
+          ]
+        ],
+        "audio": [
+          {
+            "id": "cam-bien-rung-2-0-0",
+            "spoken": "Mô hình A bắt đúng chín mươi tám sự kiện, nhưng cần tám mươi hai ki lô byte bộ nhớ chạy và hai trăm bảy mươi ki lô byte bộ nhớ lưu.",
+            "text": "Mô hình A bắt đúng 98 sự kiện, nhưng cần 82 kB bộ nhớ chạy và 270 kB bộ nhớ lưu."
+          },
+          {
+            "id": "cam-bien-rung-2-0-1",
+            "spoken": "Mô hình B nhẹ hơn nhưng chỉ bắt chín mươi lăm sự kiện.",
+            "text": "Mô hình B nhẹ hơn nhưng chỉ bắt 95 sự kiện."
+          },
+          {
+            "id": "cam-bien-rung-2-0-2",
+            "spoken": "Em sẽ chọn mô hình nào?",
+            "text": "Em sẽ chọn mô hình nào?"
+          },
+          {
+            "id": "cam-bien-rung-2-1-0",
+            "spoken": "A vượt cả hai giới hạn bộ nhớ.",
+            "text": "A vượt cả hai giới hạn bộ nhớ."
+          },
+          {
+            "id": "cam-bien-rung-2-1-1",
+            "spoken": "B vừa bộ nhớ nhưng bỏ sót nhiều hơn giới hạn.",
+            "text": "B vừa bộ nhớ nhưng bỏ sót nhiều hơn giới hạn."
+          },
+          {
+            "id": "cam-bien-rung-2-1-2",
+            "spoken": "Kết luận có ích nhất là cả hai phương án hiện tại đều cần sửa.",
+            "text": "Kết luận có ích nhất là cả hai phương án hiện tại đều cần sửa."
+          },
+          {
+            "id": "cam-bien-rung-2-1-3",
+            "spoken": "Hãy nói rõ mỗi phương án trượt tiêu chí nào.",
+            "text": "Hãy nói rõ mỗi phương án trượt tiêu chí nào."
+          }
+        ]
+      },
+      {
+        "title": "Thêm lịch ngủ vào dòng thời gian",
+        "caption": "Sự kiện xuất hiện ngay sau lần thức",
+        "rows": [
+          [
+            "Bỏ lỡ kỳ đo",
+            "Có thể chờ gần 10 s"
+          ],
+          [
+            "Sau khi có mẫu",
+            "Cần thêm 1,20 s"
+          ],
+          [
+            "Sự kiện ngắn",
+            "Có thể trôi qua hoàn toàn"
+          ]
+        ],
+        "audio": [
+          {
+            "id": "cam-bien-rung-3-0-0",
+            "spoken": "Giả sử nút chỉ thức đo mỗi mười giây.",
+            "text": "Giả sử nút chỉ thức đo mỗi 10 s."
+          },
+          {
+            "id": "cam-bien-rung-3-0-1",
+            "spoken": "Nếu rung xuất hiện ngay sau lần đo rồi kéo dài, nút có thể chờ gần mười giây mới bắt đầu cửa sổ tiếp theo.",
+            "text": "Nếu rung xuất hiện ngay sau lần đo rồi kéo dài, nút có thể chờ gần 10 s mới bắt đầu cửa sổ tiếp theo."
+          },
+          {
+            "id": "cam-bien-rung-3-0-2",
+            "spoken": "Nếu rung kết thúc sớm, nút còn có thể bỏ lỡ toàn bộ.",
+            "text": "Nếu rung kết thúc sớm, nút còn có thể bỏ lỡ toàn bộ."
+          },
+          {
+            "id": "cam-bien-rung-3-1-0",
+            "spoken": "Thời gian suy luận nhanh không giải được lỗi ở lịch lấy mẫu.",
+            "text": "Thời gian suy luận nhanh không giải được lỗi ở lịch lấy mẫu."
+          },
+          {
+            "id": "cam-bien-rung-3-1-1",
+            "spoken": "Một hướng thử là ngắt đánh thức từ cảm biến, hoặc bộ đệm thu liên tục.",
+            "text": "Một hướng thử là ngắt đánh thức từ cảm biến, hoặc bộ đệm thu liên tục."
+          },
+          {
+            "id": "cam-bien-rung-3-1-2",
+            "spoken": "Sau thay đổi, đo lại cả dòng trung bình lẫn độ trễ đầu cuối.",
+            "text": "Sau thay đổi, đo lại cả dòng trung bình lẫn độ trễ đầu cuối."
+          }
+        ]
+      },
+      {
+        "title": "Bảo vệ quyết định bằng số đo",
+        "caption": "Thử trên bo mạch và sự kiện mới",
+        "rows": [
+          [
+            "Bộ nhớ",
+            "Đo RAM cực đại và flash thực"
+          ],
+          [
+            "Chất lượng",
+            "Đếm bỏ sót và báo nhầm"
+          ],
+          [
+            "Thời gian",
+            "Từ sự kiện đến cảnh báo"
+          ]
+        ],
+        "audio": [
+          {
+            "id": "cam-bien-rung-4-0-0",
+            "spoken": "Để cải thiện B, em có thể huấn luyện lại có xét lượng tử hóa rồi kiểm tra trên dữ liệu chưa từng dùng để tinh chỉnh.",
+            "text": "Để cải thiện B, em có thể huấn luyện lại có xét lượng tử hóa rồi kiểm tra trên dữ liệu chưa từng dùng để tinh chỉnh."
+          },
+          {
+            "id": "cam-bien-rung-4-0-1",
+            "spoken": "Để cải thiện A, phải giảm cả phần lưu lẫn phần chạy.",
+            "text": "Để cải thiện A, phải giảm cả phần lưu lẫn phần chạy."
+          },
+          {
+            "id": "cam-bien-rung-4-1-0",
+            "spoken": "Khi trình bày, dùng một câu kết luận có điều kiện.",
+            "text": "Khi trình bày, dùng một câu kết luận có điều kiện."
+          },
+          {
+            "id": "cam-bien-rung-4-1-1",
+            "spoken": "Với mô hình hiện tại chưa có phương án đạt đủ.",
+            "text": "Với mô hình hiện tại chưa có phương án đạt đủ."
+          },
+          {
+            "id": "cam-bien-rung-4-1-2",
+            "spoken": "Phép thử tiếp theo phải cho ta số đo trên vi điều khiển thật, thay vì chỉ kích thước tệp trên máy tính.",
+            "text": "Phép thử tiếp theo phải cho ta số đo trên vi điều khiển thật, thay vì chỉ kích thước tệp trên máy tính."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "phan-tap",
+    "name": "Chọn hai nhánh thu trong kho",
+    "scenes": [
+      {
+        "title": "Đích cần ít nhất một bản đúng",
+        "caption": "Hai bộ thu nghe cùng 1.000 gói",
+        "rows": [
+          [
+            "Nhánh A mất",
+            "100 gói"
+          ],
+          [
+            "Nhánh B mất",
+            "200 gói"
+          ],
+          [
+            "Hệ thống mất",
+            "Gói cả A và B cùng mất"
+          ]
+        ],
+        "audio": [
+          {
+            "id": "phan-tap-0-0-0",
+            "spoken": "Một nghìn gói phát đi, cả hai bộ thu cùng nghe.",
+            "text": "1.000 gói phát đi, cả hai bộ thu cùng nghe."
+          },
+          {
+            "id": "phan-tap-0-0-1",
+            "spoken": "Máy chủ chỉ cần một bản đúng và loại bản trùng.",
+            "text": "Máy chủ chỉ cần một bản đúng và loại bản trùng."
+          },
+          {
+            "id": "phan-tap-0-0-2",
+            "spoken": "Nhánh A mất một trăm gói, nhánh B mất hai trăm.",
+            "text": "Nhánh A mất 100 gói, nhánh B mất 200."
+          },
+          {
+            "id": "phan-tap-0-0-3",
+            "spoken": "Ta có thể trừ cả ba trăm gói không?",
+            "text": "Ta có thể trừ cả 300 gói không?"
+          },
+          {
+            "id": "phan-tap-0-1-0",
+            "spoken": "Chưa thể.",
+            "text": "Chưa thể."
+          },
+          {
+            "id": "phan-tap-0-1-1",
+            "spoken": "Một gói mà A mất nhưng B nhận được vẫn đến máy chủ.",
+            "text": "Một gói mà A mất nhưng B nhận được vẫn đến máy chủ."
+          },
+          {
+            "id": "phan-tap-0-1-2",
+            "spoken": "Việc đầu tiên là ghép hai nhật ký theo số thứ tự gói, rồi xác định số thứ tự nào không có ở cả hai bên.",
+            "text": "Việc đầu tiên là ghép hai nhật ký theo số thứ tự gói, rồi xác định số thứ tự nào không có ở cả hai bên."
+          },
+          {
+            "id": "phan-tap-0-1-3",
+            "spoken": "Cần có cả danh sách ở máy phát để nhận ra những gói vắng ở cả hai máy thu.",
+            "text": "Cần có cả danh sách ở máy phát để nhận ra những gói vắng ở cả hai máy thu."
+          }
+        ]
+      },
+      {
+        "title": "Vị trí đặt máy thu làm đổi phần giao",
+        "caption": "Giữ hai tỷ lệ mất riêng như cũ",
+        "rows": [
+          [
+            "Cùng cửa",
+            "70 gói cùng mất"
+          ],
+          [
+            "Hệ thống nhận",
+            "1.000 − 70 = 930"
+          ],
+          [
+            "PDR",
+            "93% < 97% yêu cầu"
+          ]
+        ],
+        "audio": [
+          {
+            "id": "phan-tap-1-0-0",
+            "spoken": "Ở vị trí cùng cửa kho, hai bộ thu cùng mất bảy mươi gói.",
+            "text": "Ở vị trí cùng cửa kho, hai bộ thu cùng mất 70 gói."
+          },
+          {
+            "id": "phan-tap-1-0-1",
+            "spoken": "Vậy máy chủ nhận chín trăm ba mươi gói, tương đương chín mươi ba phần trăm.",
+            "text": "Vậy máy chủ nhận 930 gói, tương đương 93%."
+          },
+          {
+            "id": "phan-tap-1-0-2",
+            "spoken": "Mục tiêu chín mươi bảy phần trăm chưa đạt.",
+            "text": "Mục tiêu 97% chưa đạt."
+          },
+          {
+            "id": "phan-tap-1-1-0",
+            "spoken": "Nếu chỉ biết số mất riêng mà chưa ghép nhật ký, số cùng mất có thể từ không đến một trăm.",
+            "text": "Nếu chỉ biết số mất riêng mà chưa ghép nhật ký, số cùng mất có thể từ 0 đến 100."
+          },
+          {
+            "id": "phan-tap-1-1-1",
+            "spoken": "Nhiều nhất là một trăm vì nhánh ít mất hơn chỉ có một trăm lần mất.",
+            "text": "Nhiều nhất là 100 vì nhánh ít mất hơn chỉ có 100 lần mất."
+          }
+        ]
+      },
+      {
+        "title": "Thử hai phía của kho",
+        "caption": "Đo lại cùng 1.000 số thứ tự",
+        "rows": [
+          [
+            "Hai phía kho",
+            "18 gói cùng mất"
+          ],
+          [
+            "Hệ thống nhận",
+            "982 / 1.000 = 98,2%"
+          ],
+          [
+            "Dự báo độc lập",
+            "10% × 20% = 2% cùng mất"
+          ]
+        ],
+        "audio": [
+          {
+            "id": "phan-tap-2-0-0",
+            "spoken": "Khi đặt hai bộ thu ở hai phía kho, số cùng mất giảm xuống mười tám.",
+            "text": "Khi đặt hai bộ thu ở hai phía kho, số cùng mất giảm xuống 18."
+          },
+          {
+            "id": "phan-tap-2-0-1",
+            "spoken": "Hãy so dữ liệu này với hai phần trăm, là dự báo nếu hai sự kiện mất gói độc lập.",
+            "text": "Hãy so dữ liệu này với 2%, là dự báo nếu hai sự kiện mất gói độc lập."
+          },
+          {
+            "id": "phan-tap-2-1-0",
+            "spoken": "Hai phần trăm của một nghìn là hai mươi.",
+            "text": "2% của 1.000 là 20."
+          },
+          {
+            "id": "phan-tap-2-1-1",
+            "spoken": "Mười tám gần hai mươi, còn bảy mươi lớn hơn nhiều.",
+            "text": "18 gần 20, còn 70 lớn hơn nhiều."
+          },
+          {
+            "id": "phan-tap-2-1-2",
+            "spoken": "Lượt mới đạt chín mươi tám phẩy hai phần trăm.",
+            "text": "Lượt mới đạt 98,2%."
+          },
+          {
+            "id": "phan-tap-2-1-3",
+            "spoken": "Một lượt gần dự báo chưa đủ chứng minh hai nhánh độc lập trong mọi điều kiện.",
+            "text": "Một lượt gần dự báo chưa đủ chứng minh hai nhánh độc lập trong mọi điều kiện."
+          }
+        ]
+      },
+      {
+        "title": "Lặp theo thời gian có thay được không?",
+        "caption": "Ba mốc quyết định",
+        "rows": [
+          [
+            "5 ms",
+            "Khoảng lặp đề xuất"
+          ],
+          [
+            "25 ms",
+            "Hạn bản tin"
+          ],
+          [
+            "40 ms",
+            "Thời gian tương quan gần đúng"
+          ]
+        ],
+        "audio": [
+          {
+            "id": "phan-tap-3-0-0",
+            "spoken": "Một người đề xuất chỉ giữ một bộ thu rồi phát lại sau năm mili giây.",
+            "text": "Một người đề xuất chỉ giữ một bộ thu rồi phát lại sau 5 ms."
+          },
+          {
+            "id": "phan-tap-3-0-1",
+            "spoken": "Kênh gần như giữ nguyên trong khoảng bốn mươi mili giây.",
+            "text": "Kênh gần như giữ nguyên trong khoảng 40 ms."
+          },
+          {
+            "id": "phan-tap-3-0-2",
+            "spoken": "Hai lần phát gần nhau có thể vẫn gặp cùng một chỗ sụt.",
+            "text": "Hai lần phát gần nhau có thể vẫn gặp cùng một chỗ sụt."
+          },
+          {
+            "id": "phan-tap-3-1-0",
+            "spoken": "Nhưng chờ bốn mươi mili giây đã vượt hạn hai mươi lăm mili giây.",
+            "text": "Nhưng chờ 40 ms đã vượt hạn 25 ms."
+          },
+          {
+            "id": "phan-tap-3-1-1",
+            "spoken": "Thử các khoảng chờ nằm trong hạn, đo số gói giao kịp, và so với hai nhánh không gian trên cùng đường đi của người và xe.",
+            "text": "Thử các khoảng chờ nằm trong hạn, đo số gói giao kịp, và so với hai nhánh không gian trên cùng đường đi của người và xe."
+          }
+        ]
+      },
+      {
+        "title": "Mẫu trả lời tự luận",
+        "caption": "Từ hiện tượng đến điều kiện",
+        "rows": [
+          [
+            "Cơ chế",
+            "Đích lấy ít nhất một bản đúng"
+          ],
+          [
+            "Điều kiện",
+            "Các nhánh ít cùng suy giảm"
+          ],
+          [
+            "Kiểm chứng",
+            "Phần giao trên nhật ký đồng bộ"
+          ]
+        ],
+        "audio": [
+          {
+            "id": "phan-tap-4-0-0",
+            "spoken": "Nếu gặp câu hỏi vì sao phân tập có tác dụng, hãy nói bắt đầu từ tiêu chí ở đích.",
+            "text": "Nếu gặp câu hỏi vì sao phân tập có tác dụng, hãy nói bắt đầu từ tiêu chí ở đích."
+          },
+          {
+            "id": "phan-tap-4-0-1",
+            "spoken": "Khi các bản không thường xuyên cùng xấu, cơ hội có một bản đúng tăng lên.",
+            "text": "Khi các bản không thường xuyên cùng xấu, cơ hội có một bản đúng tăng lên."
+          },
+          {
+            "id": "phan-tap-4-0-2",
+            "spoken": "Thêm một nhánh luôn nhìn qua cùng vật cản có thể giúp rất ít.",
+            "text": "Thêm một nhánh luôn nhìn qua cùng vật cản có thể giúp rất ít."
+          },
+          {
+            "id": "phan-tap-4-1-0",
+            "spoken": "Chốt bằng một phép đo.",
+            "text": "Chốt bằng một phép đo."
+          },
+          {
+            "id": "phan-tap-4-1-1",
+            "spoken": "Ghi lại các lần cả hai nhánh cùng dưới ngưỡng hoặc cùng mất đúng một gói, nêu rõ mình đo chỉ tiêu nào.",
+            "text": "Ghi lại các lần cả hai nhánh cùng dưới ngưỡng hoặc cùng mất đúng một gói, nêu rõ mình đo chỉ tiêu nào."
+          },
+          {
+            "id": "phan-tap-4-1-2",
+            "spoken": "Muốn suy ra bậc phân tập còn phải xem độ dốc qua nhiều mức công suất.",
+            "text": "Muốn suy ra bậc phân tập còn phải xem độ dốc qua nhiều mức công suất."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "hai-kenh",
+    "name": "Phân bổ công suất cho hai kênh con",
+    "scenes": [
+      {
+        "title": "Chọn đúng mục tiêu",
+        "caption": "Tổng công suất P = 5",
+        "rows": [
+          [
+            "Đáy kênh 1",
+            "b₁ = 1"
+          ],
+          [
+            "Đáy kênh 2",
+            "b₂ = 4"
+          ],
+          [
+            "Ràng buộc",
+            "p₁ + p₂ = 5"
+          ]
+        ],
+        "audio": [
+          {
+            "id": "hai-kenh-0-0-0",
+            "spoken": "Ta có hai kênh con bằng băng thông.",
+            "text": "Ta có hai kênh con bằng băng thông."
+          },
+          {
+            "id": "hai-kenh-0-0-1",
+            "spoken": "Cùng một đơn vị công suất phát, kênh một tạo tỷ số tín hiệu trên tạp âm cao hơn kênh hai.",
+            "text": "Cùng một đơn vị công suất phát, kênh 1 tạo SNR cao hơn kênh 2."
+          },
+          {
+            "id": "hai-kenh-0-0-2",
+            "spoken": "Đề cho tổng cộng năm đơn vị công suất.",
+            "text": "Đề cho tổng cộng 5 đơn vị công suất."
+          },
+          {
+            "id": "hai-kenh-0-1-0",
+            "spoken": "Một câu hỏi quan trọng là tối ưu điều gì.",
+            "text": "Một câu hỏi quan trọng là tối ưu điều gì."
+          },
+          {
+            "id": "hai-kenh-0-1-1",
+            "spoken": "Nếu cần tối đa tổng tốc độ, có thể dành nhiều công suất cho kênh tốt.",
+            "text": "Nếu cần tối đa tổng tốc độ, có thể dành nhiều công suất cho kênh tốt."
+          },
+          {
+            "id": "hai-kenh-0-1-2",
+            "spoken": "Nếu cần hai kênh cùng tỷ số tín hiệu trên tạp âm, quyết định sẽ khác hẳn.",
+            "text": "Nếu cần hai kênh cùng SNR, quyết định sẽ khác hẳn."
+          }
+        ]
+      },
+      {
+        "title": "Thử phương án chia đều",
+        "caption": "Tốc độ kênh = log₂(1 + p/b)",
+        "rows": [
+          [
+            "Cấp công suất",
+            "p₁ = p₂ = 2,5"
+          ],
+          [
+            "Hai tỷ số p/b",
+            "2,5 và 0,625"
+          ],
+          [
+            "Tổng tốc độ",
+            "log₂(3,5) + log₂(1,625) ≈ 2,508"
+          ]
+        ],
+        "audio": [
+          {
+            "id": "hai-kenh-1-0-0",
+            "spoken": "Chia đều, mỗi kênh nhận hai phẩy năm đơn vị.",
+            "text": "Chia đều, mỗi kênh nhận 2,5 đơn vị."
+          },
+          {
+            "id": "hai-kenh-1-0-1",
+            "spoken": "Chia cho đáy tương ứng, ta được hai phẩy năm và không phẩy sáu hai năm.",
+            "text": "Chia cho đáy tương ứng, ta được 2,5 và 0,625."
+          },
+          {
+            "id": "hai-kenh-1-0-2",
+            "spoken": "Trước khi lấy lô ga cơ số hai, nhớ cộng một vào từng tỷ số.",
+            "text": "Trước khi lấy log₂, nhớ cộng 1 vào từng tỷ số."
+          },
+          {
+            "id": "hai-kenh-1-1-0",
+            "spoken": "Cộng tốc độ hai kênh cho khoảng hai phẩy năm không tám.",
+            "text": "Cộng tốc độ hai kênh cho khoảng 2,508."
+          },
+          {
+            "id": "hai-kenh-1-1-1",
+            "spoken": "Đây là tổng đã chuẩn hóa theo băng thông của mỗi kênh.",
+            "text": "Đây là tổng đã chuẩn hóa theo băng thông của mỗi kênh."
+          },
+          {
+            "id": "hai-kenh-1-1-2",
+            "spoken": "Muốn đổi ra bit mỗi giây phải nhân thêm băng thông ấy.",
+            "text": "Muốn đổi ra bit/s phải nhân thêm băng thông ấy."
+          }
+        ]
+      },
+      {
+        "title": "Kiểm tra bằng mực nước",
+        "caption": "Tìm μ sao cho tổng phần trên đáy bằng 5",
+        "rows": [
+          [
+            "Mực chung",
+            "μ = 5"
+          ],
+          [
+            "Công suất mỗi kênh",
+            "5 − 1 = 4 và 5 − 4 = 1"
+          ],
+          [
+            "Tổng tốc độ",
+            "log₂(5) + log₂(1,25) ≈ 2,644"
+          ]
+        ],
+        "audio": [
+          {
+            "id": "hai-kenh-2-0-0",
+            "spoken": "Với cấp bốn đơn vị cho kênh một và một đơn vị cho kênh hai, đỉnh của hai cột đều bằng năm.",
+            "text": "Với cấp 4 đơn vị cho kênh 1 và 1 đơn vị cho kênh 2, đỉnh của hai cột đều bằng 5."
+          },
+          {
+            "id": "hai-kenh-2-0-1",
+            "spoken": "Đáy càng thấp, lượng nước phía trên càng nhiều.",
+            "text": "Đáy càng thấp, lượng nước phía trên càng nhiều."
+          },
+          {
+            "id": "hai-kenh-2-0-2",
+            "spoken": "Tổng phần nước đúng bằng ngân sách năm đơn vị.",
+            "text": "Tổng phần nước đúng bằng ngân sách 5 đơn vị."
+          },
+          {
+            "id": "hai-kenh-2-1-0",
+            "spoken": "Tổng tốc độ mới khoảng hai phẩy sáu bốn bốn, cao hơn chia đều.",
+            "text": "Tổng tốc độ mới khoảng 2,644, cao hơn chia đều."
+          },
+          {
+            "id": "hai-kenh-2-1-1",
+            "spoken": "Một cách kiểm tra nhanh là em vừa thỏa ngân sách công suất, vừa tạo cùng một mực ở các kênh được cấp.",
+            "text": "Một cách kiểm tra nhanh là em vừa thỏa ngân sách công suất, vừa tạo cùng một mực ở các kênh được cấp."
+          }
+        ]
+      },
+      {
+        "title": "Đổi đề thành giữ SNR bằng nhau",
+        "caption": "Mục tiêu khác cho đáp số khác",
+        "rows": [
+          [
+            "Điều kiện",
+            "p₁ / 1 = p₂ / 4"
+          ],
+          [
+            "Giải với tổng 5",
+            "p₁ = 1 và p₂ = 4"
+          ],
+          [
+            "Kết quả",
+            "SNR mỗi kênh = 1"
+          ]
+        ],
+        "audio": [
+          {
+            "id": "hai-kenh-3-0-0",
+            "spoken": "Nếu đề yêu cầu hai tỷ số bằng nhau, kênh có đáy cao gấp bốn phải nhận công suất gấp bốn.",
+            "text": "Nếu đề yêu cầu hai tỷ số bằng nhau, kênh có đáy cao gấp 4 phải nhận công suất gấp 4."
+          },
+          {
+            "id": "hai-kenh-3-0-1",
+            "spoken": "Với tổng bằng năm, phương án thành một và bốn.",
+            "text": "Với tổng bằng 5, phương án thành (1, 4)."
+          },
+          {
+            "id": "hai-kenh-3-0-2",
+            "spoken": "Lần này kênh yếu được cấp nhiều hơn.",
+            "text": "Lần này kênh yếu được cấp nhiều hơn."
+          },
+          {
+            "id": "hai-kenh-3-1-0",
+            "spoken": "Đây là ý tưởng đảo kênh.",
+            "text": "Đây là ý tưởng đảo kênh."
+          },
+          {
+            "id": "hai-kenh-3-1-1",
+            "spoken": "Trên kênh có suy giảm rất sâu, bù hoàn toàn có thể đòi công suất quá lớn.",
+            "text": "Trên kênh có suy giảm rất sâu, bù hoàn toàn có thể đòi công suất quá lớn."
+          },
+          {
+            "id": "hai-kenh-3-1-2",
+            "spoken": "Giới hạn công suất hoặc bỏ qua trạng thái quá xấu tạo ra đánh đổi về thời gian chờ và xác suất phục vụ.",
+            "text": "Giới hạn công suất hoặc bỏ qua trạng thái quá xấu tạo ra đánh đổi về thời gian chờ và xác suất phục vụ."
+          }
+        ]
+      },
+      {
+        "title": "CSI có còn mới khi phát?",
+        "caption": "Thời gian phản hồi so với kênh",
+        "rows": [
+          [
+            "Pilot tại máy thu",
+            "0 ms"
+          ],
+          [
+            "Phản hồi tới máy phát",
+            "15 ms"
+          ],
+          [
+            "Thời gian tương quan",
+            "Khoảng 3 ms"
+          ]
+        ],
+        "audio": [
+          {
+            "id": "hai-kenh-4-0-0",
+            "spoken": "Máy thu thấy tín hiệu tham chiếu ở thời điểm đầu.",
+            "text": "Máy thu thấy tín hiệu tham chiếu ở thời điểm đầu."
+          },
+          {
+            "id": "hai-kenh-4-0-1",
+            "spoken": "Thông tin trở về máy phát sau mười lăm mili giây, trong khi thời gian tương quan chỉ khoảng ba mili giây.",
+            "text": "Thông tin trở về máy phát sau 15 ms, trong khi thời gian tương quan chỉ khoảng 3 ms."
+          },
+          {
+            "id": "hai-kenh-4-0-2",
+            "spoken": "Tới lúc phân bổ, hai đáy có thể đã thay đổi.",
+            "text": "Tới lúc phân bổ, hai đáy có thể đã thay đổi."
+          },
+          {
+            "id": "hai-kenh-4-1-0",
+            "spoken": "Bài tự luận đạt ý khi nêu được cả mục tiêu lẫn điều kiện.",
+            "text": "Bài tự luận đạt ý khi nêu được cả mục tiêu lẫn điều kiện."
+          },
+          {
+            "id": "hai-kenh-4-1-1",
+            "spoken": "Tối đa tốc độ hay giữ chất lượng bằng nhau?",
+            "text": "Tối đa tốc độ hay giữ chất lượng bằng nhau?"
+          },
+          {
+            "id": "hai-kenh-4-1-2",
+            "spoken": "Máy phát có thông tin kênh không, và còn đủ mới không?",
+            "text": "Máy phát có thông tin kênh không, và còn đủ mới không?"
+          },
+          {
+            "id": "hai-kenh-4-1-3",
+            "spoken": "Hãy so phương án thích nghi với cấp cố định bằng chất lượng đo được lúc truyền.",
+            "text": "Hãy so phương án thích nghi với cấp cố định bằng chất lượng đo được lúc truyền."
+          }
+        ]
+      }
+    ]
+  }
+]

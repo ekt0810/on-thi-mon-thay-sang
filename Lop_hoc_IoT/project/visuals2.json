@@ -1,0 +1,175 @@
+[
+ [
+  "BPSK và xác suất lỗi bit",
+  [
+   "Quyết định theo dấu",
+   "+1|Bit 1",
+   "−0,2|Mẫu tạp âm",
+   "+0,8|Quyết định đúng"
+  ],
+  [
+   "Một lần sụt sâu",
+   "+0,1|Tín hiệu còn lại",
+   "−0,2|Cùng tạp âm",
+   "−0,1|Quyết định sai"
+  ],
+  [
+   "BER và PER",
+   "4 / 200|Bit sai",
+   "1 / 2|Gói hỏng",
+   "2% và 50%|Hai mẫu số khác nhau"
+  ]
+ ],
+ [
+  "Đọc đường BER",
+  [
+   "Hai điểm trên đường Rayleigh",
+   "#BER trung bình · %|2.5",
+   "10 dB|2.33",
+   "20 dB|0.248"
+  ],
+  [
+   "SNR tức thời",
+   "20 dB|SNR trung bình",
+   "−20 dB|Kênh sụt sâu",
+   "0 dB|SNR tức thời"
+  ],
+  [
+   "Độ dốc và phân tập",
+   "×10 SNR|Miền SNR cao",
+   "Bậc 1|Lỗi giảm ≈10 lần",
+   "Bậc 2|Lỗi giảm ≈100 lần"
+  ]
+ ],
+ [
+  "Phân tập và tương quan",
+  [
+   "Lặp theo thời gian",
+   "2 ms|Lặp sớm",
+   "30 ms|Thời gian tương quan",
+   "100 ms|Lặp muộn"
+  ],
+  [
+   "Đáp ứng hạn trễ",
+   "20 ms|Hạn phản hồi",
+   "100 ms|Chờ quá lâu",
+   "1 MHz|Cách tần số để thử"
+  ],
+  [
+   "Đo mất đồng thời",
+   "Mất ở A|Đánh dấu sự kiện",
+   "Mất ở B|Đồng bộ thời gian",
+   "Cả hai mất|Đo phần giao"
+  ]
+ ],
+ [
+  "Ba cách kết hợp nhánh thu",
+  [
+   "Chọn nhánh mạnh",
+   "#SNR tuyến tính|10",
+   "Nhánh A|9",
+   "Nhánh B|1",
+   "SC|9"
+  ],
+  [
+   "Bù pha rồi cộng đều",
+   "3 và 1|Biên độ tương đối",
+   "(3 + 1)²|Công suất tín hiệu",
+   "16 / 2 = 8|SNR sau EGC"
+  ],
+  [
+   "Gán trọng số theo chất lượng",
+   "#SNR đầu ra tuyến tính|10",
+   "SC|9",
+   "EGC|8",
+   "MRC|10"
+  ]
+ ],
+ [
+  "Xác suất outage của SC",
+  [
+   "Outage cần cả hai nhánh mất",
+   "#Thời gian dưới ngưỡng · %|20",
+   "Nhánh A|10",
+   "Nhánh B|20",
+   "Cùng mất|8"
+  ],
+  [
+   "So với giả thiết độc lập",
+   "10% × 20%|Nếu độc lập",
+   "2%|Tích dự đoán",
+   "8%|Phần giao đo được"
+  ],
+  [
+   "Điều kiện để giảm outage",
+   "Tương quan|Quan sát cùng giảm",
+   "Đổi vị trí|Tạo nhánh khác biệt",
+   "Nhiều mức SNR|Ước lượng độ dốc"
+  ]
+ ],
+ [
+  "Chuyển tiếp DF và AF",
+  [
+   "DF giải mã rồi tái tạo",
+   "Nguồn|Phát gói",
+   "Relay DF|Giải mã, kiểm CRC",
+   "Đích|Nhận bản tái tạo"
+  ],
+  [
+   "AF mang theo tạp âm",
+   "Tín hiệu + nhiễu|Tới relay",
+   "Relay AF|Khuếch đại dạng sóng",
+   "Đích|Thêm nhiễu chặng hai"
+  ],
+  [
+   "Chọn theo cơ chế lỗi",
+   "DF|Có thể bỏ gói hỏng",
+   "AF|Ít xử lý hơn",
+   "Đầu cuối|Đo độ tin cậy"
+  ]
+ ],
+ [
+  "Hai chặng và hai đường",
+  [
+   "Hai chặng nối tiếp",
+   "90%|Thành công chặng 1",
+   "90%|Thành công chặng 2",
+   "81%|Thành công cả tuyến"
+  ],
+  [
+   "Thêm một đường độc lập",
+   "19%|Hỏng qua relay",
+   "10%|Hỏng trực tiếp",
+   "1,9%|Cả hai đường hỏng"
+  ],
+  [
+   "Bậc phân tập",
+   "Nối tiếp|Cả hai phải tốt",
+   "Song song|Một bản đúng là đủ",
+   "Độc lập|Điều kiện của phép nhân"
+  ]
+ ],
+ [
+  "Đặt relay trong nhà",
+  [
+   "Kiểm tra cả tuyến",
+   "#Tỷ lệ nhận trước truyền lại · %|100",
+   "Trực tiếp|70",
+   "Qua hai chặng|96.03",
+   "Mục tiêu|95"
+  ],
+  [
+   "Ngân sách độ trễ",
+   "25 ms|Chặng thứ nhất",
+   "10 ms|Xử lý relay",
+   "25 ms|Chặng thứ hai",
+   "60 ms|Tổng giả định"
+  ],
+  [
+   "Khi nào đáng thêm relay",
+   "Góc khuất|Đi vòng vật cản",
+   "Nguồn điện|Cấp cho router",
+   "Tải kênh|Đo lúc đông"
+  ]
+ ]
+]

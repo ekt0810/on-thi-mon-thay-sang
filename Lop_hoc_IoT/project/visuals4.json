@@ -1,0 +1,216 @@
+[
+ [
+  "Chọn mạng cho ứng dụng IoT",
+  [
+   "Tính tải dữ liệu",
+   "20 byte|Mỗi lần đọc",
+   "900 giây|Chu kỳ gửi",
+   "≈0,18 bit/s|Tải ứng dụng trung bình"
+  ],
+  [
+   "So với camera",
+   "Đồng hồ|Ít byte, cần pin lâu",
+   "Camera|2 Mbit/s liên tục",
+   "Chọn mạng|Theo tải và nguồn điện"
+  ],
+  [
+   "LoRa và LoRaWAN",
+   "LoRa|Điều chế vô tuyến",
+   "Gateway|Chuyển tiếp qua IP",
+   "LoRaWAN|Giao thức và máy chủ mạng"
+  ]
+ ],
+ [
+  "Chọn hệ số trải phổ",
+  [
+   "Thời gian và xác suất giao",
+   "0,08 s|Thời gian phát A",
+   "50%|PDR mỗi lần A",
+   "0,16 s|TX mỗi gói thành công"
+  ],
+  [
+   "So chi phí trên gói đã giao",
+   "#Thời gian TX/gói thành công · s|0.3",
+   "Chế độ A|0.16",
+   "Chế độ B|0.263"
+  ],
+  [
+   "Đưa hạn trễ vào quyết định",
+   "Chỉ gửi một lần|Yêu cầu PDR ≥ 90%",
+   "A đạt 50%|Thiếu độ tin cậy",
+   "B đạt 95%|Đạt mục tiêu lượt đầu"
+  ]
+ ],
+ [
+  "Đặt gateway trong đô thị",
+  [
+   "Ràng buộc nút ưu tiên",
+   "#Số nút ưu tiên nhận được · tổng 10|10",
+   "Phương án A|7",
+   "Phương án B|10"
+  ],
+  [
+   "Hai bước tìm vị trí",
+   "K-means|Gợi vị trí theo mật độ",
+   "PSO|Tối ưu tập vị trí",
+   "Ràng buộc|Đủ nút ưu tiên"
+  ],
+  [
+   "Đo tại hiện trường",
+   "Số gói duy nhất|Loại bản trùng",
+   "Từng cụm nút|Tìm vùng yếu",
+   "Nhiều thời điểm|Đo tải thực"
+  ]
+ ],
+ [
+  "Tính tuổi pin từ chu kỳ",
+  [
+   "Điện lượng mỗi trạng thái",
+   "#Điện lượng trong 60 giây · mA·s|80",
+   "Phát|12",
+   "Chờ và khởi động|76",
+   "Ngủ|1.16"
+  ],
+  [
+   "Ước lượng dòng trung bình",
+   "89,16 mA·s|Tổng điện lượng",
+   "÷ 60 s|Một chu kỳ",
+   "1,486 mA|Dòng trung bình"
+  ],
+  [
+   "Tối ưu phần tiêu tốn nhất",
+   "#Điện lượng tiết kiệm xấp xỉ · mA·s|42",
+   "Bớt 1 giây chờ|39.98",
+   "Giảm nửa thời gian TX|6"
+  ]
+ ],
+ [
+  "Theo vết một gói cảm biến",
+  [
+   "So với mốc đã báo",
+   "25,0 °C|Mốc xác nhận",
+   "25,2 °C|Chưa chạm Δ",
+   "25,6 °C|Vượt Δ = 0,5 °C"
+  ],
+  [
+   "Khi thất lạc xác nhận",
+   "Chưa có ACK|Giữ mốc 25,0 °C",
+   "Đo 25,7 °C|Vẫn vượt ngưỡng",
+   "Số thứ tự|Loại bản trùng"
+  ],
+  [
+   "Hoàn tất một chu kỳ",
+   "Send-on-Delta|Báo biến thiên",
+   "Heartbeat|Báo còn hoạt động",
+   "Deep Sleep|Ngủ giữa hai lần đo"
+  ]
+ ],
+ [
+  "Ngủ và độ trễ nhận lệnh",
+  [
+   "Lịch thức mỗi 30 phút",
+   "#Thời gian · phút|30",
+   "Chờ trung bình|15",
+   "Chờ xấu nhất xấp xỉ|30",
+   "Hạn yêu cầu|5"
+  ],
+  [
+   "Cơ hội nhận lệnh",
+   "Class A|Sau uplink",
+   "BLE / Wi-Fi|Theo lịch nghe",
+   "NB-IoT / LTE-M|eDRX và PSM"
+  ],
+  [
+   "Tính cả hạn xấu nhất",
+   "Giảm chu kỳ|Nhiều lần thức hơn",
+   "Chừa thời gian|Xử lý và thử lại",
+   "Đánh giá|Độ trễ tối đa"
+  ]
+ ],
+ [
+  "Giám sát trạm sạc qua Wi-Fi",
+  [
+   "Đọc dấu thời gian",
+   "12 phút|Tuổi số đo cuối",
+   "AP mất điện|Mất đường báo",
+   "Hiện tại|Chưa biết trạng thái"
+  ],
+  [
+   "Đường báo từ xa",
+   "Cảm biến|Đo tại trạm",
+   "Bộ điều khiển|Ghi sự kiện",
+   "AP và máy chủ|Truyền và hiển thị"
+  ],
+  [
+   "Đường bảo vệ độc lập",
+   "Tại trạm|Bảo vệ cục bộ",
+   "WPA2 / WPA3|Bảo vệ liên kết Wi-Fi",
+   "TLS, phân quyền|Bảo vệ dịch vụ"
+  ]
+ ],
+ [
+  "Cảnh báo có hai ngưỡng",
+  [
+   "Theo từng mẫu",
+   "79|Đang tắt",
+   "81|Bật cảnh báo",
+   "78 → 72|Giữ bật",
+   "69|Xóa cảnh báo"
+  ],
+  [
+   "Vùng nhớ trạng thái",
+   "≤ 70|Xóa cảnh báo",
+   "70 < x < 80|Giữ trạng thái cũ",
+   "≥ 80|Bật cảnh báo"
+  ],
+  [
+   "Phân biệt chỉ báo và tác động",
+   "Mất cảm biến|Báo dữ liệu lỗi",
+   "Hiển thị từ xa|Thông tin giám sát",
+   "Bảo vệ tại chỗ|Thiết kế chuyên dụng"
+  ]
+ ],
+ [
+  "TinyML trên cảm biến rung",
+  [
+   "Tính tải dữ liệu thô",
+   "3 trục|Mỗi trục 1.000 mẫu/s",
+   "2 byte|Mỗi mẫu",
+   "6.000 byte/s|Dữ liệu thô"
+  ],
+  [
+   "Phân loại tại nút",
+   "360.000 byte|Dữ liệu thô/phút",
+   "12 byte|Bản tóm tắt/phút",
+   "30.000 lần|Tỷ lệ tải ứng dụng"
+  ],
+  [
+   "Đánh giá cả hệ thống",
+   "Cửa sổ|Độ trễ lấy mẫu",
+   "Suy luận|RAM và điện năng",
+   "Cảnh báo|Đo bỏ sót và báo giả"
+  ]
+ ],
+ [
+  "Nén mô hình vừa vi điều khiển",
+  [
+   "Ngân sách flash",
+   "#Kích thước trọng số · kB thập phân|400",
+   "Float32|400",
+   "Int8|100",
+   "Flash cho mô hình|256"
+  ],
+  [
+   "Ngân sách RAM",
+   "#RAM · kB|90",
+   "Cần cho tensor|80",
+   "RAM dành sẵn|64"
+  ],
+  [
+   "Ba hướng làm mô hình nhỏ",
+   "Lượng tử hóa|Giảm số bit",
+   "Cắt tỉa|Bỏ trọng số hoặc kênh",
+   "Chưng cất|Huấn luyện mạng nhỏ"
+  ]
+ ]
+]
