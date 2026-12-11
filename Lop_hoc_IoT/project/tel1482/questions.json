@@ -1,0 +1,151 @@
+{
+  "title": "Đề cương ôn thi cuối kỳ TEL1482",
+  "subtitle": "16 câu trọng tâm và lời giải chi tiết",
+  "exam": "Thi viết 75 phút, không sử dụng tài liệu. Đề gồm 4 câu, mỗi nhóm A, B, C, D lấy 1 câu; số điểm lần lượt là 2, 2, 3, 3.",
+  "questions": [
+    {
+      "id": "A1", "group": "A", "title": "So sánh RFID và NFC", "old": [],
+      "prompt": "Lập bảng so sánh RFID và NFC theo 4 tiêu chí: chuẩn hóa; tần số hoạt động; khoảng cách hoạt động; tốc độ truyền.",
+      "blocks": [
+        {"h": "Bảng trả lời đủ bốn tiêu chí"},
+        {"table": [["Tiêu chí", "RFID", "NFC"], ["Chuẩn hóa", "Họ công nghệ nhận dạng bằng sóng vô tuyến; các chuẩn ISO/IEC 18000; UHF thụ động có GS1 EPC Gen2 và ISO/IEC 18000-63.", "NFC Forum; ISO/IEC 18092, ISO/IEC 14443 và các chuẩn thẻ liên quan. NFC phát triển từ RFID HF."], ["Tần số", "LF thường 125 hoặc 134,2 kHz; HF 13,56 MHz; UHF khoảng 860–960 MHz tùy vùng. Không có một tần số chung cho mọi RFID.", "13,56 MHz."], ["Khoảng cách", "Phụ thuộc loại: LF thường vài cm đến vài chục cm; HF từ vài cm đến khoảng 1 m; UHF thụ động thường vài mét, có thể khoảng 10 m khi thuận lợi. Thẻ chủ động có thể xa hơn.", "Vài cm, thường chạm hoặc đưa sát 0–4 cm; có thể đến khoảng 10 cm với thiết kế phù hợp. Không lấy tầm tối đa làm tầm bảo đảm."], ["Tốc độ", "Tùy chuẩn: LF thường dưới 10 kbps; HF từ hàng chục đến hàng trăm kbps. Với UHF Gen2, reader→tag khoảng 26,7–128 kbps; tag→reader phụ thuộc mã hóa, có thể tới 640 kbps.", "Các chế độ NFCIP-1 thường học: 106, 212, 424 kbps. Một số loại thẻ/chế độ có tốc độ khác, ví dụ Type 5 dựa trên ISO/IEC 15693."]]},
+        {"h": "Giải thích bản chất và ví dụ"},
+        {"p": "RFID là tên một họ hệ thống gồm đầu đọc, thẻ và phần mềm xử lý định danh. Thẻ thụ động lấy năng lượng từ trường của đầu đọc; thẻ chủ động có nguồn riêng. UHF thụ động có thể đọc nhiều thẻ trong kho từ xa bằng cơ chế chống va chạm."},
+        {"p": "NFC dùng ghép từ trường gần tại 13,56 MHz, phù hợp thao tác có chủ ý như chạm điện thoại vào thẻ, đọc thông tin sản phẩm hoặc thanh toán. Những khả năng thường gặp là đọc/ghi thẻ, giả lập thẻ và trao đổi giữa thiết bị khi phần cứng/phần mềm hỗ trợ."},
+        {"p": "Ví dụ: cổng kiểm kê kiện hàng dùng RFID UHF để đọc nhiều thẻ ở khoảng cách vài mét; điện thoại đọc thẻ NFC bằng thao tác đưa sát. Cùng thuộc thế giới nhận dạng vô tuyến nhưng hai bài toán ưu tiên khoảng cách và trải nghiệm sử dụng khác nhau."},
+        {"h": "Điểm dễ mất điểm"},
+        {"p": "Không ghi RFID chỉ hoạt động ở 13,56 MHz hoặc có một tốc độ duy nhất. Tầm gần của NFC không tự bảo đảm an toàn thanh toán; bảo mật còn phụ thuộc xác thực, mã hóa và ứng dụng. Phân biệt kbps với kB/s; 1 byte bằng 8 bit."}
+      ],
+      "recall": "RFID là một họ công nghệ nhiều băng tần; NFC là công nghệ trường gần 13,56 MHz, thường 106/212/424 kbps và dùng ở khoảng cách vài cm.",
+      "sources": [1,2,3]
+    },
+    {
+      "id": "A2", "group": "A", "title": "So sánh LoRaWAN và Sigfox", "old": [22,23],
+      "prompt": "Lập bảng so sánh LoRaWAN và SigFox theo 4 tiêu chí: chuẩn hóa; tần số hoạt động; khoảng cách hoạt động; tốc độ truyền.",
+      "blocks": [
+        {"h": "Bảng trả lời đủ bốn tiêu chí"},
+        {"table": [["Tiêu chí", "LoRaWAN", "Sigfox"], ["Chuẩn hóa", "Giao thức mạng do LoRa Alliance xây dựng, hỗ trợ nhiều nhà cung cấp; LoRa ở lớp vật lý là công nghệ của Semtech. Có thể triển khai mạng công cộng hoặc mạng riêng.", "Công nghệ và giao thức do Sigfox phát triển, gắn với hệ sinh thái mạng dịch vụ Sigfox. Không đồng nhất với một chuẩn IEEE hay giao thức IETF mở."], ["Tần số", "Chủ yếu băng dưới 1 GHz, theo bộ tham số vùng: EU868, US915, AS923; một số vùng dùng 433 MHz. Chọn đúng vùng triển khai.", "Băng dưới 1 GHz theo cấu hình vô tuyến vùng; ví dụ đường lên RC1 là 868,130 MHz và RC2 là 902,200 MHz."], ["Khoảng cách", "Điển hình vài km ở đô thị, khoảng 10–15 km hoặc hơn khi ngoài trời thông thoáng, gateway cao và cấu hình phù hợp.", "Điển hình vài km ở đô thị và hàng chục km ở nông thôn thông thoáng; thường nêu khoảng 3–10 km đô thị, 10–50 km thuận lợi."], ["Tốc độ", "Các cấu hình truyền thống thường được tóm tắt 0,3–50 kbps; không phải mọi vùng đều có mọi mức. Ví dụ EU868 LoRa BW 125 kHz xấp xỉ 0,25–5,47 kbps; 50 kbps là chế độ FSK.", "Đường lên 100 hoặc 600 bit/s tùy cấu hình vùng, tương đương 0,1 hoặc 0,6 kbps; đường xuống thường 600 bit/s."]]},
+        {"h": "Vì sao đều truyền xa và ít tốn pin"},
+        {"p": "Cả hai hướng đến LPWAN: thông điệp cảm biến nhỏ, gửi thưa, ngân sách đường truyền lớn. LoRa dùng trải phổ chirp; Sigfox dùng tín hiệu rất hẹp băng cho đường lên. Băng thông và tốc độ thấp giúp thu tín hiệu yếu, đổi lại không phù hợp truyền video hoặc dữ liệu liên tục dung lượng lớn."},
+        {"p": "LoRaWAN có các lớp A/B/C và cơ chế điều chỉnh tốc độ ADR; Class A phù hợp thiết bị pin vì chỉ mở các cửa sổ nhận sau khi phát. Sigfox tập trung thông điệp ngắn, thông lượng và đường xuống hạn chế hơn. Tầm phủ thực phụ thuộc hạ tầng, vật cản, ăng-ten, nhiễu và giới hạn công suất; số km trong bảng là khoảng tham khảo."},
+        {"h": "Ví dụ chọn công nghệ"},
+        {"p": "Một trường muốn tự đặt gateway thu số đo nước từ nhiều tòa nhà có thể dùng LoRaWAN riêng. Một cảm biến chỉ gửi vài trạng thái mỗi ngày có thể dùng Sigfox nếu nơi lắp có mạng dịch vụ và điều kiện thuê bao phù hợp. Không kết luận Sigfox luôn có sóng chỉ vì công nghệ có tầm xa."},
+        {"h": "Điểm dễ mất điểm"},
+        {"p": "LoRa khác LoRaWAN: một bên là dạng sóng/lớp vật lý, bên kia là giao thức mạng. 100 bit/s không phải 100 kbps. Băng 868 MHz là ví dụ vùng châu Âu, không mặc nhiên là băng được phép sử dụng ở mọi nước."}
+      ],
+      "recall": "LoRaWAN do LoRa Alliance phát triển, linh hoạt mạng riêng/công cộng và có tốc độ kbps; Sigfox chủ yếu gửi thông điệp rất nhỏ ở 100/600 bit/s. Cả hai thuộc LPWAN dưới GHz.",
+      "sources": [4,5]
+    },
+    {
+      "id": "A3", "group": "A", "title": "So sánh BLE và Zigbee", "old": [],
+      "prompt": "Lập bảng so sánh Bluetooth Low Energy (BLE) và ZigBee theo 4 tiêu chí: chuẩn hóa; tần số hoạt động; khoảng cách hoạt động; tốc độ truyền.",
+      "blocks": [
+        {"h": "Bảng trả lời đủ bốn tiêu chí"},
+        {"table": [["Tiêu chí", "BLE", "Zigbee"], ["Chuẩn hóa", "Bluetooth SIG; thuộc Bluetooth Core Specification, BLE xuất hiện từ Bluetooth 4.0. Không lấy IEEE 802.15.1 làm chuẩn mô tả BLE hiện hành.", "Connectivity Standards Alliance, trước đây là Zigbee Alliance; lớp PHY/MAC dựa trên IEEE 802.15.4."], ["Tần số", "Băng ISM 2,4 GHz, các kênh có tâm từ 2402 đến 2480 MHz.", "Phổ biến 2,4 GHz. Các cấu hình/chuẩn liên quan còn có các băng dưới GHz tùy vùng, chẳng hạn 868/915 MHz."], ["Khoảng cách", "Thường khoảng 10–100 m một liên kết tùy thiết bị/môi trường; LE Coded có thể xa hơn. Không có một con số tầm phủ cố định cho mọi BLE.", "Thường khoảng 10–100 m mỗi chặng; mạng mesh có thể phủ rộng hơn qua các router. Trong nhà nhiều vật cản thường ngắn hơn ngoài trời."], ["Tốc độ", "LE 1M: 1 Mbps; LE 2M: 2 Mbps; LE Coded: 500 hoặc 125 kbps. Tốc độ dữ liệu ứng dụng nhỏ hơn mức danh định.", "PHY 2,4 GHz thông dụng: 250 kbps. Các PHY BPSK truyền thống ở 868/915 MHz lần lượt có mức 20/40 kbps; phụ thuộc PHY cụ thể."]]},
+        {"h": "Giải thích lựa chọn"},
+        {"p": "BLE thuận tiện kết nối trực tiếp điện thoại với vòng đeo tay, cảm biến sức khỏe hoặc thiết bị cấu hình. Thiết bị có thể ngủ giữa các sự kiện kết nối hoặc chỉ quảng bá dữ liệu ngắn. LE Coded dùng mã sửa lỗi để tăng độ tin cậy ở tín hiệu yếu, đổi tốc độ lấy tầm phủ."},
+        {"p": "Zigbee thường dùng cho mạng nhiều cảm biến và điều khiển trong nhà như đèn, công tắc và cảm biến cửa. Router chuyển tiếp gói cho mạng mesh; thiết bị cuối chạy pin có thể ngủ. Router phải sẵn sàng chuyển tiếp nên thường dùng nguồn điện ổn định."},
+        {"p": "Ví dụ: muốn điện thoại đọc nhanh nhiệt kế cá nhân thì BLE thuận tiện; muốn nhiều đèn và công tắc cùng tham gia mạng trong tòa nhà thì Zigbee mesh là một lựa chọn phù hợp. BLE cũng có Bluetooth Mesh, vì vậy không viết BLE chỉ có kết nối điểm–điểm."},
+        {"h": "Điểm dễ mất điểm"},
+        {"p": "So sánh tầm phủ mỗi chặng với mỗi chặng, không lấy tầm toàn mạng mesh so với một liên kết BLE. Cả hai dùng 2,4 GHz trong cấu hình phổ biến nên đều có thể chịu nhiễu Wi-Fi. Tốc độ 250 kbps là tốc độ PHY, không phải thông lượng hữu ích cuối cùng."}
+      ],
+      "recall": "BLE do Bluetooth SIG chuẩn hóa, 2,4 GHz, 125 kbps đến 2 Mbps tùy PHY. Zigbee do CSA phát triển trên IEEE 802.15.4, phổ biến 2,4 GHz và 250 kbps, thường dùng mạng mesh.",
+      "sources": [6,7]
+    },
+    {
+      "id": "A4", "group": "A", "title": "So sánh Z Wave và 6LoWPAN", "old": [],
+      "prompt": "Lập bảng so sánh Z-Wave và 6LoWPAN theo 4 tiêu chí: chuẩn hóa; tần số hoạt động; khoảng cách hoạt động; tốc độ truyền.",
+      "blocks": [
+        {"h": "Bảng trả lời đủ bốn tiêu chí"},
+        {"table": [["Tiêu chí", "Z-Wave truyền thống", "6LoWPAN trên IEEE 802.15.4"], ["Chuẩn hóa", "Z-Wave Alliance; lớp PHY/MAC của Z-Wave truyền thống gắn với ITU-T G.9959.", "IETF, tiêu biểu RFC 4944 và RFC 6282. Đây là lớp thích nghi đưa IPv6 qua mạng công suất thấp, không phải một chuẩn radio riêng."], ["Tần số", "Dưới 1 GHz theo vùng, ví dụ khoảng 868,42 MHz ở châu Âu, 908,42 MHz ở Mỹ.", "Phụ thuộc radio bên dưới. Với IEEE 802.15.4 phổ biến là 2,4 GHz; có thể dùng PHY ở các băng dưới GHz phù hợp."], ["Khoảng cách", "Thường khoảng 30 m trong nhà đến khoảng 100 m thông thoáng mỗi chặng; có thể mở rộng bằng mesh. Không gộp Z-Wave Long Range vào con số này.", "Với radio 802.15.4 thông dụng, khoảng 10–100 m mỗi chặng; phạm vi toàn mạng có thể rộng hơn qua định tuyến nhiều chặng."], ["Tốc độ", "Các mức danh định 9,6; 40; 100 kbps.", "Phụ thuộc PHY, ví dụ 250 kbps ở 2,4 GHz; các PHY BPSK truyền thống 868/915 MHz có 20/40 kbps. Nén và phân mảnh tạo thêm đánh đổi thông lượng."]]},
+        {"h": "Vì sao phải ghi điều kiện cho 6LoWPAN"},
+        {"p": "IPv6 vốn có tiêu đề cơ bản 40 byte, trong khi khung IEEE 802.15.4 truyền thống tối đa chỉ 127 byte ở lớp PHY. 6LoWPAN nén tiêu đề và hỗ trợ phân mảnh/lắp ghép để vận chuyển gói IPv6 qua liên kết hạn chế. Do đó tần số, tốc độ và tầm phủ phải được quy về radio bên dưới."},
+        {"p": "Z-Wave là hệ sinh thái hướng đến thiết bị điều khiển và nhà thông minh. Dùng băng dưới GHz thường giảm chồng lấn với Wi-Fi 2,4 GHz, nhưng vẫn có nhiễu và quy định vùng. 6LoWPAN thuận lợi khi cần tích hợp thiết bị hạn chế vào kiến trúc IP; border router nối mạng công suất thấp với mạng IP bên ngoài."},
+        {"p": "Ví dụ: mạng khóa cửa/công tắc trong hệ sinh thái Z-Wave dùng controller phù hợp. Một mạng cảm biến IPv6 có thể dùng 6LoWPAN trên IEEE 802.15.4; Thread là ví dụ hệ thống sử dụng các ý tưởng này, chứ 6LoWPAN tự nó không cung cấp toàn bộ ứng dụng nhà thông minh."},
+        {"h": "Điểm dễ mất điểm"},
+        {"p": "Không ghi 6LoWPAN luôn có tần số 2,4 GHz và luôn có tầm 100 m. Z-Wave Long Range có kiến trúc/tầm khác Z-Wave mesh truyền thống, cần tách rõ khi mở rộng câu trả lời."}
+      ],
+      "recall": "Z-Wave là giao thức/hệ sinh thái điều khiển dưới GHz, 9,6/40/100 kbps. 6LoWPAN là lớp thích nghi IPv6 của IETF; các thông số vô tuyến do PHY bên dưới quyết định.",
+      "sources": [8,9,31]
+    },
+    {
+      "id": "B1", "group": "B", "title": "Dung lượng Shannon và kênh fading", "old": [17],
+      "prompt": "Dung lượng kênh (Shannon) là gì và có ý nghĩa gì? Hai yếu tố nào quyết định dung lượng? Khi kênh có fading thì dung lượng còn là một con số cố định không?",
+      "blocks": [
+        {"h": "Khái niệm và công thức"},
+        {"p": "Dung lượng kênh là giới hạn tốc độ truyền thông tin có thể đạt với xác suất lỗi nhỏ tùy ý khi dùng mã đủ tốt và độ dài mã thích hợp, dưới các ràng buộc của mô hình. Với kênh AWGN băng thông B và công suất tín hiệu thu S, công suất tạp âm trong băng N:"},
+        {"eq": "C=B\\log_2(1+\\gamma),\\qquad \\gamma=\\frac{S}{N}", "alt": "C bằng B nhân log cơ số 2 của một cộng SNR; SNR bằng S chia N."},
+        {"p": "C có đơn vị bit/s; B tính bằng Hz; γ là SNR ở thang tuyến tính. Đây là giới hạn lý thuyết của mô hình, không phải tốc độ ứng dụng chắc chắn đạt được. Gói tin còn có tiêu đề, điều khiển truy nhập, mã sửa lỗi và thời gian chờ."},
+        {"h": "Hai yếu tố quyết định"},
+        {"p": "Hai đại lượng trực tiếp trong công thức là băng thông B và SNR γ. Giữ SNR không đổi thì C tỉ lệ với B; giữ B không đổi thì C tăng theo logarit của 1 + SNR. Không nói tăng công suất hai lần luôn làm tốc độ tăng hai lần. Nếu giữ công suất phát và mật độ tạp âm không đổi mà tăng B, tổng nhiễu N cũng tăng, nên cần xét lại SNR."},
+        {"h": "Khi có fading"},
+        {"eq": "C(t)=B\\log_2\\left(1+\\gamma(t)\\right)", "alt": "Dung lượng tức thời phụ thuộc SNR tại thời điểm t."},
+        {"p": "Hệ số kênh thay đổi làm SNR và dung lượng tức thời thay đổi. Nếu mã trải qua nhiều trạng thái fading đủ đa dạng, dung lượng ergodic xét trung bình của logarit. Nếu một gói chịu gần như một trạng thái kênh chậm, dùng xác suất outage: liên kết rơi vào outage khi tốc độ yêu cầu R lớn hơn dung lượng của trạng thái đó. Dung lượng ergodic hay outage capacity ở một xác suất outage đã chọn vẫn có thể là một chỉ số thống kê cố định; thứ không cố định theo thời gian là dung lượng tức thời."},
+        {"eq": "P_{\\mathrm{out}}(R)=\\Pr\\{B\\log_2(1+\\gamma)<R\\}", "alt": "Xác suất outage là xác suất dung lượng tức thời nhỏ hơn tốc độ R."},
+        {"h": "Ví dụ và ý nghĩa thiết kế"},
+        {"p": "B = 1 MHz, SNR = 10 dB thì γ = 10, suy ra C ≈ 1.000.000 × log₂(11) ≈ 3,46 Mbps. Nếu fading làm SNR còn 0 dB, γ = 1 thì C = 1 Mbps. Giữ tốc độ 2 Mbps sẽ vượt giới hạn của trạng thái kênh thứ hai; hệ thống cần giảm tốc độ, chờ kênh tốt hơn hoặc chấp nhận outage."},
+        {"h": "Điểm dễ mất điểm"},
+        {"p": "Phải đổi γ = 10^(SNR_dB/10), không thay trực tiếp số dB vào logarit. Không tính dung lượng ergodic bằng cách đưa SNR trung bình vào công thức rồi coi đó là kết quả chính xác; trung bình của logarit nói chung khác logarit tại trung bình."}
+      ],
+      "recall": "Shannon cho giới hạn tốc độ tin cậy; C = B log₂(1 + SNR). Hai yếu tố là băng thông và SNR; fading làm dung lượng tức thời dao động, cần xét ergodic hoặc outage theo thời gian mã và kênh.",
+      "sources": [10]
+    },
+    {
+      "id": "B2", "group": "B", "title": "Link budget và link margin", "old": [1,3,5],
+      "prompt": "Link budget (ngân sách đường truyền) là gì? Nêu các thành phần chính, điều kiện để một liên kết vô tuyến hoạt động được và ý nghĩa của link margin.",
+      "blocks": [
+        {"h": "Khái niệm và thành phần"},
+        {"p": "Link budget là phép hạch toán công suất từ đầu phát đến đầu vào máy thu: cộng độ lợi và trừ mọi suy hao trên đường đi. Các thành phần chính gồm công suất phát, độ lợi ăng-ten phát/thu, suy hao đường truyền, cáp và đầu nối, suy hao do phân cực, vật cản và lắp đặt."},
+        {"eq": "P_r=P_t+G_t+G_r-L_{\\mathrm{path}}-L_{\\mathrm{tx}}-L_{\\mathrm{rx}}-L_{\\mathrm{other}}", "alt": "Công suất thu bằng công suất phát cộng độ lợi hai ăng-ten, trừ suy hao đường truyền và mọi suy hao khác. Công suất tính bằng dBm, độ lợi/suy hao tính bằng dB hoặc dBi theo định nghĩa."},
+        {"p": "Pt và Pr dùng dBm; các độ lợi ăng-ten dùng dBi, còn suy hao dùng dB. EIRP = Pt + Gt − Ltx là công suất bức xạ đẳng hướng tương đương. Nếu đề đã cho EIRP thì không cộng Gt lần nữa."},
+        {"h": "Điều kiện liên kết hoạt động"},
+        {"p": "Ở băng thông, tốc độ, điều chế và tiêu chí lỗi đã chọn, Pr cần ít nhất bằng độ nhạy máy thu. Khi có can nhiễu, SINR cũng phải đạt ngưỡng giải mã. Đây là điều kiện tại một trạng thái kênh; thiết kế đáng tin cậy cần dự trữ cho fading và các thay đổi môi trường, không chỉ vừa chạm độ nhạy."},
+        {"eq": "M=P_r-P_{\\mathrm{sens}},\\qquad P_r\\geq P_{\\mathrm{sens}}+M_{\\mathrm{req}}", "alt": "Link margin bằng công suất thu trừ độ nhạy. Muốn đạt dự trữ yêu cầu thì công suất thu phải lớn hơn hoặc bằng độ nhạy cộng mức dự trữ yêu cầu."},
+        {"h": "Ý nghĩa của margin"},
+        {"p": "M tính bằng dB và cho biết liên kết còn chịu được bao nhiêu suy hao thêm trước khi chạm ngưỡng. M dương càng lớn thì dự trữ càng nhiều; M âm nghĩa là dưới độ nhạy ở cấu hình đang xét. Giá trị dự trữ yêu cầu phụ thuộc độ tin cậy, thống kê kênh và ứng dụng, không có một số dB đúng cho mọi tuyến."},
+        {"h": "Ví dụ giải từng bước"},
+        {"p": "Cho EIRP = 16 dBm, Lpath = 122 dB, Gr = 2 dBi, Lrx = 1 dB, độ nhạy −118 dBm. Bước 1: Pr = 16 − 122 + 2 − 1 = −105 dBm. Bước 2: M = −105 − (−118) = 13 dB. Bước 3: nếu yêu cầu dự trữ 10 dB, tuyến còn dư 3 dB. Một vật cản làm tăng suy hao 6 dB sẽ kéo margin còn 7 dB: có thể vẫn thu được gói nhưng không đạt dự trữ thiết kế."},
+        {"p": "Cần kiểm tra cả chiều lên và chiều xuống nếu ứng dụng dùng ACK hoặc điều khiển hai chiều. Nhiều gói nhận được có RSSI tốt chưa chứng minh các thời điểm fading xấu cũng nhận được."}
+      ],
+      "recall": "Link budget cộng độ lợi và trừ suy hao để tìm Pr; điều kiện cơ bản là Pr đạt độ nhạy ở cấu hình chọn. Link margin M = Pr − độ nhạy, thể hiện dự trữ chống suy hao thêm.",
+      "sources": [11]
+    },
+    {
+      "id": "B3", "group": "B", "title": "Fading Rayleigh Rician và Nakagami", "old": [6,7],
+      "prompt": "Fading đa đường là gì và do đâu mà có? Vì sao khi không có đường truyền thẳng (LoS) trội, biên độ tín hiệu có phân bố Rayleigh; khi có LoS mạnh thì dùng mô hình nào? Tham số m của mô hình Nakagami-m cho biết điều gì?",
+      "blocks": [
+        {"h": "Cơ chế đa đường"},
+        {"p": "Tín hiệu tới máy thu qua nhiều đường do phản xạ, nhiễu xạ và tán xạ. Các bản sao có biên độ, pha và độ trễ khác nhau. Chúng cộng theo đại lượng phức, có thể tăng cường hoặc triệt tiêu nhau. Khi vị trí hoặc vật thể thay đổi, quan hệ pha đổi làm biên độ thu dao động nhanh, tạo fading đa đường."},
+        {"p": "Ví dụ hai tia có cùng biên độ a: cùng pha cho biên độ 2a, ngược pha cho tổng bằng 0 trong mô hình lý tưởng. Chênh lệch đường đi thay đổi nửa bước sóng có thể đảo từ tăng cường sang triệt tiêu. Không cần khoảng cách phát–thu tăng đáng kể mới xuất hiện suy giảm sâu."},
+        {"h": "Vì sao có phân bố Rayleigh"},
+        {"p": "Khi có nhiều tia tán xạ nhỏ, pha phân tán gần ngẫu nhiên và không có tia trội, tổng phần thực I và phần ảo Q của hệ số kênh xấp xỉ hai biến Gauss độc lập, trung bình 0 và cùng phương sai. Biên độ r = √(I² + Q²) khi đó có phân bố Rayleigh; công suất r² có phân bố mũ. Đây là kết quả của các giả thiết thống kê, không phải mọi tình huống không LoS đều tự động đúng Rayleigh."},
+        {"h": "Khi có LoS mạnh"},
+        {"p": "Nếu có một thành phần ổn định nổi trội cộng với phần tán xạ, thường dùng mô hình Rician. Hệ số K là tỷ số công suất thành phần trội trên công suất tán xạ. K = 0 đưa mô hình về Rayleigh; K tăng thường làm fading bớt sâu khi giữ cùng tổng công suất trung bình."},
+        {"h": "Ý nghĩa tham số m của Nakagami"},
+        {"eq": "m=\\frac{\\mathbb{E}[X]^2}{\\operatorname{Var}(X)},\\qquad X=r^2,\\qquad m\\geq\\frac12", "alt": "m bằng bình phương công suất trung bình chia phương sai công suất tức thời; m lớn hơn hoặc bằng một phần hai."},
+        {"table": [["Giá trị m", "Diễn giải với cùng công suất trung bình"], ["1/2 ≤ m < 1", "Dao động công suất mạnh hơn trường hợp Rayleigh."], ["m = 1", "Biên độ có phân bố Rayleigh."], ["m > 1", "Dao động tương đối nhỏ hơn, fading bớt khắc nghiệt."], ["m tiến tới vô cùng", "Biên độ tiến tới hằng số; vẫn có thể còn suy hao khoảng cách và tạp âm."]]},
+        {"p": "m mô tả mức dao động thống kê, không phải số tia và không trực tiếp chứng minh có LoS. Nếu công suất trung bình chuẩn hóa bằng 1 và phương sai là 0,25 thì m = 4; nếu phương sai bằng 1 thì m = 1. Nakagami là mô hình linh hoạt để khớp dữ liệu đo, không được đồng nhất chính xác với mọi mô hình Rician."}
+      ],
+      "recall": "Đa đường gây cộng và triệt tiêu theo pha. Nhiều tia ngẫu nhiên không trội dẫn tới Rayleigh; có thành phần trội dùng Rician. Nakagami m càng lớn thì dao động tương đối càng nhỏ, m = 1 là Rayleigh.",
+      "sources": [11,12]
+    },
+    {
+      "id": "B4", "group": "B", "title": "Phân biệt dB dBm và dBi", "old": [2],
+      "prompt": "Phân biệt các đơn vị dB, dBm và dBi. Vì sao kỹ sư vô tuyến dùng thang dB thay vì watt?",
+      "blocks": [
+        {"h": "Ba đại lượng khác nhau"},
+        {"table": [["Đơn vị", "Đo gì", "Ví dụ"], ["dB", "Tỷ số công suất hoặc mức tăng/giảm tương đối; không phải công suất tuyệt đối.", "+3 dB gần gấp đôi công suất; −10 dB còn một phần mười."], ["dBm", "Công suất tuyệt đối so với mốc 1 mW.", "0 dBm = 1 mW; 10 dBm = 10 mW; −10 dBm = 0,1 mW."], ["dBi", "Độ lợi ăng-ten theo một hướng so với ăng-ten đẳng hướng lý tưởng.", "Ăng-ten 3 dBi tập trung công suất theo hướng xét khoảng gấp 2 lần mốc đẳng hướng."]]},
+        {"eq": "G_{\\mathrm{dB}}=10\\log_{10}\\frac{P_2}{P_1},\\qquad P_{\\mathrm{dBm}}=10\\log_{10}\\frac{P}{1\\,\\mathrm{mW}}", "alt": "Độ lợi dB bằng 10 log cơ số 10 của tỷ số công suất; công suất dBm bằng 10 log cơ số 10 của P chia 1 mW."},
+        {"h": "Vì sao dùng thang logarit"},
+        {"p": "Công suất vô tuyến trải trên nhiều bậc độ lớn, từ mức phát mW/W xuống mức thu rất nhỏ. Thang dB biểu diễn gọn các khoảng này. Quan trọng hơn, tích các hệ số độ lợi và suy hao ở thang tuyến tính biến thành tổng/hiệu ở thang logarit, nên tính link budget dễ hơn."},
+        {"h": "Ví dụ áp dụng đúng đơn vị"},
+        {"p": "Máy phát 10 dBm đi qua cáp suy hao 3 dB thì còn 7 dBm tại cổng ăng-ten. Nếu ăng-ten có độ lợi 2 dBi, EIRP theo hướng xét là 9 dBm. Hai nguồn công suất độc lập đều −90 dBm cộng lại thành khoảng −87 dBm, vì phải đổi về mW, cộng rồi đổi lại; không lấy −90 + (−90) = −180 dBm."},
+        {"p": "Từ −100 dBm lên −90 dBm là tăng 10 dB, tức công suất gấp 10. Công suất dBm âm chỉ có nghĩa nhỏ hơn 1 mW, không có nghĩa công suất vật lý âm. Ăng-ten thụ động có độ lợi nhờ định hướng bức xạ, không tự sinh thêm năng lượng."},
+        {"h": "Điểm dễ mất điểm"},
+        {"p": "Công thức 20 log₁₀(A₂/A₁) dùng cho tỷ số biên độ khi công suất tỉ lệ bình phương biên độ với cùng trở kháng; đối với công suất dùng 10 log₁₀. Hiệu hai mức dBm cho ra dB. Không cộng trực tiếp hai mức dBm để tìm tổng công suất."}
+      ],
+      "recall": "dB là tỷ số; dBm là công suất so với 1 mW; dBi là độ lợi ăng-ten so với đẳng hướng. Thang logarit làm gọn dải động và biến nhân/chia độ lợi thành cộng/trừ.",
+      "sources": [11]
+    }
+  ]
+}

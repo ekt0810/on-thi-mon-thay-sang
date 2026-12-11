@@ -1,5 +1,13 @@
 # Dựng lại lớp học Sóng
 
+## Đề cương cuối kỳ TEL1482 gồm 16 câu
+
+Mở `../on-thi/index.html` hoặc chọn **Ôn thi cuối kỳ TEL1482** trên trang lớp học. Bộ câu hỏi cuối kỳ có bốn nhóm A–D, mỗi nhóm bốn câu; đề thi lấy một câu mỗi nhóm, 75 phút, không dùng tài liệu. Trang mới có lời giải từng ý, bảng so sánh, phương trình, đồ thị BER và sơ đồ giám sát trạm sạc; các liên kết chỉ về bài tương ứng trong bộ 31 câu để đọc sâu.
+
+Bản Word có phương trình chỉnh sửa được nằm ở `../tai-lieu/De_cuong_on_thi_TEL1482_16_cau_loi_giai_chi_tiet.docx`. PDF câu hỏi nguồn được giữ nguyên tại `../tai-lieu/Cau_hoi_on_tap_cuoi_ky_TEL1482.pdf`. Lời giải là tài liệu tự học, không phải đáp án chính thức của giảng viên.
+
+Dữ liệu và chương trình tạo trang cùng bản Word nằm trong `tel1482`. Chạy `python tel1482/build.py` bằng môi trường có python-docx và Pillow. Bộ 31 câu, video và dữ liệu tự luyện cũ vẫn dùng được độc lập. Thay đổi dữ liệu cần tạo lại bản Word/trang HTML và kiểm tra hiển thị trước khi phát hành.
+
 Mở `index.html` ở thư mục cha bằng Chrome hoặc Edge để học. Chạy trực tiếp từ ổ đĩa cũng phát được phim, chấm bài, mở bảng học và lưu vở ghi. Trình duyệt lưu tiến độ trên thiết bị đang sử dụng. Liên kết đọc sâu dẫn ra nguồn trên Internet.
 
 ## Nội dung và nguồn
